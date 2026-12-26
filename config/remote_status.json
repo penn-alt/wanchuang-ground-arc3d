@@ -1,0 +1,21 @@
+{
+  "schema": "wanchuang-remote-publication-status-v001",
+  "github": {
+    "owner": "penn-alt",
+    "repo": "wanchuang-ground-arc3d",
+    "url": "https://github.com/penn-alt/wanchuang-ground-arc3d",
+    "visibility": "private",
+    "created": true,
+    "pushed": false,
+    "blocker": "The provided fine-grained token can create/read repository metadata but lacks Contents: Read and write; git push and Contents API both return 403."
+  },
+  "huggingface": {
+    "dataset_repo": null,
+    "authenticated": false,
+    "blocker": "No Hugging Face credentials; archives remain local until a token is supplied or GitHub Contents write permits split Release assets."
+  },
+  "local_archives": [
+    "checkpoint_a_input.tar.zst",
+    "checkpoint_b_input_v022_full.tar.zst"
+  ]
+}
