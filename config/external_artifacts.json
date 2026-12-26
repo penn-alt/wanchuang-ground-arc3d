@@ -1,10 +1,10 @@
 {
   "schema": "wanchuang-external-artifacts-v001",
-  "remote_status": "pending_account_authorization",
+  "remote_status": "pending_github_contents_write",
   "recommended_remote": {
-    "provider": "huggingface_private_dataset",
-    "repo_id": "@@HF_DATASET_REPO@@",
-    "revision": "main"
+    "provider": "github_release",
+    "repo": "penn-alt/wanchuang-ground-arc3d",
+    "tag": "checkpoint-data-v1"
   },
   "artifacts": [
     {
@@ -13,6 +13,14 @@
       "sha256": "8d15792b86c4f3b6ffb522a360104e5aed003b81b8e82b83367df225f9388b7d",
       "extract_to": "external",
       "required": true,
+      "github_release": {
+        "repo": "penn-alt/wanchuang-ground-arc3d",
+        "tag": "checkpoint-data-v1",
+        "parts": [
+          {"name": "checkpoint_a_input.tar.zst.part-aa", "bytes": 1572864000, "sha256": "cb5a9ae743367292700a5f4d4ffc95073dfb5b1523e30f94ed7c425b37705601"},
+          {"name": "checkpoint_a_input.tar.zst.part-ab", "bytes": 1499810967, "sha256": "8da02577029b00f3317759612bbbae47dff310405a8df54db567fc3169c86c74"}
+        ]
+      },
       "content": "Read-only checkpoint A input: dataset conversion, SAM3/SAM3D assets, point cloud and ingest evidence."
     },
     {
@@ -21,6 +29,13 @@
       "sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e",
       "extract_to": "external/archive",
       "required": false,
+      "github_release": {
+        "repo": "penn-alt/wanchuang-ground-arc3d",
+        "tag": "checkpoint-data-v1",
+        "parts": [
+          {"name": "checkpoint_b_input_v022_full.tar.zst", "bytes": 1885730547, "sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e"}
+        ]
+      },
       "content": "Full original checkpoint B directory including all builds, experiments, logs and visualizations. The Git repository already contains the curated v022 continuation state."
     },
     {

@@ -1,8 +1,8 @@
 # 发布到 GitHub 与 Hugging Face
 
-当前机器没有 GitHub SSH/token、`gh` 或 Hugging Face 登录凭据，因此仓库已完成本地初始化和验证，但尚未创建远端。
+远端私有仓库已创建为 `penn-alt/wanchuang-ground-arc3d`。当前 GitHub token 缺少 `Contents: Read and write`，因此尚未推送；Hugging Face 不再是必需条件，大数据包改由 GitHub Release 分卷发布。
 
-## 1. 外部归档上传到私有 Hugging Face Dataset
+## 1. 上传外部归档到 GitHub Release
 
 先确认 `archive-bundles/` 中包含：
 
@@ -11,24 +11,21 @@
 
 并且 `config/external_artifacts.json` 已填入真实 SHA-256。
 
-在有能力登录且安装 `huggingface_hub` 的环境中：
+给 GitHub token 添加对 `penn-alt/wanchuang-ground-arc3d` 的 `Contents: Read and write` 后：
 
 ```bash
-hf auth login
-python scripts/upload_to_hf.py \
-  --repo-id <owner>/wanchuang-ground-artifacts \
-  --archive-dir archive-bundles
+export GITHUB_TOKEN=<token>
+python scripts/upload_github_release.py \
+  --repo penn-alt/wanchuang-ground-arc3d \
+  --tag checkpoint-data-v1 \
+  --archive-dir /root/autodl-tmp/hyp/wanchuang_ground/migration_bundles
 ```
 
-上传完成后编辑 `config/external_artifacts.json`：
-
-- 将 `recommended_remote.repo_id` 改为真实私有数据集；
-- 将 `remote_status` 改为 `uploaded`；
-- 再次运行 `python scripts/verify_migration.py --archive-dir archive-bundles`。
+脚本会上传 checkpoint A 的两个分卷、checkpoint B 完整快照和分卷校验文件，并跳过已存在附件。
 
 ## 2. 推送到私有 GitHub 仓库
 
-安装并登录 GitHub CLI：
+有 `Contents: Read and write` 后可以直接用 Git 或 GitHub CLI 推送：
 
 ```bash
 gh auth login

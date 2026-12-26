@@ -84,22 +84,23 @@ hf auth login
 
 ## 5. 获取 checkpoint A
 
-外部归档上传到私有 Hugging Face Dataset 后，`config/external_artifacts.json` 会填写真实 repo id 和 SHA-256。
+外部归档随 GitHub Release `checkpoint-data-v1` 发布。私有仓库需要先登录并设置具有 `Contents: Read` 权限的 token：
 
 ```bash
+export GITHUB_TOKEN=<token>
 python scripts/fetch_artifacts.py \
   --id checkpoint-a-v001 \
-  --source hf \
-  --repo-id <private-hf-dataset-repo> \
+  --source github_release \
   --archive-dir ./archive-bundles \
   --dest-root ./external
 ```
 
 脚本会：
 
-1. 下载 `checkpoint_a_input.tar.zst`；
-2. 与 `config/external_artifacts.json` 的 SHA-256 比对；
-3. 解压到 `./external/checkpoint_a_input`。
+1. 下载 `checkpoint_a_input.tar.zst.part-aa` 和 `.part-ab` 两个 release 附件；
+2. 分别校验分卷 SHA-256，再拼接成完整 `checkpoint_a_input.tar.zst`；
+3. 与 `config/external_artifacts.json` 的完整 SHA-256 比对；
+4. 解压到 `./external/checkpoint_a_input`。
 
 离线迁移时，将 `checkpoint_a_input.tar.zst` 放到 `./archive-bundles/`，运行：
 
@@ -211,8 +212,7 @@ GitHub 仓库已经足以继续迭代。若还需要所有失败版本、旧 GLB
 
 ```bash
 python scripts/fetch_artifacts.py \
-  --id checkpoint-b-v022-full --source hf \
-  --repo-id <private-hf-dataset-repo> \
+  --id checkpoint-b-v022-full --source github_release \
   --archive-dir ./archive-bundles \
   --dest-root ./external/archive
 ```
