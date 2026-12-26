@@ -1,0 +1,19 @@
+{
+  "schema": "wanchuang-hf-upload-verification-v001",
+  "repo_id": "hypGoCqr/wanchuang-ground-artifacts",
+  "repo_type": "dataset",
+  "private": true,
+  "verified_files": [
+    {
+      "name": "checkpoint_a_input.tar.zst",
+      "bytes": 3072674967,
+      "sha256": "8d15792b86c4f3b6ffb522a360104e5aed003b81b8e82b83367df225f9388b7d"
+    },
+    {
+      "name": "checkpoint_b_input_v022_full.tar.zst",
+      "bytes": 1885730547,
+      "sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e"
+    }
+  ],
+  "superseded_test_chunk_removed": "checkpoint_a_input.tar.zst.part-aa"
+}

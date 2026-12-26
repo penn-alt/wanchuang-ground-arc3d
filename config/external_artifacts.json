@@ -1,10 +1,10 @@
 {
   "schema": "wanchuang-external-artifacts-v001",
-  "remote_status": "pending_github_contents_write",
+  "remote_status": "uploaded_huggingface",
   "recommended_remote": {
-    "provider": "github_release",
-    "repo": "penn-alt/wanchuang-ground-arc3d",
-    "tag": "checkpoint-data-v1"
+    "provider": "huggingface_private_dataset",
+    "repo_id": "hypGoCqr/wanchuang-ground-artifacts",
+    "revision": "main"
   },
   "artifacts": [
     {
@@ -17,8 +17,131 @@
         "repo": "penn-alt/wanchuang-ground-arc3d",
         "tag": "checkpoint-data-v1",
         "parts": [
-          {"name": "checkpoint_a_input.tar.zst.part-aa", "bytes": 1572864000, "sha256": "cb5a9ae743367292700a5f4d4ffc95073dfb5b1523e30f94ed7c425b37705601"},
-          {"name": "checkpoint_a_input.tar.zst.part-ab", "bytes": 1499810967, "sha256": "8da02577029b00f3317759612bbbae47dff310405a8df54db567fc3169c86c74"}
+          {
+            "name": "checkpoint_a_input.tar.zst.part-aa",
+            "bytes": 125829120,
+            "sha256": "7863822f336fc89d3d4e51934c15059a91fc312c4975f9333a3adfbb33499ca8"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ab",
+            "bytes": 125829120,
+            "sha256": "26c923d2648f57eccaa837722d016a02a39b013db1216987ddeba99568315bdb"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ac",
+            "bytes": 125829120,
+            "sha256": "ca1fa4bdf6d1ee921dd1a1e895aa6cc6649449f155631f17bcb8991cd8f0b5d6"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ad",
+            "bytes": 125829120,
+            "sha256": "42c6d8917c5f18480b4acb37c04962217d071f69ccc50033aa75084772f9e03b"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ae",
+            "bytes": 125829120,
+            "sha256": "4244696cb3ddfb8ca175cc46bf5052740c3e3ebd73cef03f47c1f68753156741"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-af",
+            "bytes": 125829120,
+            "sha256": "f25c699452b76a3c911c62fd7a7943f009e5b53c5800664428ec19570ac5e444"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ag",
+            "bytes": 125829120,
+            "sha256": "410c54ec9054a5f8f1410cc84a524ca330f8d4e6cbf54fea2c6f49c91fa577ee"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ah",
+            "bytes": 125829120,
+            "sha256": "632dd3378b861328be85f4702e747dd7cde3b9b2ae4dbb5f7fb2fc780a2fe320"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ai",
+            "bytes": 125829120,
+            "sha256": "9997077fa38e49939d47453b374148130af072c44ecfaed45e498141501e3acd"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-aj",
+            "bytes": 125829120,
+            "sha256": "a48fa4a4a3123d5fcd827317993b686653bebcebe5b5de0e210e5257059c0635"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ak",
+            "bytes": 125829120,
+            "sha256": "cb3aa4e767f1edbba825284f1d69a96205531973ede14bf4d084f05c9fa5a898"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-al",
+            "bytes": 125829120,
+            "sha256": "c06ba196e1cbf89fae862eda7b2f9d23d6ec08bf8398e0ef5ed507726072c505"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-am",
+            "bytes": 125829120,
+            "sha256": "fe2d4e23ac5b289d4e1d8edc3df7fca618176b5de30552a3a3138fa4a90ba764"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-an",
+            "bytes": 125829120,
+            "sha256": "14c1f7ad04e28f4e35997090e72d895bb108ab11f4594db6db2fecd26078c732"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ao",
+            "bytes": 125829120,
+            "sha256": "93a8a3d2a677498a2be9e519d31432d00ddd03ec6db8e40c6a51790e742975d0"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ap",
+            "bytes": 125829120,
+            "sha256": "2f6c8f4cb4c6b7ce68ddd6fa0f7e056c1363cd660a2778c83a9f5e5502983794"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-aq",
+            "bytes": 125829120,
+            "sha256": "6c1eeaada38204c1aa5836b2458c03796a34744d9bacc6635574ad3db3c48a54"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ar",
+            "bytes": 125829120,
+            "sha256": "f960dcfbd955c80e674e7369fec9d7bdeeb1ac120d87fc39dd68f259c756bdfa"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-as",
+            "bytes": 125829120,
+            "sha256": "137c1d7951cba507623342e891deeffa3fff40956fad6518f3334a08f93f0f87"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-at",
+            "bytes": 125829120,
+            "sha256": "bc02c92eb7037ef6071a382dcc9d523bdd0fe887ffde4f60a2060b3f53219f0e"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-au",
+            "bytes": 125829120,
+            "sha256": "3f3abe141838f459142d7faa7bdd79229d38e0208400bf1d49941c59e204e49e"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-av",
+            "bytes": 125829120,
+            "sha256": "c75a33c59f61308d4a687162ef956cf7be9b56146f54ecd2cc2c8fb66802f34e"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-aw",
+            "bytes": 125829120,
+            "sha256": "2d993b3e56470366e67652f669171d402fa9e457318b44b030d259366d14cbd8"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ax",
+            "bytes": 125829120,
+            "sha256": "3ecf5e80b308a3f14676de3950fe881abbabec51f98dbb712e116e84cbdcac1e"
+          },
+          {
+            "name": "checkpoint_a_input.tar.zst.part-ay",
+            "bytes": 52776087,
+            "sha256": "6fd286f43be9fe4c2d1a819eb54219084578648f5592a16b5a9db09540456ea2"
+          }
         ]
       },
       "content": "Read-only checkpoint A input: dataset conversion, SAM3/SAM3D assets, point cloud and ingest evidence."
@@ -33,7 +156,81 @@
         "repo": "penn-alt/wanchuang-ground-arc3d",
         "tag": "checkpoint-data-v1",
         "parts": [
-          {"name": "checkpoint_b_input_v022_full.tar.zst", "bytes": 1885730547, "sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e"}
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-aa",
+            "bytes": 125829120,
+            "sha256": "3ce5d4e6681c20d611dac9e6c9831ceed4c4bfb4d2763bcdda06e395fc640caa"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ab",
+            "bytes": 125829120,
+            "sha256": "b96fedfc437d235e50f85865907566c4094630d9c964c43e53613d636fe20308"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ac",
+            "bytes": 125829120,
+            "sha256": "5b75495799da2ae127d22a2979cb136d495cddeb37705cd0be7f5be4e526c2ae"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ad",
+            "bytes": 125829120,
+            "sha256": "024ea8336bf58e0e0fb79b6024d2f8dad89bae2d546e540f978b975e2a2fec2a"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ae",
+            "bytes": 125829120,
+            "sha256": "53cfbe37b12a789bcfe9519b346e383c098b42f535da0572e1b1374552fb0616"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-af",
+            "bytes": 125829120,
+            "sha256": "c4e51fe888125779332039ab9219463b73bd65e6e2bcaebe5ef8ddb24eb32f3c"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ag",
+            "bytes": 125829120,
+            "sha256": "c3b9a2c21fdf5d0d418c7e6775c6afc8d159a6186289d66dee549a4754562413"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ah",
+            "bytes": 125829120,
+            "sha256": "ce2d01e440ac2b016096a3ae70f284ec307f7d9d88e5bc716f6e648d9dd87aa3"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ai",
+            "bytes": 125829120,
+            "sha256": "8887f26baf30c6024673c1bd81f17f889ff5dac14c395caf62c0a2c16bf21a98"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-aj",
+            "bytes": 125829120,
+            "sha256": "9af923dac187a16f020be334c5aeb9ac58f75145fbf015f172230f8a48781193"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ak",
+            "bytes": 125829120,
+            "sha256": "a47c463ee256f1e59dc09425a474192ac364e547fd0c8cadc572bf59b8739ba8"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-al",
+            "bytes": 125829120,
+            "sha256": "d27df0177eb779da9a45484031300618aefe59119415344d3bd0dde36b0038c4"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-am",
+            "bytes": 125829120,
+            "sha256": "a96b17d13cb77adc85831bd60782e07dd7fcb849ad75bbc7ead2a6ed49fb99b4"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-an",
+            "bytes": 125829120,
+            "sha256": "f89a73a5d2f94fd429ce3ad72cbb68e759157340435616700403e3858fa67af1"
+          },
+          {
+            "name": "checkpoint_b_input_v022_full.tar.zst.part-ao",
+            "bytes": 124122867,
+            "sha256": "2ba1f571cb5203b6277d0c3fd1b95e2fad09c667d8b33fc24d663d5ed56421b7"
+          }
         ]
       },
       "content": "Full original checkpoint B directory including all builds, experiments, logs and visualizations. The Git repository already contains the curated v022 continuation state."

@@ -1,8 +1,8 @@
 # 发布到 GitHub 与 Hugging Face
 
-远端私有仓库已创建为 `penn-alt/wanchuang-ground-arc3d`。当前 GitHub token 缺少 `Contents: Read and write`，因此尚未推送；Hugging Face 不再是必需条件，大数据包改由 GitHub Release 分卷发布。
+代码、tag 和 Git LFS 已推送到私有 GitHub 仓库 `penn-alt/wanchuang-ground-arc3d`。两个大数据包上传到私有 Hugging Face Dataset `hypGoCqr/wanchuang-ground-artifacts`；GitHub Release 分卷方案保留为可选备份。
 
-## 1. 上传外部归档到 GitHub Release
+## 1. 上传外部归档到 Hugging Face（主方案）
 
 先确认 `archive-bundles/` 中包含：
 
@@ -11,17 +11,18 @@
 
 并且 `config/external_artifacts.json` 已填入真实 SHA-256。
 
-给 GitHub token 添加对 `penn-alt/wanchuang-ground-arc3d` 的 `Contents: Read and write` 后：
+完成 `hf auth login` 或设置 `HF_TOKEN` 后：
 
 ```bash
-export GITHUB_TOKEN=<token>
-python scripts/upload_github_release.py \
-  --repo penn-alt/wanchuang-ground-arc3d \
-  --tag checkpoint-data-v1 \
-  --archive-dir /root/autodl-tmp/hyp/wanchuang_ground/migration_bundles
+export HF_TOKEN=<token>
+python scripts/upload_to_hf.py \
+  --repo-id hypGoCqr/wanchuang-ground-artifacts \
+  --archive-dir /root/autodl-tmp/hyp/wanchuang_ground/migration_bundles \
+  --archive checkpoint_a_input.tar.zst \
+  --archive checkpoint_b_input_v022_full.tar.zst
 ```
 
-脚本会上传 checkpoint A 的两个分卷、checkpoint B 完整快照和分卷校验文件，并跳过已存在附件。
+脚本按 Hugging Face 大文件分块协议上传 checkpoint A 和 checkpoint B 完整快照。
 
 ## 2. 推送到私有 GitHub 仓库
 

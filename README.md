@@ -16,9 +16,10 @@ git lfs pull
 python scripts/prepare_arc3d.py --dest /data/tools/ARC3D
 
 # 2. 从本地介质或私有 Hugging Face 下载外部数据包
-export GITHUB_TOKEN=<token-with-contents-read-write>
+export HF_TOKEN=<private-hf-read-token>
 python scripts/fetch_artifacts.py \
-  --id checkpoint-a-v001 --source github_release \
+  --id checkpoint-a-v001 --source hf \
+  --repo-id hypGoCqr/wanchuang-ground-artifacts \
   --archive-dir ./archive-bundles --dest-root ./external
 
 # 3. 恢复项目、软链接和机器配置
@@ -44,7 +45,7 @@ python scripts/verify_environment.py --machine "$ASTRA_MACHINE" --arc3d-root /da
 
 ## 外部大数据
 
-checkpoint A 原始包、checkpoint B 完整历史快照、模型权重和环境压缩包不进入 Git。checkpoint 数据以小于 2 GB 的分卷归档存放在 GitHub Release `checkpoint-data-v1`，也支持离线 `tar.zst`。GitHub 仓库只保留可继续开发的代码、文字文件和经过挑选的 v022 二进制产物。
+checkpoint A 原始包、checkpoint B 完整历史快照、模型权重和环境压缩包不进入 Git。checkpoint 数据存放在私有 Hugging Face Dataset `hypGoCqr/wanchuang-ground-artifacts`，也支持离线 `tar.zst`。GitHub 仓库只保留可继续开发的代码、文字文件和经过挑选的 v022 二进制产物。
 
 ## 继续迭代
 

@@ -34,9 +34,14 @@ def upload_file(url: str, token: str, path: pathlib.Path) -> dict:
     connection.putheader("Content-Type", "application/octet-stream")
     connection.putheader("Content-Length", str(path.stat().st_size))
     connection.endheaders()
+    sent = 0
+    print(f"starting upload {path.name} ({path.stat().st_size} bytes)", flush=True)
     with path.open("rb") as stream:
         while block := stream.read(4 * 1024 * 1024):
             connection.send(block)
+            sent += len(block)
+            if sent % (128 * 1024 * 1024) < 4 * 1024 * 1024:
+                print(f"{path.name}: {sent}/{path.stat().st_size} bytes", flush=True)
     response = connection.getresponse()
     body = response.read()
     connection.close()
@@ -50,6 +55,7 @@ def main() -> None:
     parser.add_argument("--repo", default="penn-alt/wanchuang-ground-arc3d")
     parser.add_argument("--tag", default="checkpoint-data-v1")
     parser.add_argument("--archive-dir", type=pathlib.Path, required=True)
+    parser.add_argument("--asset", action="append", default=[], help="Upload only these asset names")
     args = parser.parse_args()
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if not token:
@@ -69,6 +75,11 @@ def main() -> None:
     for bundle in manifest["bundles"]:
         names += [part["file"] for part in bundle["release_parts"]]
     names.append("split_assets.sha256")
+    if args.asset:
+        unknown = sorted(set(args.asset) - set(names))
+        if unknown:
+            raise SystemExit(f"unknown release assets: {unknown}")
+        names = args.asset
     uploaded = []
     for name in names:
         if name in existing:

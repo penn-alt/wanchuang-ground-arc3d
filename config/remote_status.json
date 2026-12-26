@@ -6,13 +6,22 @@
     "url": "https://github.com/penn-alt/wanchuang-ground-arc3d",
     "visibility": "private",
     "created": true,
-    "pushed": false,
-    "blocker": "The provided fine-grained token can create/read repository metadata but lacks Contents: Read and write; git push and Contents API both return 403."
+    "pushed": true,
+    "pushed_commit": "42e7717",
+    "lfs_objects_uploaded": 182,
+    "release_data_uploaded": false,
+    "note": "Code, tag and Git LFS are published. Large checkpoint archives are being uploaded to Hugging Face instead of GitHub Release."
   },
   "huggingface": {
-    "dataset_repo": null,
-    "authenticated": false,
-    "blocker": "No Hugging Face credentials; archives remain local until a token is supplied or GitHub Contents write permits split Release assets."
+    "dataset_repo": "hypGoCqr/wanchuang-ground-artifacts",
+    "url": "https://huggingface.co/datasets/hypGoCqr/wanchuang-ground-artifacts",
+    "authenticated": true,
+    "private": true,
+    "upload_status": "verified",
+    "uploaded_files": [
+      {"name": "checkpoint_a_input.tar.zst", "bytes": 3072674967, "sha256": "8d15792b86c4f3b6ffb522a360104e5aed003b81b8e82b83367df225f9388b7d"},
+      {"name": "checkpoint_b_input_v022_full.tar.zst", "bytes": 1885730547, "sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e"}
+    ]
   },
   "local_archives": [
     "checkpoint_a_input.tar.zst",
