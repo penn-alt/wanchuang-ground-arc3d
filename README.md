@@ -4,7 +4,7 @@
 
 ## 快速恢复
 
-在另一台 Linux + NVIDIA GPU 电脑上，完整步骤见 [docs/RECOVERY_OTHER_MACHINE.md](docs/RECOVERY_OTHER_MACHINE.md)。核心流程是：
+在另一台 Linux + NVIDIA GPU 电脑上，从零开始恢复的全部步骤只使用根目录下的 **[RECOVERY.md](RECOVERY.md)**。
 
 ```bash
 git clone <repo-url> wanchuang_ground_arc3d
