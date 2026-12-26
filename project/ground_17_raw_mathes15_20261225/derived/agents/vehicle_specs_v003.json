@@ -1,0 +1,306 @@
+{
+  "schema": "vehicle-specs-v001",
+  "world_origin_global": [
+    1.0201375484466553,
+    -9.637520790100098,
+    0.0
+  ],
+  "support_model": "derived/geometry/ground_surface_v001.json measured ground; vehicle-mesh fits metric meshes",
+  "vehicles": [
+    {
+      "object_name": "Vehicle_MovingWhiteSedan",
+      "instance_token": "unannotated_car_00",
+      "category": "vehicle.car",
+      "dimensions_lwh_m": [
+        4.8,
+        1.85,
+        1.48
+      ],
+      "dimensions_evidence": {
+        "type": "LiDAR",
+        "source": "car_00 depth points, perspective mask dimensions, and SAM3D white sedan silhouette"
+      },
+      "static": false,
+      "poses": [
+        {
+          "timestamp_us": 101960256,
+          "location": [
+            -5.40111780166626,
+            27.764469146728516,
+            -0.030484964247975584
+          ],
+          "yaw": -0.7069680481742883
+        },
+        {
+          "timestamp_us": 102959911,
+          "location": [
+            -4.633749008178711,
+            27.108928680419922,
+            -0.0291488042596
+          ],
+          "yaw": -0.8505306014175983
+        },
+        {
+          "timestamp_us": 103962078,
+          "location": [
+            -3.90763521194458,
+            26.06256866455078,
+            -0.02750957221215931
+          ],
+          "yaw": -1.0015057299388865
+        },
+        {
+          "timestamp_us": 104959233,
+          "location": [
+            -3.3927316665649414,
+            25.169742584228516,
+            -0.02472000610486957
+          ],
+          "yaw": -1.0871309063488168
+        },
+        {
+          "timestamp_us": 105958889,
+          "location": [
+            -2.8984739780426025,
+            24.141376495361328,
+            -0.021324511688747272
+          ],
+          "yaw": -1.1693660872090326
+        },
+        {
+          "timestamp_us": 106958544,
+          "location": [
+            -2.531252861022949,
+            23.14025115966797,
+            -0.017262153741795738
+          ],
+          "yaw": -1.1839505400778145
+        },
+        {
+          "timestamp_us": 107958211,
+          "location": [
+            -2.168072462081909,
+            22.348419189453125,
+            -0.013995239911590941
+          ],
+          "yaw": -1.2134775187780944
+        },
+        {
+          "timestamp_us": 108958644,
+          "location": [
+            -1.878798007965088,
+            21.392658233642578,
+            -0.010079391939264451
+          ],
+          "yaw": -1.2005034979563902
+        },
+        {
+          "timestamp_us": 109960978,
+          "location": [
+            -1.4568370580673218,
+            20.51628303527832,
+            -0.006106229631192406
+          ],
+          "yaw": -1.073071899361295
+        },
+        {
+          "timestamp_us": 110961300,
+          "location": [
+            -1.1370000839233398,
+            20.02743148803711,
+            -0.0037956358435450054
+          ],
+          "yaw": 1.5204985429751743
+        },
+        {
+          "timestamp_us": 111961100,
+          "location": [
+            -0.9659607410430908,
+            30.267454147338867,
+            -0.03370954281512304
+          ],
+          "yaw": 1.455236008617556
+        },
+        {
+          "timestamp_us": 112960678,
+          "location": [
+            -0.10243022441864014,
+            28.940183639526367,
+            -0.033257781919807425
+          ],
+          "yaw": -1.0861119037766926
+        },
+        {
+          "timestamp_us": 113960456,
+          "location": [
+            0.13793200254440308,
+            28.17110824584961,
+            -0.03142437542960067
+          ],
+          "yaw": -1.2678804624560254
+        }
+      ],
+      "asset_source": "existing:/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_00_CAM_FRONT",
+      "asset_glb": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_00_CAM_FRONT/asset.glb",
+      "confidence": "lidar",
+      "review_reason": "Reviewed the car_00 cutout track in frames 0-12: one moving white sedan, with LiDAR depth following its turn toward the ramp.",
+      "camera": "CAM_FRONT",
+      "source_mask_path": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_00_CAM_FRONT/mask.png",
+      "source_sample_data_token": "15ce6ca2fb9a59a8b912350214ecbe84",
+      "source_timestamp": 109960978,
+      "pre_observation_motion_policy": "Enter from the far end of the driveway along the observed heading.",
+      "post_observation_motion_policy": "Continue along the ramp at the final observed heading and speed.",
+      "metric_mesh_path": "derived/agents/metric_meshes_v002/unannotated_car_00_v002.npz",
+      "fit": {
+        "source_glb": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_00_CAM_FRONT/asset.glb",
+        "scale_per_axis_lwh": [
+          4.805280897393148,
+          4.301132839633855,
+          4.633163639142361
+        ],
+        "scale_reason": "independent per-axis fit to the spec dimensions_lwh_m",
+        "front_sign": 1,
+        "front_choice": "asset: SAM3D builds every vehicle with its nose at the +Z end of its mesh; provisional: check the fronts sheet",
+        "canonical_gltf_to_vehicle_rotation": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "length_axis": "glb Z",
+        "front_checked": false,
+        "source_mesh_faces": 450836,
+        "final_mesh_faces": 80000,
+        "decimation": "independent quadric to <=80000 faces, nearest source vertex color",
+        "producer": "toolkit.vehicle_mesh",
+        "texture": {
+          "path": "derived/agents/metric_meshes_v002/unannotated_car_00_v002_albedo.png",
+          "size_px": 2048,
+          "covered_share": 0.714,
+          "nearest_camera_m": 3.1,
+          "source_vertices": 225436,
+          "method": "xatlas UVs; each texel the colour of the source vertex nearest its 3D point"
+        },
+        "silhouette_iou_400x225": {
+          "front_sign_+1": 0.2949897750511247,
+          "front_sign_-1": 0.2874873353596758
+        },
+        "silhouette_camera": "CAM_FRONT",
+        "silhouette_frame_index": 8,
+        "outline_caveat": "amodal metric mesh silhouette versus a possibly occluded segmentation mask"
+      },
+      "front_sign": 1,
+      "front_evidence": {
+        "type": "image-review",
+        "source": "derived/agents/fronts_v002.jpg: the asset-frame +Z front matches the visible nose/end orientation in the source crops"
+      }
+    },
+    {
+      "object_name": "Vehicle_ParkedWhiteSUV",
+      "instance_token": "unannotated_car_02",
+      "category": "vehicle.car",
+      "dimensions_lwh_m": [
+        4.9,
+        1.85,
+        1.6
+      ],
+      "dimensions_evidence": {
+        "type": "LiDAR",
+        "source": "car_02 frame-14 depth points and side-on SAM3D silhouette"
+      },
+      "static": true,
+      "poses": [
+        {
+          "timestamp_us": 115959800,
+          "location": [
+            -12.48466682434082,
+            24.96541404724121,
+            -0.009619484050295522
+          ],
+          "yaw": -3.031467223249479
+        }
+      ],
+      "asset_source": "existing:/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_02_CAM_FRONT",
+      "asset_glb": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_02_CAM_FRONT/asset.glb",
+      "confidence": "triangulated",
+      "review_reason": "Frames 12-14 show the same white vehicle beyond the left planting strip; its world position remains fixed while the camera advances.",
+      "camera": "CAM_FRONT",
+      "source_mask_path": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_02_CAM_FRONT/mask.png",
+      "source_sample_data_token": "f2f1400e483451c2a44aecb0087128c4",
+      "source_timestamp": 115959800,
+      "metric_mesh_path": "derived/agents/metric_meshes_v002/unannotated_car_02_v002.npz",
+      "fit": {
+        "source_glb": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_02_CAM_FRONT/asset.glb",
+        "scale_per_axis_lwh": [
+          4.903550336220822,
+          3.376799943997704,
+          4.754834669318705
+        ],
+        "scale_reason": "independent per-axis fit to the spec dimensions_lwh_m",
+        "front_sign": 1,
+        "front_choice": "asset: SAM3D builds every vehicle with its nose at the +Z end of its mesh; provisional: check the fronts sheet",
+        "canonical_gltf_to_vehicle_rotation": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "length_axis": "glb Z",
+        "front_checked": false,
+        "source_mesh_faces": 576712,
+        "final_mesh_faces": 40000,
+        "decimation": "independent quadric to <=40000 faces, nearest source vertex color",
+        "producer": "toolkit.vehicle_mesh",
+        "texture": {
+          "path": "derived/agents/metric_meshes_v002/unannotated_car_02_v002_albedo.png",
+          "size_px": 1024,
+          "covered_share": 0.733,
+          "nearest_camera_m": 13.0,
+          "source_vertices": 288310,
+          "method": "xatlas UVs; each texel the colour of the source vertex nearest its 3D point"
+        },
+        "silhouette_iou_400x225": {
+          "front_sign_+1": 0.046261682242990654,
+          "front_sign_-1": 0.04260768335273574
+        },
+        "silhouette_camera": "CAM_FRONT",
+        "silhouette_frame_index": 14,
+        "outline_caveat": "amodal metric mesh silhouette versus a possibly occluded segmentation mask"
+      },
+      "front_sign": 1,
+      "front_evidence": {
+        "type": "image-review",
+        "source": "derived/agents/fronts_v002.jpg: the asset-frame +Z front matches the visible nose/end orientation in the source crops"
+      }
+    }
+  ],
+  "excluded": [],
+  "limitations": [
+    "There are no instance annotations; both vehicle identities and type labels come from SAM 3 tracks, depth points, and frame review.",
+    "Vehicle widths are less constrained than lengths and heights because only one front-facing camera observes them.",
+    "The moving sedan is occluded during part of the turn; poses after frame 12 follow its final observed direction."
+  ],
+  "producer_vehicle_mesh": "toolkit.vehicle_mesh"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "plane": "plane_00",
+    "camera": "CAM_FRONT",
+    "index": 3,
+    "filename": "samples/CAM_FRONT/000003.png"
+  },
+  {
+    "plane": "plane_01",
+    "camera": "CAM_FRONT",
+    "index": 3,
+    "filename": "samples/CAM_FRONT/000003.png"
+  },
+  {
+    "plane": "plane_02",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_03",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_04",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_05",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_06",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_07",
+    "camera": "CAM_FRONT",
+    "index": 3,
+    "filename": "samples/CAM_FRONT/000003.png"
+  },
+  {
+    "plane": "plane_08",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_09",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_10",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_11",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_12",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_13",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_14",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_15",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_16",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_17",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "plane": "plane_18",
+    "camera": "CAM_FRONT",
+    "index": 3,
+    "filename": "samples/CAM_FRONT/000003.png"
+  },
+  {
+    "plane": "plane_19",
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  }
+]

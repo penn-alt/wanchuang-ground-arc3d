@@ -1,0 +1,75 @@
+{
+  "id": "Building_RightTower",
+  "kind": "building",
+  "front_start_xy": [
+    5.48353726038955,
+    32.29830984918436
+  ],
+  "front_tangent_xy": [
+    0.10990297222491348,
+    -0.9939423206082584
+  ],
+  "inward_xy": [
+    0.9939423206082584,
+    0.10990297222491348
+  ],
+  "width_m": 21.5,
+  "depth_m": 11.0,
+  "height_m": 17.5,
+  "base_z": -0.032293021097878065,
+  "floors": 4,
+  "bay_count": 7,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.6,
+    0.59,
+    0.56
+  ],
+  "side_colors": {
+    "front": [
+      0.6,
+      0.59,
+      0.56
+    ],
+    "start": [
+      0.58,
+      0.58,
+      0.55
+    ],
+    "end": [
+      0.56,
+      0.57,
+      0.55
+    ],
+    "back": [
+      0.55,
+      0.56,
+      0.54
+    ]
+  },
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "building_00 masks projected onto frames 3-9 depth points place the visible facade on t about -9 m; facade plane F2 gives s 13.1-31.3 m",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "building_00 depth-point s range 10.4-30.2 m extended to the visible end return at s 31.5 m",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "rear wall is occluded; 11 m preserves room behind the visible long facade",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "roof is cropped in frames 3-9; four storeys and 17.5 m follow the window scale and neighbouring block",
+      "confidence": "assumed"
+    },
+    "facade": {
+      "source": "frames 3-9 show smooth off-white metal/stone panels, broad dark glazing and three pink infill panels; the lower facade is completed by composite Building_RightAtriumFacade",
+      "confidence": "image-review"
+    }
+  }
+}

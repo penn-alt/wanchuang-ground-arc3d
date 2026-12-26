@@ -1,0 +1,7 @@
+{
+  "producer": "toolkit.ingest",
+  "schema": "astra-annotations-v001",
+  "frame": "world_v001 local coordinates (nuScenes global minus origin), each keyframe corrected by derived/geometry/pose_corrections_v001.json",
+  "fields": "translation_local: box centre (m); rotation_wxyz: box orientation; size_wlh: nuScenes width, length, height",
+  "annotations": []
+}

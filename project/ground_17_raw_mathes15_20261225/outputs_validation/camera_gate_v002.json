@@ -1,0 +1,21 @@
+{
+  "producer": "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_modules/apply_cameras_v001.py",
+  "blend_file": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/ground_17_raw_mathes15_v002.blend",
+  "method": "Open Blender camera projection vs calibrated K[R|t], 36 independent camera-local probes per timestamp",
+  "cameras": {
+    "CAM_FRONT": {
+      "points": 540,
+      "rms_px": 0.22026371481267148,
+      "max_px": 0.6250748470959947,
+      "max_camera_translation_error_m": 8.225580811936297e-07,
+      "source_width": 1280,
+      "source_height": 720
+    }
+  },
+  "overall": {
+    "rms_px": 0.22026371481267148,
+    "max_px": 0.6250748470959947,
+    "passed_subpixel": false
+  },
+  "scope": "Numeric calibration consistency only; does not measure reconstructed geometry/source image fidelity."
+}

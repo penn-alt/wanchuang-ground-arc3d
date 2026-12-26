@@ -1,0 +1,53 @@
+{
+  "id": "Building_FarRightTower",
+  "kind": "building",
+  "front_start_xy": [
+    2.6954581804063693,
+    84.80999059779266
+  ],
+  "front_tangent_xy": [
+    0.10990297222491348,
+    -0.9939423206082584
+  ],
+  "inward_xy": [
+    0.9939423206082584,
+    0.10990297222491348
+  ],
+  "width_m": 26.0,
+  "depth_m": 12.0,
+  "height_m": 24.0,
+  "base_z": 0.7045784086816522,
+  "floors": 6,
+  "bay_count": 11,
+  "style": "tower_grid",
+  "arched_windows": false,
+  "brick_color": [
+    0.58,
+    0.6,
+    0.61
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "Frames 0-5 show a pale multi-storey block beyond the right driveway trees; facade planes plane_05/plane_07/plane_13 place the far front.",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "SAM mask projected spans and nearby LiDAR facade endpoints",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "occluded side walls assumed from the street-wall offset and neighbouring towers",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "frame roofline comparison and upper LiDAR percentile",
+      "confidence": "triangulated"
+    },
+    "facade": {
+      "source": "frame review against the single visible front",
+      "confidence": "image-review"
+    }
+  }
+}

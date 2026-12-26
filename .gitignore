@@ -1,0 +1,14 @@
+external/
+archive-bundles/
+*.tar
+*.tar.zst
+*.zst
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.tokens/
+*.log
+*.claim
+*.blend1

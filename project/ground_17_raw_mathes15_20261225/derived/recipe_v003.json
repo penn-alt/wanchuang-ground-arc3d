@@ -1,0 +1,15 @@
+{
+  "vehicles": "derived/agents/vehicle_specs_v004.json",
+  "street": "derived/static/street_specs_v002.json",
+  "rear_road": null,
+  "buildings": "derived/buildings/building_inventory_v003.json",
+  "tiles": "derived/materials/surface_tiles_v003.json",
+  "outline_jobs": [
+    "derived/cameras/outline_jobs_v001.json"
+  ],
+  "overrides": null,
+  "objects": "derived/objects_v002.json",
+  "notes": "Right foreground building iteration: measured facade plane, smooth panel/facade composite, sloped concrete terrace, rust plates and complete terrace/return railing.",
+  "walls": "derived/buildings/walls_v001.json",
+  "composites": "derived/composites/composites_v001.json"
+}

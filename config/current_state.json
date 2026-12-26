@@ -1,0 +1,16 @@
+{
+  "checkpoint": "checkpoint_b_input",
+  "latest_scene": "v022",
+  "latest_recipe": "derived/recipe_v022.json",
+  "latest_buildings": "derived/buildings/building_inventory_v008.json",
+  "latest_composites": "derived/composites/composites_v006.json",
+  "latest_street": "derived/static/street_specs_v011.json",
+  "latest_objects": "derived/objects_v008.json",
+  "vehicles": "removed for building-focused iteration",
+  "artifact_dir": "artifacts/v022",
+  "visualization": "visualization/left_gatehouse_iteration_v022",
+  "known_bypasses": [
+    "b004_empty_vehicle_spec_for_building_iteration",
+    "b009_left_gatehouse_visual_render"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "Building_ForwardMain",
+  "kind": "building",
+  "front_start_xy": [
+    8.228393253903555,
+    43.87007572889651
+  ],
+  "front_tangent_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "inward_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "width_m": 11.0,
+  "depth_m": 11.0,
+  "height_m": 20.0,
+  "base_z": 0.0013625431664651586,
+  "floors": 6,
+  "bay_count": 5,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.43,
+    0.42,
+    0.37
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "corrected building_04 and building_01/06 points consistently place the forward facade at s 42-43 m over t -13 to -2 m",
+      "confidence": "lidar"
+    },
+    "width": {
+      "source": "corrected facade-point t range -13.6 to -2.3 m",
+      "confidence": "lidar"
+    },
+    "depth": {
+      "source": "side returns and facade plane behind s 43 m support an 11 m block",
+      "confidence": "triangulated"
+    },
+    "height": {
+      "source": "lower five glazing rows are visible to at least 12 m and the roof is cropped; six storeys and 20 m are used",
+      "confidence": "assumed"
+    },
+    "facade": {
+      "source": "Frames 0-12 corrected depth view: beige-gray concrete panel grid with irregular vertical/horizontal glazing, pale frames and turquoise infill panes.",
+      "confidence": "image-review"
+    }
+  },
+  "side_colors": {
+    "front": [
+      0.43,
+      0.42,
+      0.37
+    ],
+    "start": [
+      0.42,
+      0.41,
+      0.36
+    ],
+    "end": [
+      0.41,
+      0.4,
+      0.35
+    ],
+    "back": [
+      0.4,
+      0.39,
+      0.34
+    ]
+  }
+}

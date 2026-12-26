@@ -1,0 +1,150 @@
+{
+  "blend": "runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/ground_17_raw_mathes15_v022.blend",
+  "recipe": "derived/recipe_v022.json",
+  "frames": [
+    {
+      "frame": 0,
+      "mae_before": 0.19111673533916473,
+      "mae_after": 0.1906578689813614,
+      "rmse_before": 0.24995824694633484,
+      "rmse_after": 0.24900108575820923
+    },
+    {
+      "frame": 1,
+      "mae_before": 0.19867825508117676,
+      "mae_after": 0.19799119234085083,
+      "rmse_before": 0.25710242986679077,
+      "rmse_after": 0.2559358477592468
+    },
+    {
+      "frame": 2,
+      "mae_before": 0.1896481066942215,
+      "mae_after": 0.1880880445241928,
+      "rmse_before": 0.24553358554840088,
+      "rmse_after": 0.24337197840213776
+    },
+    {
+      "frame": 3,
+      "mae_before": 0.1992807686328888,
+      "mae_after": 0.19670653343200684,
+      "rmse_before": 0.2486715018749237,
+      "rmse_after": 0.24506211280822754
+    },
+    {
+      "frame": 4,
+      "mae_before": 0.1916397511959076,
+      "mae_after": 0.19166652858257294,
+      "rmse_before": 0.24039067327976227,
+      "rmse_after": 0.24002483487129211
+    },
+    {
+      "frame": 5,
+      "mae_before": 0.19348320364952087,
+      "mae_after": 0.19365958869457245,
+      "rmse_before": 0.2423105090856552,
+      "rmse_after": 0.24209988117218018
+    },
+    {
+      "frame": 6,
+      "mae_before": 0.1839922070503235,
+      "mae_after": 0.18381470441818237,
+      "rmse_before": 0.2323089838027954,
+      "rmse_after": 0.23120975494384766
+    },
+    {
+      "frame": 7,
+      "mae_before": 0.16769680380821228,
+      "mae_after": 0.16681160032749176,
+      "rmse_before": 0.21479636430740356,
+      "rmse_after": 0.21371226012706757
+    },
+    {
+      "frame": 8,
+      "mae_before": 0.17501848936080933,
+      "mae_after": 0.1696566343307495,
+      "rmse_before": 0.2259865552186966,
+      "rmse_after": 0.21893194317817688
+    },
+    {
+      "frame": 9,
+      "mae_before": 0.17330022156238556,
+      "mae_after": 0.16442656517028809,
+      "rmse_before": 0.22321443259716034,
+      "rmse_after": 0.21244482696056366
+    },
+    {
+      "frame": 10,
+      "mae_before": 0.17051248252391815,
+      "mae_after": 0.162062868475914,
+      "rmse_before": 0.21875682473182678,
+      "rmse_after": 0.20890511572360992
+    },
+    {
+      "frame": 11,
+      "mae_before": 0.15870168805122375,
+      "mae_after": 0.1513354331254959,
+      "rmse_before": 0.2073841691017151,
+      "rmse_after": 0.19945907592773438
+    },
+    {
+      "frame": 12,
+      "mae_before": 0.15916873514652252,
+      "mae_after": 0.15149357914924622,
+      "rmse_before": 0.2086952030658722,
+      "rmse_after": 0.20105920732021332
+    },
+    {
+      "frame": 13,
+      "mae_before": 0.15891648828983307,
+      "mae_after": 0.1489381045103073,
+      "rmse_before": 0.21002362668514252,
+      "rmse_after": 0.1964670866727829
+    },
+    {
+      "frame": 14,
+      "mae_before": 0.1750635951757431,
+      "mae_after": 0.16501502692699432,
+      "rmse_before": 0.23174984753131866,
+      "rmse_after": 0.22007086873054504
+    }
+  ],
+  "gate_crop_xyxy": [
+    0,
+    0,
+    1100,
+    720
+  ],
+  "mean_mae_before_v021": 0.1790811687707901,
+  "mean_mae_after_v022": 0.17482161819934844,
+  "late_mean_mae_before_v021": 0.16729731298983097,
+  "late_mean_mae_after_v022": 0.1599674765020609,
+  "semantic_multi_view_checks": {
+    "canopy_roof_height_z_m": {
+      "median": 5.1702,
+      "max_view_spread": 0.0412
+    },
+    "canopy_roof_s_range_m": {
+      "q10_q90": [
+        25.5204,
+        4.9677,
+        36.4273
+      ]
+    },
+    "entrance_s_stability_m": [
+      0.1447,
+      0.4952,
+      0.1748
+    ],
+    "left_column_s_stability_m": [
+      0.7526,
+      0.0132,
+      0.1543
+    ],
+    "gatehouse_body_s_stability_m": [
+      0.0578,
+      0.2011,
+      0.3125
+    ],
+    "conclusion": "Canopy underside is a stable z about 5.2 m plane spanning about s 22-37 m; entrance sits at s about 29.4 m, t about 8.9 m; large support is at s about 22.3 m, t 6.7 m; body/corner is at s about 29.3-31.4 m, t 7.7-10.0 m."
+  }
+}

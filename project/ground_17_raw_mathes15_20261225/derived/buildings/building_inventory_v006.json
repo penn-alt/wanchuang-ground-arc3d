@@ -1,0 +1,24 @@
+{
+  "objects": [
+    {
+      "id": "Building_RightTower",
+      "path": "derived/buildings/Building_RightTower/spec_v004.json"
+    },
+    {
+      "id": "Building_NearLeftLow",
+      "path": "derived/buildings/Building_NearLeftLow/spec_v005.json"
+    },
+    {
+      "id": "Building_Gatehouse",
+      "path": "derived/buildings/Building_Gatehouse/spec_v003.json"
+    },
+    {
+      "id": "Building_ForwardMain",
+      "path": "derived/buildings/Building_ForwardMain/spec_v001.json"
+    },
+    {
+      "id": "Building_DistantPinkTower",
+      "path": "derived/buildings/Building_DistantPinkTower/spec_v003.json"
+    }
+  ]
+}

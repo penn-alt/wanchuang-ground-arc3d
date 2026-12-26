@@ -1,0 +1,322 @@
+{
+  "producer": "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_modules/apply_static_v006.py",
+  "spec": "derived/static/street_specs_v009.json",
+  "terrain": "derived/static/ground_mesh_v001.json",
+  "rows": [
+    {
+      "id": "Tree_L02",
+      "source_base_z": 0.18098612949999993,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.1510453224182129,
+      "delta_m": -0.029940813779830933,
+      "actual_geometry_base_z_before": 0.18098613619804382,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L03",
+      "source_base_z": 0.1980638521,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.1683034896850586,
+      "delta_m": -0.029760360717773438,
+      "actual_geometry_base_z_before": 0.19806385040283203,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L04",
+      "source_base_z": 0.16388840519999992,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.13419771194458008,
+      "delta_m": -0.0296906977891922,
+      "actual_geometry_base_z_before": 0.16388840973377228,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L05",
+      "source_base_z": 0.19698817800000007,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.16742467880249023,
+      "delta_m": -0.029563501477241516,
+      "actual_geometry_base_z_before": 0.19698818027973175,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L06",
+      "source_base_z": 0.27133387800000003,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.24182605743408203,
+      "delta_m": -0.029507815837860107,
+      "actual_geometry_base_z_before": 0.27133387327194214,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L07",
+      "source_base_z": 0.1360325290999999,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.1061854362487793,
+      "delta_m": -0.02984708547592163,
+      "actual_geometry_base_z_before": 0.13603252172470093,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L08",
+      "source_base_z": 0.19105413799999982,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.1609330177307129,
+      "delta_m": -0.03012111783027649,
+      "actual_geometry_base_z_before": 0.19105413556098938,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L09",
+      "source_base_z": 0.1367742924999999,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.10718297958374023,
+      "delta_m": -0.029591307044029236,
+      "actual_geometry_base_z_before": 0.13677428662776947,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L12",
+      "source_base_z": 0.012827341000000023,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.027043819427490234,
+      "delta_m": -0.0398711608722806,
+      "actual_geometry_base_z_before": 0.012827341444790363,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L15",
+      "source_base_z": 0.06625572135000002,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.1926259994506836,
+      "delta_m": 0.1349768526852131,
+      "actual_geometry_base_z_before": 0.057649146765470505,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L16",
+      "source_base_z": 0.03690573425,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.2396092414855957,
+      "delta_m": 0.2272500190883875,
+      "actual_geometry_base_z_before": 0.012359222397208214,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L17",
+      "source_base_z": 0.05344025492499996,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.25281715393066406,
+      "delta_m": 0.22369547002017498,
+      "actual_geometry_base_z_before": 0.029121683910489082,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L18",
+      "source_base_z": 0.05365624264999996,
+      "status": "supported",
+      "surface": "Sidewalk_left",
+      "support_z": 0.19365453720092773,
+      "delta_m": 0.16452286206185818,
+      "actual_geometry_base_z_before": 0.029131675139069557,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L21",
+      "source_base_z": -0.024321721624999994,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.05431842803955078,
+      "delta_m": -0.029996706172823906,
+      "actual_geometry_base_z_before": -0.024321721866726875,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L24",
+      "source_base_z": 0.009854193000000006,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.02015542984008789,
+      "delta_m": -0.030009622685611248,
+      "actual_geometry_base_z_before": 0.009854192845523357,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "TrafficCone_00",
+      "source_base_z": 0.002120177131694618,
+      "status": "supported",
+      "surface": "Metric_ground_and_road",
+      "support_z": 0.0027599334716796875,
+      "delta_m": 0.0006397563399850696,
+      "actual_geometry_base_z_before": 0.002120177131694618,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "TrafficCone_01",
+      "source_base_z": 0.003952607762176331,
+      "status": "supported",
+      "surface": "Metric_ground_and_road",
+      "support_z": 0.00376129150390625,
+      "delta_m": -0.00019131625827008107,
+      "actual_geometry_base_z_before": 0.003952607762176331,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "TrafficCone_02",
+      "source_base_z": -0.023487930993872214,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.015515327453613281,
+      "delta_m": 0.007972603540258933,
+      "actual_geometry_base_z_before": -0.023487930993872214,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "TrafficCone_03",
+      "source_base_z": 0.011174371359468001,
+      "status": "supported",
+      "surface": "Metric_ground_and_road",
+      "support_z": 0.011182785034179688,
+      "delta_m": 8.413674711686345e-06,
+      "actual_geometry_base_z_before": 0.011174371359468001,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "TrafficCone_04",
+      "source_base_z": -0.02343883389054149,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.019336700439453125,
+      "delta_m": 0.0041021334510883654,
+      "actual_geometry_base_z_before": -0.02343883389054149,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "TrafficCone_05",
+      "source_base_z": -0.02599005214322051,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.011613845825195312,
+      "delta_m": 0.014376206318025199,
+      "actual_geometry_base_z_before": -0.02599005214322051,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Lamp_Ramp",
+      "source_base_z": -0.030535797281192573,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.06046009063720703,
+      "delta_m": -0.02992429335601446,
+      "actual_geometry_base_z_before": -0.030535797281192573,
+      "method": "extend base profile retaining finial"
+    },
+    {
+      "id": "Lamp_Gate",
+      "source_base_z": -0.01859146570353619,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.05859375,
+      "delta_m": -0.04000228429646381,
+      "actual_geometry_base_z_before": -0.01859146570353619,
+      "method": "extend base profile retaining finial"
+    },
+    {
+      "id": "Tree_L10",
+      "source_base_z": 0.077,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.06853914260864258,
+      "delta_m": -0.008460856974124908,
+      "actual_geometry_base_z_before": 0.07699999958276749,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L11",
+      "source_base_z": 0.761,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.7611489295959473,
+      "delta_m": 0.06482040882110596,
+      "actual_geometry_base_z_before": 0.6963285207748413,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L13",
+      "source_base_z": -0.038,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.029588699340820312,
+      "delta_m": 0.08755700290203094,
+      "actual_geometry_base_z_before": -0.11714570224285126,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L14",
+      "source_base_z": 0.889,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.8886861801147461,
+      "delta_m": 0.015619277954101562,
+      "actual_geometry_base_z_before": 0.8730669021606445,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L19",
+      "source_base_z": 0.014,
+      "status": "supported",
+      "surface": "Metric_ground_and_road",
+      "support_z": 0.014516830444335938,
+      "delta_m": 0.04378948546946049,
+      "actual_geometry_base_z_before": -0.02927265502512455,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L26",
+      "source_base_z": -0.019,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": -0.04895353317260742,
+      "delta_m": -0.02995353378355503,
+      "actual_geometry_base_z_before": -0.01899999938905239,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "Tree_L28",
+      "source_base_z": 0.002,
+      "status": "supported",
+      "surface": "Mainland_LiDAR_ground",
+      "support_z": 0.0016579627990722656,
+      "delta_m": -0.000342037295922637,
+      "actual_geometry_base_z_before": 0.0020000000949949026,
+      "method": "translate complete static object to actual support"
+    },
+    {
+      "id": "LeftVerge_Grass",
+      "source_base_z": 0.0451008136712196,
+      "status": "supported",
+      "surface": "Sidewalk_left",
+      "support_z": 0.18510055541992188,
+      "delta_m": 0.13999974174870228,
+      "actual_geometry_base_z_before": 0.0451008136712196,
+      "method": "translate complete static object to actual support"
+    }
+  ],
+  "summary": {
+    "supported": 31,
+    "unmeasured": 0,
+    "max_adjustment_m": 0.2272500190883875
+  }
+}

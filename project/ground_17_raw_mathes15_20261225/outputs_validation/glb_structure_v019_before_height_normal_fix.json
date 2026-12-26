@@ -1,0 +1,61 @@
+{
+  "producer": "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_modules/export_scene_v002.py",
+  "output": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/exports/ground_17_raw_mathes15_v019_before_height_normal_fix.glb",
+  "native_export": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/exports/ground_17_raw_mathes15_v019_before_height_normal_fix_native_frame_clock.glb",
+  "global_animation_time_offset_subtracted_s": 0.5,
+  "meshes": 110,
+  "nodes": 141,
+  "cameras": 1,
+  "animations": 1,
+  "animation_channels": 2,
+  "animation_inputs": [
+    {
+      "accessor": 651,
+      "keys": 15,
+      "native_span_s": [
+        0.5,
+        14.499544143676758
+      ],
+      "source_aligned_span_s": [
+        0.0,
+        13.999544143676758
+      ]
+    }
+  ],
+  "active_animated_object_spans": {
+    "CAM_FRONT": [
+      0.0,
+      13.999544143676758
+    ]
+  },
+  "camera_spans": {
+    "CAM_FRONT": {
+      "expected_s": [
+        0.0,
+        13.999544
+      ],
+      "tracks": [
+        {
+          "path": "translation",
+          "first_s": 0.0,
+          "last_s": 13.999544143676758,
+          "keys": 15,
+          "interpolation": "LINEAR"
+        },
+        {
+          "path": "rotation",
+          "first_s": 0.0,
+          "last_s": 13.999544143676758,
+          "keys": 15,
+          "interpolation": "LINEAR"
+        }
+      ]
+    }
+  },
+  "vehicle_color_primitives": [],
+  "colored_vehicle_objects_expected": 0,
+  "failures": [],
+  "passed": true,
+  "scope": "GLB structure, source clock spans, camera extras and vehicle COLOR_0 presence; visual appearance requires viewer review.",
+  "bytes": 29840400
+}

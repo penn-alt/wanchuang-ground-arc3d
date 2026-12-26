@@ -1,0 +1,53 @@
+{
+  "id": "Building_Gatehouse",
+  "kind": "building",
+  "front_start_xy": [
+    2.456389953620393,
+    50.57633980821223
+  ],
+  "front_tangent_xy": [
+    0.10990297222491348,
+    -0.9939423206082584
+  ],
+  "inward_xy": [
+    0.9939423206082584,
+    0.10990297222491348
+  ],
+  "width_m": 4.0,
+  "depth_m": 4.0,
+  "height_m": 3.2,
+  "base_z": -0.00442093029711381,
+  "floors": 1,
+  "bay_count": 2,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.62,
+    0.64,
+    0.63
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "Frames 10-14 and the barrier/guard-booth depth points at the driveway gate.",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "SAM mask projected spans and nearby LiDAR facade endpoints",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "occluded side walls assumed from the street-wall offset and neighbouring towers",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "frame roofline comparison and upper LiDAR percentile",
+      "confidence": "triangulated"
+    },
+    "facade": {
+      "source": "frame review against the single visible front",
+      "confidence": "image-review"
+    }
+  }
+}

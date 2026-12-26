@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "missing": [],
+  "state": {
+    "checkpoint": "checkpoint_b_input",
+    "latest_scene": "v022",
+    "latest_recipe": "derived/recipe_v022.json",
+    "latest_buildings": "derived/buildings/building_inventory_v008.json",
+    "latest_composites": "derived/composites/composites_v006.json",
+    "latest_street": "derived/static/street_specs_v011.json",
+    "latest_objects": "derived/objects_v008.json",
+    "vehicles": "removed for building-focused iteration",
+    "artifact_dir": "artifacts/v022",
+    "visualization": "visualization/left_gatehouse_iteration_v022",
+    "known_bypasses": [
+      "b004_empty_vehicle_spec_for_building_iteration",
+      "b009_left_gatehouse_visual_render"
+    ]
+  },
+  "overlay_files": [
+    {
+      "path": "overlays/arc3d/docs/spec_formats.md",
+      "sha256": "a106c4bf9ac5111695da5131221445a518387e480d708a6bda77dd05910ea825"
+    },
+    {
+      "path": "overlays/arc3d/scripts/prepare_ground_scene.py",
+      "sha256": "38d961d6e51f087fdded98742312d0e6505bc0d93db65c5568bf77e6460e7415"
+    },
+    {
+      "path": "overlays/arc3d/toolkit/blender_modules/apply_static_v003.py",
+      "sha256": "8af76e7a8c9112f3381c92665d7aeacc5b52e247bd6242867bfc43bcf4055824"
+    },
+    {
+      "path": "overlays/arc3d/toolkit/specs.py",
+      "sha256": "e2ae8cd019aef19af84180e3950e08dd21ad93adf8bd8d088d71074d703d2708"
+    }
+  ],
+  "external_artifacts": [
+    {
+      "id": "checkpoint-a-v001",
+      "archive": "checkpoint_a_input.tar.zst",
+      "configured_sha256": "8d15792b86c4f3b6ffb522a360104e5aed003b81b8e82b83367df225f9388b7d",
+      "exists": true,
+      "actual_sha256": "8d15792b86c4f3b6ffb522a360104e5aed003b81b8e82b83367df225f9388b7d",
+      "sha_match": true
+    },
+    {
+      "id": "checkpoint-b-v022-full",
+      "archive": "checkpoint_b_input_v022_full.tar.zst",
+      "configured_sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e",
+      "exists": true,
+      "actual_sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e",
+      "sha_match": true
+    },
+    {
+      "id": "model-assets-v001",
+      "archive": "model_assets_and_env_notes.tar.zst",
+      "configured_sha256": null,
+      "exists": false
+    }
+  ]
+}

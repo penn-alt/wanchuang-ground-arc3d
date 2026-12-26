@@ -1,0 +1,20 @@
+{
+  "producer": "toolkit.outline_jobs",
+  "source_spec": "derived/agents/vehicle_specs_v004.json",
+  "masks": [
+    {
+      "object_name": "Vehicle_MovingWhiteSedan",
+      "path": "derived/evidence/agent_source_masks_v001/Vehicle_MovingWhiteSedan_primary_00_mask.png",
+      "original_path": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_00_CAM_FRONT/mask.png",
+      "sha256": "ec95e3a6a68bd4fe3f1cc7f7714c07bfa33030582cf0848ab37796ce0e0e35c9",
+      "bytes": 1496
+    },
+    {
+      "object_name": "Vehicle_ParkedWhiteSUV",
+      "path": "derived/evidence/agent_source_masks_v001/Vehicle_ParkedWhiteSUV_primary_00_mask.png",
+      "original_path": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/runtime/inputs/03_assets/data_01/ground_17_raw_mathes15/assets/car_02_CAM_FRONT/mask.png",
+      "sha256": "4a782e0dc4eff65f1aaa6e72405190d92dba56158dc2d1a2081e1cd234d8886b",
+      "bytes": 1324
+    }
+  ]
+}

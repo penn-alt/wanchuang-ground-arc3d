@@ -1,0 +1,22 @@
+{
+  "schema": "wanchuang-checkpoint-lock-v001",
+  "checkpoint_a": {
+    "bundle": "checkpoint_a_input.tar.zst",
+    "archive_root": "checkpoint_a_input",
+    "verified_checksum_entries": 1557,
+    "checksum_file": "config/source_checkpoint_a_checksums.sha256",
+    "read_only": true
+  },
+  "arc3d": {
+    "upstream": "https://github.com/nicolasugrinovic/ARC3D.git",
+    "commit": "aa1b402f4999c46cf78b5f61d5f23cba9ba50988",
+    "local_overlay": "overlays/arc3d",
+    "license": "CC BY-NC 4.0"
+  },
+  "machine_tooling": {
+    "blender": "5.2.1-linux-x64",
+    "codex": "0.164.0-alpha.11.1",
+    "sam3d_commit": "f91db41",
+    "sam3d_constraints": "config/sam3d_constraints.txt"
+  }
+}

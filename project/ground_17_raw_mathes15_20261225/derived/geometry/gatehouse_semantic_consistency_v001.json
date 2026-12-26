@@ -1,0 +1,446 @@
+{
+  "schema": "gatehouse-semantic-consistency-v001",
+  "coordinate_note": "Every per-frame pseudo-LiDAR point had that frame's ego_path_local added before the world-space mask projection.",
+  "segmentation": {
+    "prompts_run": [
+      "gatehouse",
+      "canopy",
+      "security booth",
+      "guard booth",
+      "roof",
+      "building",
+      "entrance",
+      "porch",
+      "awning",
+      "pillar",
+      "column",
+      "door"
+    ],
+    "useful_mask_counts": {
+      "roof": 15,
+      "awning": 7,
+      "entrance": 8,
+      "pillar": 6,
+      "column": 6
+    },
+    "empty_prompts": [
+      "gatehouse",
+      "canopy",
+      "security booth",
+      "guard booth",
+      "porch",
+      "door"
+    ]
+  },
+  "components": {
+    "canopy_roof": {
+      "name": "large left gate canopy roof",
+      "views": 8,
+      "frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "per_view_median_stz": [
+        {
+          "frame": 7,
+          "stz": [
+            31.5579,
+            5.9183,
+            5.1447
+          ],
+          "point_count": 668
+        },
+        {
+          "frame": 8,
+          "stz": [
+            30.4276,
+            5.8303,
+            5.1551
+          ],
+          "point_count": 840
+        },
+        {
+          "frame": 9,
+          "stz": [
+            29.3564,
+            5.902,
+            5.1591
+          ],
+          "point_count": 1133
+        },
+        {
+          "frame": 10,
+          "stz": [
+            28.55,
+            6.1998,
+            5.1678
+          ],
+          "point_count": 1531
+        },
+        {
+          "frame": 11,
+          "stz": [
+            28.292,
+            6.5961,
+            5.1857
+          ],
+          "point_count": 1833
+        },
+        {
+          "frame": 12,
+          "stz": [
+            28.8041,
+            6.7242,
+            5.1859
+          ],
+          "point_count": 1857
+        },
+        {
+          "frame": 13,
+          "stz": [
+            29.0323,
+            7.0442,
+            5.1771
+          ],
+          "point_count": 1670
+        },
+        {
+          "frame": 14,
+          "stz": [
+            29.8997,
+            7.1752,
+            5.1726
+          ],
+          "point_count": 1464
+        }
+      ],
+      "world_q10_stz": [
+        25.5204,
+        4.9677,
+        5.1031
+      ],
+      "world_median_stz": [
+        29.2336,
+        6.5328,
+        5.1733
+      ],
+      "world_q90_stz": [
+        36.4273,
+        8.4177,
+        5.2371
+      ],
+      "median_view_spread_stz": [
+        3.266,
+        1.3449,
+        0.0412
+      ]
+    },
+    "canopy_awning": {
+      "name": "awning-instance cross-check",
+      "views": 5,
+      "frames": [
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "per_view_median_stz": [
+        {
+          "frame": 7,
+          "stz": [
+            31.5777,
+            5.9237,
+            5.1446
+          ],
+          "point_count": 662
+        },
+        {
+          "frame": 8,
+          "stz": [
+            30.4386,
+            5.8353,
+            5.1552
+          ],
+          "point_count": 833
+        },
+        {
+          "frame": 9,
+          "stz": [
+            29.3615,
+            5.9202,
+            5.1592
+          ],
+          "point_count": 1130
+        },
+        {
+          "frame": 11,
+          "stz": [
+            28.292,
+            6.6092,
+            5.1858
+          ],
+          "point_count": 1827
+        },
+        {
+          "frame": 12,
+          "stz": [
+            28.7917,
+            6.7246,
+            5.1859
+          ],
+          "point_count": 1853
+        }
+      ],
+      "world_q10_stz": [
+        25.3574,
+        4.9098,
+        5.0957
+      ],
+      "world_median_stz": [
+        29.2317,
+        6.3356,
+        5.1725
+      ],
+      "world_q90_stz": [
+        36.7062,
+        8.2027,
+        5.2389
+      ],
+      "median_view_spread_stz": [
+        3.2857,
+        0.8893,
+        0.0413
+      ]
+    },
+    "entrance_door": {
+      "name": "glazed entrance door",
+      "views": 5,
+      "frames": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "per_view_median_stz": [
+        {
+          "frame": 10,
+          "stz": [
+            29.2319,
+            8.5119,
+            1.2905
+          ],
+          "point_count": 169
+        },
+        {
+          "frame": 11,
+          "stz": [
+            29.254,
+            8.5515,
+            1.2662
+          ],
+          "point_count": 231
+        },
+        {
+          "frame": 12,
+          "stz": [
+            29.3766,
+            8.9167,
+            1.1157
+          ],
+          "point_count": 256
+        },
+        {
+          "frame": 13,
+          "stz": [
+            29.3374,
+            8.923,
+            1.1993
+          ],
+          "point_count": 253
+        },
+        {
+          "frame": 14,
+          "stz": [
+            29.3676,
+            9.0071,
+            1.1368
+          ],
+          "point_count": 285
+        }
+      ],
+      "world_q10_stz": [
+        25.7968,
+        6.7926,
+        0.2396
+      ],
+      "world_median_stz": [
+        29.3281,
+        8.8091,
+        1.204
+      ],
+      "world_q90_stz": [
+        29.5427,
+        9.1878,
+        1.8993
+      ],
+      "median_view_spread_stz": [
+        0.1447,
+        0.4952,
+        0.1748
+      ]
+    },
+    "left_canopy_column": {
+      "name": "large left support column",
+      "views": 3,
+      "frames": [
+        11,
+        13,
+        14
+      ],
+      "per_view_median_stz": [
+        {
+          "frame": 11,
+          "stz": [
+            22.5066,
+            6.6762,
+            1.8459
+          ],
+          "point_count": 249
+        },
+        {
+          "frame": 13,
+          "stz": [
+            21.754,
+            6.6813,
+            1.8987
+          ],
+          "point_count": 2614
+        },
+        {
+          "frame": 14,
+          "stz": [
+            22.2423,
+            6.6682,
+            1.7445
+          ],
+          "point_count": 1673
+        }
+      ],
+      "world_q10_stz": [
+        21.2435,
+        6.6545,
+        0.8502
+      ],
+      "world_median_stz": [
+        22.0597,
+        6.6779,
+        1.8337
+      ],
+      "world_q90_stz": [
+        22.5737,
+        6.7037,
+        2.9169
+      ],
+      "median_view_spread_stz": [
+        0.7526,
+        0.0132,
+        0.1543
+      ]
+    },
+    "gatehouse_body_corner": {
+      "name": "gatehouse body/corner",
+      "views": 3,
+      "frames": [
+        11,
+        13,
+        14
+      ],
+      "per_view_median_stz": [
+        {
+          "frame": 11,
+          "stz": [
+            29.2676,
+            7.7193,
+            2.7438
+          ],
+          "point_count": 1872
+        },
+        {
+          "frame": 13,
+          "stz": [
+            29.2585,
+            7.7626,
+            2.9092
+          ],
+          "point_count": 2353
+        },
+        {
+          "frame": 14,
+          "stz": [
+            29.3163,
+            7.9204,
+            3.0563
+          ],
+          "point_count": 3097
+        }
+      ],
+      "world_q10_stz": [
+        29.1456,
+        7.6236,
+        1.0702
+      ],
+      "world_median_stz": [
+        29.2819,
+        7.7868,
+        2.9186
+      ],
+      "world_q90_stz": [
+        31.4015,
+        9.8704,
+        4.6664
+      ],
+      "median_view_spread_stz": [
+        0.0578,
+        0.2011,
+        0.3125
+      ]
+    }
+  },
+  "multi_view_checks": {
+    "canopy_roof_height_z_m": {
+      "median": 5.1702,
+      "max_view_spread": 0.0412
+    },
+    "canopy_roof_s_range_m": {
+      "q10_q90": [
+        25.5204,
+        4.9677,
+        36.4273
+      ]
+    },
+    "entrance_s_stability_m": [
+      0.1447,
+      0.4952,
+      0.1748
+    ],
+    "left_column_s_stability_m": [
+      0.7526,
+      0.0132,
+      0.1543
+    ],
+    "gatehouse_body_s_stability_m": [
+      0.0578,
+      0.2011,
+      0.3125
+    ],
+    "conclusion": "Canopy underside is a stable z about 5.2 m plane spanning about s 22-37 m; entrance sits at s about 29.4 m, t about 8.9 m; large support is at s about 22.3 m, t 6.7 m; body/corner is at s about 29.3-31.4 m, t 7.7-10.0 m."
+  }
+}

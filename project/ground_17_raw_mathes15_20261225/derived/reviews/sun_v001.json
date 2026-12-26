@@ -1,0 +1,19 @@
+{
+ "producer": "toolkit.review",
+ "file": "derived/light/sun_v001.json",
+ "sha256": "afe379dec8877984faf2dec88f8a876a2c525fe05f1ffd9cc2a33c343b689427",
+ "verdict": "accept",
+ "reason": "The source is overcast so azimuth is weak; the measured shadow contrast, world strength and sky-over-road ratio are retained from the images.",
+ "corrected_by": null,
+ "flags": [
+  {
+   "id": "sun",
+   "flag": "assumed_direction",
+   "level": "check",
+   "value": null,
+   "limit": null,
+   "message": "direction assumed: best agreement 0.04 < 0.25 and no sun disc in view"
+  }
+ ],
+ "time_utc": "2026-12-25T10:01:59+00:00"
+}

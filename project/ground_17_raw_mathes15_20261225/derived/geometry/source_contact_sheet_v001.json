@@ -1,0 +1,17 @@
+[
+  {
+    "camera": "CAM_FRONT",
+    "index": 0,
+    "filename": "samples/CAM_FRONT/000000.png"
+  },
+  {
+    "camera": "CAM_FRONT",
+    "index": 6,
+    "filename": "samples/CAM_FRONT/000006.png"
+  },
+  {
+    "camera": "CAM_FRONT",
+    "index": 14,
+    "filename": "samples/CAM_FRONT/000014.png"
+  }
+]

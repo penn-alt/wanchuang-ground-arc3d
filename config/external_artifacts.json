@@ -1,0 +1,35 @@
+{
+  "schema": "wanchuang-external-artifacts-v001",
+  "remote_status": "pending_account_authorization",
+  "recommended_remote": {
+    "provider": "huggingface_private_dataset",
+    "repo_id": "@@HF_DATASET_REPO@@",
+    "revision": "main"
+  },
+  "artifacts": [
+    {
+      "id": "checkpoint-a-v001",
+      "archive": "checkpoint_a_input.tar.zst",
+      "sha256": "8d15792b86c4f3b6ffb522a360104e5aed003b81b8e82b83367df225f9388b7d",
+      "extract_to": "external",
+      "required": true,
+      "content": "Read-only checkpoint A input: dataset conversion, SAM3/SAM3D assets, point cloud and ingest evidence."
+    },
+    {
+      "id": "checkpoint-b-v022-full",
+      "archive": "checkpoint_b_input_v022_full.tar.zst",
+      "sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e",
+      "extract_to": "external/archive",
+      "required": false,
+      "content": "Full original checkpoint B directory including all builds, experiments, logs and visualizations. The Git repository already contains the curated v022 continuation state."
+    },
+    {
+      "id": "model-assets-v001",
+      "archive": "model_assets_and_env_notes.tar.zst",
+      "sha256": null,
+      "extract_to": "external/tooling",
+      "required": false,
+      "content": "Optional offline cache of model weights/tool notes. Prefer fresh ARC3D installation on the destination machine when network access is available."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "Building_RightTower",
+  "kind": "building",
+  "front_start_xy": [
+    5.48353726038955,
+    32.29830984918436
+  ],
+  "front_tangent_xy": [
+    0.10990297222491348,
+    -0.9939423206082584
+  ],
+  "inward_xy": [
+    0.9939423206082584,
+    0.10990297222491348
+  ],
+  "width_m": 18.4,
+  "depth_m": 11.0,
+  "height_m": 17.5,
+  "base_z": -0.032293021097878065,
+  "floors": 4,
+  "bay_count": 5,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.61,
+    0.61,
+    0.58
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "corrected world-space building_00/plane_01a points place the facade at t about -9 m and s 13.1-31.3 m",
+      "confidence": "lidar"
+    },
+    "width": {
+      "source": "SAM building_00 points across frames 3-9 and LiDAR front F2",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "rear wall occluded; 11 m preserves the visible building mass behind the facade",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "roof cropped in the source frames; four-storey 17.5 m mass follows facade bay scale",
+      "confidence": "assumed"
+    },
+    "facade": {
+      "source": "Frames 3-9: one broad smooth off-white facade with five large panel bays, light reflective glazing, a louver bank and three soft pink infill panels.",
+      "confidence": "image-review"
+    }
+  },
+  "side_colors": {
+    "front": [
+      0.61,
+      0.61,
+      0.58
+    ],
+    "start": [
+      0.59,
+      0.59,
+      0.56
+    ],
+    "end": [
+      0.57,
+      0.58,
+      0.56
+    ],
+    "back": [
+      0.56,
+      0.57,
+      0.55
+    ]
+  }
+}

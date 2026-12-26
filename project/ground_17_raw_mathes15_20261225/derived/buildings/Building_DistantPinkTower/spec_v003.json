@@ -1,0 +1,53 @@
+{
+  "id": "Building_DistantPinkTower",
+  "kind": "building",
+  "front_start_xy": [
+    -41.80250916134736,
+    95.98723992185353
+  ],
+  "front_tangent_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "inward_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "width_m": 6.0,
+  "depth_m": 6.0,
+  "height_m": 14.0,
+  "base_z": 0.8868886840976815,
+  "floors": 4,
+  "bay_count": 4,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.47,
+    0.43,
+    0.44
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "Only a faint upper pink fragment is seen beyond the far-left trees; it is kept as a low distant background block at s=100 m, t=31 m.",
+      "confidence": "image-review"
+    },
+    "width": {
+      "source": "occluded skyline span; assumed distant block width",
+      "confidence": "assumed"
+    },
+    "depth": {
+      "source": "not observed; 9 m assumed",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "only a reddish upper portion appears above foliage; 30 m skyline mass assumed",
+      "confidence": "assumed"
+    },
+    "facade": {
+      "source": "muted pink/red distant tower visible in frames 5-12",
+      "confidence": "image-review"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "producer": "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_modules/repair_glb_height_normals_v001.py",
+  "output": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/exports/ground_17_raw_mathes15_v015.glb",
+  "native_export": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/exports/ground_17_raw_mathes15_v015_before_height_normal_fix_native_frame_clock.glb",
+  "global_animation_time_offset_subtracted_s": 0.5,
+  "meshes": 138,
+  "nodes": 176,
+  "cameras": 1,
+  "animations": 1,
+  "animation_channels": 2,
+  "animation_inputs": [
+    {
+      "accessor": 735,
+      "keys": 15,
+      "native_span_s": [
+        0.5,
+        14.499544143676758
+      ],
+      "source_aligned_span_s": [
+        0.0,
+        13.999544143676758
+      ]
+    }
+  ],
+  "active_animated_object_spans": {
+    "CAM_FRONT": [
+      0.0,
+      13.999544143676758
+    ]
+  },
+  "camera_spans": {
+    "CAM_FRONT": {
+      "expected_s": [
+        0.0,
+        13.999544
+      ],
+      "tracks": [
+        {
+          "path": "translation",
+          "first_s": 0.0,
+          "last_s": 13.999544143676758,
+          "keys": 15,
+          "interpolation": "LINEAR"
+        },
+        {
+          "path": "rotation",
+          "first_s": 0.0,
+          "last_s": 13.999544143676758,
+          "keys": 15,
+          "interpolation": "LINEAR"
+        }
+      ]
+    }
+  },
+  "vehicle_color_primitives": [],
+  "colored_vehicle_objects_expected": 0,
+  "failures": [],
+  "passed": true,
+  "scope": "GLB structure, source clock spans, camera extras and vehicle COLOR_0 presence; visual appearance requires viewer review. Invalid shared albedo/height-as-normal bindings removed; geometry, vertex colors, images and animation binary unchanged.",
+  "bytes": 52635620,
+  "source_before_normal_fix": "outputs/exports/ground_17_raw_mathes15_v015_before_height_normal_fix.glb",
+  "source_structure_report": "outputs/validation/glb_structure_v015_before_height_normal_fix.json",
+  "removed_invalid_normal_bindings": [
+    {
+      "material": "Building_DistantPinkTower_brick",
+      "removed_normal_texture": {
+        "index": 0
+      },
+      "image_index": 0,
+      "image_name": "Building_DistantPinkTower_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_ForwardMain_brick",
+      "removed_normal_texture": {
+        "index": 2
+      },
+      "image_index": 1,
+      "image_name": "Building_ForwardMain_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_ForwardMain_brick_front",
+      "removed_normal_texture": {
+        "index": 4
+      },
+      "image_index": 1,
+      "image_name": "Building_ForwardMain_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_ForwardMain_brick_start",
+      "removed_normal_texture": {
+        "index": 6
+      },
+      "image_index": 1,
+      "image_name": "Building_ForwardMain_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_ForwardMain_brick_end",
+      "removed_normal_texture": {
+        "index": 8
+      },
+      "image_index": 1,
+      "image_name": "Building_ForwardMain_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_ForwardMain_brick_back",
+      "removed_normal_texture": {
+        "index": 10
+      },
+      "image_index": 1,
+      "image_name": "Building_ForwardMain_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_Gatehouse_brick",
+      "removed_normal_texture": {
+        "index": 12
+      },
+      "image_index": 2,
+      "image_name": "Building_Gatehouse_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_Gatehouse_brick_front",
+      "removed_normal_texture": {
+        "index": 14
+      },
+      "image_index": 2,
+      "image_name": "Building_Gatehouse_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_Gatehouse_brick_start",
+      "removed_normal_texture": {
+        "index": 16
+      },
+      "image_index": 2,
+      "image_name": "Building_Gatehouse_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_Gatehouse_brick_end",
+      "removed_normal_texture": {
+        "index": 18
+      },
+      "image_index": 2,
+      "image_name": "Building_Gatehouse_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_Gatehouse_brick_back",
+      "removed_normal_texture": {
+        "index": 20
+      },
+      "image_index": 2,
+      "image_name": "Building_Gatehouse_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_NearLeftLow_brick",
+      "removed_normal_texture": {
+        "index": 22
+      },
+      "image_index": 3,
+      "image_name": "Building_NearLeftLow_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_NearLeftLow_brick_front",
+      "removed_normal_texture": {
+        "index": 24
+      },
+      "image_index": 3,
+      "image_name": "Building_NearLeftLow_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_NearLeftLow_brick_start",
+      "removed_normal_texture": {
+        "index": 26
+      },
+      "image_index": 3,
+      "image_name": "Building_NearLeftLow_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_NearLeftLow_brick_end",
+      "removed_normal_texture": {
+        "index": 28
+      },
+      "image_index": 3,
+      "image_name": "Building_NearLeftLow_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_NearLeftLow_brick_back",
+      "removed_normal_texture": {
+        "index": 30
+      },
+      "image_index": 3,
+      "image_name": "Building_NearLeftLow_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_RightTower_brick",
+      "removed_normal_texture": {
+        "index": 32
+      },
+      "image_index": 4,
+      "image_name": "Building_RightTower_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_RightTower_brick_front",
+      "removed_normal_texture": {
+        "index": 34
+      },
+      "image_index": 4,
+      "image_name": "Building_RightTower_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_RightTower_brick_start",
+      "removed_normal_texture": {
+        "index": 36
+      },
+      "image_index": 4,
+      "image_name": "Building_RightTower_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_RightTower_brick_end",
+      "removed_normal_texture": {
+        "index": 38
+      },
+      "image_index": 4,
+      "image_name": "Building_RightTower_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Building_RightTower_brick_back",
+      "removed_normal_texture": {
+        "index": 40
+      },
+      "image_index": 4,
+      "image_name": "Building_RightTower_brick_v006",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    },
+    {
+      "material": "Road weathered aggregate",
+      "removed_normal_texture": {
+        "index": 42
+      },
+      "image_index": 5,
+      "image_name": "asphalt_v001",
+      "reason": "Same generated color image was fed through native Bump Height and incorrectly exported as tangent-space RGB normals"
+    }
+  ]
+}

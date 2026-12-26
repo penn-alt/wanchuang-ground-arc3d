@@ -1,0 +1,10 @@
+00:00.466  blend            | Read blend: "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/ground_17_raw_mathes15_v004.blend"
+00:00.685  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:01.966  render           | Saved: '/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/comparisons/right_building_v004_preview1/CAM_FRONT/frame_0003.png'
+00:02.280  render           | Saved: '/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/comparisons/right_building_v004_preview1/CAM_FRONT/frame_0004.png'
+00:02.580  render           | Saved: '/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/comparisons/right_building_v004_preview1/CAM_FRONT/frame_0005.png'
+00:02.944  render           | Saved: '/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/comparisons/right_building_v004_preview1/CAM_FRONT/frame_0006.png'
+00:03.256  render           | Saved: '/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/comparisons/right_building_v004_preview1/CAM_FRONT/frame_0007.png'
+00:03.553  render           | Saved: '/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/comparisons/right_building_v004_preview1/CAM_FRONT/frame_0008.png'
+00:03.847  render           | Saved: '/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225/outputs/comparisons/right_building_v004_preview1/CAM_FRONT/frame_0009.png'
+WORKER_FRAMES 7

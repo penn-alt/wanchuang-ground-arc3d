@@ -1,0 +1,76 @@
+{
+  "id": "Building_Gatehouse",
+  "kind": "building",
+  "front_start_xy": [
+    -10.233667930677036,
+    27.039083577011855
+  ],
+  "front_tangent_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "inward_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "width_m": 4.2,
+  "depth_m": 4.5,
+  "height_m": 5.0,
+  "base_z": -0.03851589304126913,
+  "floors": 1,
+  "bay_count": 2,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.58,
+    0.59,
+    0.58
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "frames 10-14 corrected building_03 points and gate-side depth returns place the booth at s 28-32 m, t 7-11 m",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "gatehouse body projected width in frames 11-14 plus depth points",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "rear is hidden under the canopy; 4.5 m follows the body/roof overhang",
+      "confidence": "triangulated"
+    },
+    "height": {
+      "source": "white body and parapet top visible in frames 10-14 give about 5.0 m",
+      "confidence": "triangulated"
+    },
+    "facade": {
+      "source": "white panel body with dark square upper panel and side door; detailed by the body and canopy composites",
+      "confidence": "image-review"
+    }
+  },
+  "side_colors": {
+    "front": [
+      0.58,
+      0.59,
+      0.58
+    ],
+    "start": [
+      0.58,
+      0.59,
+      0.58
+    ],
+    "end": [
+      0.58,
+      0.59,
+      0.58
+    ],
+    "back": [
+      0.56,
+      0.57,
+      0.56
+    ]
+  },
+  "part_of": "LeftCampusComplex"
+}

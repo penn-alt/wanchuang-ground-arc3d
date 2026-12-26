@@ -1,0 +1,21 @@
+{
+  "schema": "wanchuang-migration-bundles-v001",
+  "created_utc": "2026-12-26",
+  "local_bundle_directory": "/root/autodl-tmp/hyp/wanchuang_ground/migration_bundles",
+  "bundles": [
+    {
+      "file": "checkpoint_a_input.tar.zst",
+      "bytes": 3072674967,
+      "sha256": "8d15792b86c4f3b6ffb522a360104e5aed003b81b8e82b83367df225f9388b7d",
+      "archive_root": "checkpoint_a_input",
+      "purpose": "Immutable source checkpoint required by all restoration scripts"
+    },
+    {
+      "file": "checkpoint_b_input_v022_full.tar.zst",
+      "bytes": 1885730547,
+      "sha256": "6d28107d337fcd6e314dd3208297a4cdb59ce805b1d9217472982932a0368a5e",
+      "archive_root": "checkpoint_b_input",
+      "purpose": "Full historical checkpoint B snapshot through v022, including experiments and old renders"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "Building_DistantLeftTower",
+  "kind": "building",
+  "front_start_xy": [
+    -15.305406562767196,
+    83.82567941835248
+  ],
+  "front_tangent_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "inward_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "width_m": 9.0,
+  "depth_m": 8.0,
+  "height_m": 24.0,
+  "base_z": 0.6553354874019877,
+  "floors": 7,
+  "bay_count": 4,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.58,
+    0.59,
+    0.59
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "corrected building_02/building_05 points across frames 5-14 cluster at s about 85 m, t about 10 m",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "projected distant mask width and triangulated range",
+      "confidence": "assumed"
+    },
+    "depth": {
+      "source": "occluded by trees; 8 m assumed",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "at least 8 m is seen above foliage; seven storeys are assumed",
+      "confidence": "assumed"
+    },
+    "facade": {
+      "source": "pale distant tower behind left-side trees",
+      "confidence": "image-review"
+    }
+  }
+}

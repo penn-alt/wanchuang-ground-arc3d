@@ -1,0 +1,11 @@
+{
+  "datasets_root": "@@DATASETS_ROOT@@",
+  "work_root": "@@WORK_ROOT@@",
+  "envs_root": "@@ENVS_ROOT@@",
+  "blender": "@@BLENDER@@",
+  "sam3d_repo": "@@SAM3D_REPO@@",
+  "sam3d_checkpoints": "@@SAM3D_CHECKPOINTS@@",
+  "hf_home": "@@HF_HOME@@",
+  "torch_home": "@@TORCH_HOME@@",
+  "codex": "@@CODEX@@"
+}

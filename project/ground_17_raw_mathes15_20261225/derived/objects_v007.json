@@ -1,0 +1,663 @@
+{
+  "objects": [
+    {
+      "id": "moving_white_sedan",
+      "kind": "moving vehicle",
+      "where": "driveway centre moving toward the right ramp",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/008",
+        "CAM_FRONT/012"
+      ],
+      "omitted": "Vehicle intentionally removed for the building-focused iteration; cars will be restored later."
+    },
+    {
+      "id": "parked_white_suv",
+      "kind": "parked vehicle",
+      "where": "left planting strip beyond the fence",
+      "seen_in": [
+        "CAM_FRONT/012",
+        "CAM_FRONT/014"
+      ],
+      "omitted": "Vehicle intentionally removed for the building-focused iteration; cars will be restored later."
+    },
+    {
+      "id": "curbs_and_sidewalks",
+      "kind": "curbs and sidewalks",
+      "where": "both sides of the driveway",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/006"
+      ],
+      "built_as": [
+        "street:curb_fits",
+        "street:slabs"
+      ]
+    },
+    {
+      "id": "broken_white_line",
+      "kind": "road paint",
+      "where": "approach lane, first 18 m",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/006",
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "street:lane_lines"
+      ]
+    },
+    {
+      "id": "tree_l02",
+      "kind": "tree",
+      "where": "planted roadside position [-20.604, 57.645]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L02"
+      ]
+    },
+    {
+      "id": "tree_l03",
+      "kind": "tree",
+      "where": "planted roadside position [-20.458, 52.607]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L03"
+      ]
+    },
+    {
+      "id": "tree_l04",
+      "kind": "tree",
+      "where": "planted roadside position [-20.398, 60.879]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L04"
+      ]
+    },
+    {
+      "id": "tree_l05",
+      "kind": "tree",
+      "where": "planted roadside position [-20.132, 50.145]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L05"
+      ]
+    },
+    {
+      "id": "tree_l06",
+      "kind": "tree",
+      "where": "planted roadside position [-19.84, 73.571]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L06"
+      ]
+    },
+    {
+      "id": "tree_l07",
+      "kind": "tree",
+      "where": "planted roadside position [-19.422, 64.809]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L07"
+      ]
+    },
+    {
+      "id": "tree_l08",
+      "kind": "tree",
+      "where": "planted roadside position [-19.38, 70.556]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L08"
+      ]
+    },
+    {
+      "id": "tree_l09",
+      "kind": "tree",
+      "where": "planted roadside position [-18.892, 67.595]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L09"
+      ]
+    },
+    {
+      "id": "tree_l12",
+      "kind": "tree",
+      "where": "planted roadside position [-13.118, 36.415]",
+      "seen_in": [
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Tree_L12"
+      ]
+    },
+    {
+      "id": "tree_l15",
+      "kind": "tree",
+      "where": "planted roadside position [-8.859, 12.121]",
+      "seen_in": [
+        "CAM_FRONT/000"
+      ],
+      "built_as": [
+        "Tree_L15"
+      ]
+    },
+    {
+      "id": "tree_l16",
+      "kind": "tree",
+      "where": "planted roadside position [-8.755, 17.257]",
+      "seen_in": [
+        "CAM_FRONT/000"
+      ],
+      "built_as": [
+        "Tree_L16"
+      ]
+    },
+    {
+      "id": "tree_l17",
+      "kind": "tree",
+      "where": "planted roadside position [-8.517, 14.527]",
+      "seen_in": [
+        "CAM_FRONT/000"
+      ],
+      "built_as": [
+        "Tree_L17"
+      ]
+    },
+    {
+      "id": "tree_l18",
+      "kind": "tree",
+      "where": "planted roadside position [-7.361, 8.573]",
+      "seen_in": [
+        "CAM_FRONT/000"
+      ],
+      "built_as": [
+        "Tree_L18"
+      ]
+    },
+    {
+      "id": "tree_l21",
+      "kind": "tree",
+      "where": "planted roadside position [4.821, 27.687]",
+      "seen_in": [
+        "CAM_FRONT/011"
+      ],
+      "built_as": [
+        "Tree_L21"
+      ]
+    },
+    {
+      "id": "tree_l24",
+      "kind": "tree",
+      "where": "planted roadside position [6.865, 14.612]",
+      "seen_in": [
+        "CAM_FRONT/000"
+      ],
+      "built_as": [
+        "Tree_L24"
+      ]
+    },
+    {
+      "id": "trafficcone_00",
+      "kind": "cone",
+      "where": "driveway position [-4.23430061340332, 18.734996795654297]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "TrafficCone_00"
+      ]
+    },
+    {
+      "id": "trafficcone_01",
+      "kind": "cone",
+      "where": "driveway position [2.2045750617980957, 19.327089309692383]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "TrafficCone_01"
+      ]
+    },
+    {
+      "id": "trafficcone_02",
+      "kind": "cone",
+      "where": "driveway position [-9.16368293762207, 32.37981414794922]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "TrafficCone_02"
+      ]
+    },
+    {
+      "id": "trafficcone_03",
+      "kind": "cone",
+      "where": "driveway position [-5.265028476715088, 17.93485450744629]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "TrafficCone_03"
+      ]
+    },
+    {
+      "id": "trafficcone_04",
+      "kind": "cone",
+      "where": "driveway position [-11.069245338439941, 31.279577255249023]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "TrafficCone_04"
+      ]
+    },
+    {
+      "id": "trafficcone_05",
+      "kind": "cone",
+      "where": "driveway position [-9.843062400817871, 31.923168182373047]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "TrafficCone_05"
+      ]
+    },
+    {
+      "id": "lamp_ramp",
+      "kind": "lamp",
+      "where": "driveway position [4.43154239654541, 29.31555938720703]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Lamp_Ramp"
+      ]
+    },
+    {
+      "id": "lamp_gate",
+      "kind": "lamp",
+      "where": "driveway position [-0.6950780749320984, 39.201507568359375]",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Lamp_Gate"
+      ]
+    },
+    {
+      "id": "right_retaining_wall",
+      "kind": "retaining wall",
+      "where": "right side of the driveway, s about 8.8-30.3 m, sloping retaining terrace under the building",
+      "seen_in": [
+        "CAM_FRONT/003",
+        "CAM_FRONT/005",
+        "CAM_FRONT/007",
+        "CAM_FRONT/009"
+      ],
+      "built_as": [
+        "RightBuilding_Terrace"
+      ]
+    },
+    {
+      "id": "ramp_metal_railing",
+      "kind": "railing",
+      "where": "top edge of the right side retaining terrace, plus return railing and chain at the near end",
+      "seen_in": [
+        "CAM_FRONT/003",
+        "CAM_FRONT/005",
+        "CAM_FRONT/007",
+        "CAM_FRONT/009"
+      ],
+      "built_as": [
+        "RightBuilding_Railing"
+      ]
+    },
+    {
+      "id": "gate_booth_canopy",
+      "kind": "canopy",
+      "where": "gatehouse above the cross street",
+      "seen_in": [
+        "CAM_FRONT/010",
+        "CAM_FRONT/011",
+        "CAM_FRONT/012",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "LeftGatehouse_Canopy"
+      ]
+    },
+    {
+      "id": "left_planters",
+      "kind": "planter",
+      "where": "guard booth and left planting edge",
+      "seen_in": [
+        "CAM_FRONT/012",
+        "CAM_FRONT/014"
+      ],
+      "omitted": "Planter geometry is recorded as a later composite-object task in this first build."
+    },
+    {
+      "id": "vehicle_gate_barrier",
+      "kind": "barrier",
+      "where": "cross-street entrance",
+      "seen_in": [
+        "CAM_FRONT/012",
+        "CAM_FRONT/013",
+        "CAM_FRONT/014"
+      ],
+      "omitted": "No supported street-barrier kind exists in this trial; it is accounted for explicitly rather than substituted."
+    },
+    {
+      "id": "unreadable_gate_signs",
+      "kind": "sign assembly",
+      "where": "guard booth and driveway gate",
+      "seen_in": [
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "omitted": "The lettering is not legible in the supplied frames, so no invented text is placed."
+    },
+    {
+      "id": "right_building_panel_facade",
+      "kind": "panel facade",
+      "where": "right foreground building front: smooth light panels, broad glazing, pink infill panels, louver and notice plates",
+      "seen_in": [
+        "CAM_FRONT/003",
+        "CAM_FRONT/005",
+        "CAM_FRONT/007",
+        "CAM_FRONT/009"
+      ],
+      "built_as": [
+        "Building_RightAtriumFacade"
+      ]
+    },
+    {
+      "id": "building_right_atrium",
+      "kind": "building",
+      "where": "right foreground atrium",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/003",
+        "CAM_FRONT/005",
+        "CAM_FRONT/007",
+        "CAM_FRONT/009"
+      ],
+      "built_as": [
+        "Building_RightTower"
+      ]
+    },
+    {
+      "id": "building_left_pavilion",
+      "kind": "building",
+      "where": "long low pavilion behind the left tree row",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/002",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Building_NearLeftLow"
+      ]
+    },
+    {
+      "id": "building_gatehouse",
+      "kind": "building",
+      "where": "white gatehouse body at the left side of the gate",
+      "seen_in": [
+        "CAM_FRONT/010",
+        "CAM_FRONT/011",
+        "CAM_FRONT/012",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Building_Gatehouse"
+      ]
+    },
+    {
+      "id": "building_forward_main",
+      "kind": "building",
+      "where": "large multi-storey block straight ahead beyond the gate, on the right",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/012"
+      ],
+      "built_as": [
+        "Building_ForwardMain"
+      ]
+    },
+    {
+      "id": "building_distant_axis_tower",
+      "kind": "building",
+      "where": "distant pale tower on the road axis beyond the gate",
+      "seen_in": [
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/012",
+        "CAM_FRONT/014"
+      ],
+      "omitted": "Distant segmentation fragments do not support a separate full tower; the dominant forward block carries this view."
+    },
+    {
+      "id": "building_distant_left_tower",
+      "kind": "building",
+      "where": "distant tower behind the left-side trees",
+      "seen_in": [
+        "CAM_FRONT/005",
+        "CAM_FRONT/011",
+        "CAM_FRONT/012",
+        "CAM_FRONT/014"
+      ],
+      "omitted": "Distant left segmentation is an occluded fragment behind trees, not a second full tower at this range."
+    },
+    {
+      "id": "building_distant_pink_tower",
+      "kind": "building",
+      "where": "pink high-rise glimpsed beyond the far-left trees",
+      "seen_in": [
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/012"
+      ],
+      "built_as": [
+        "Building_DistantPinkTower"
+      ]
+    },
+    {
+      "id": "left_pavilion_panel_wall",
+      "kind": "panel facade",
+      "where": "smooth off-white panel wall with narrow dark recesses behind the left trees",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/002",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "Building_LeftPavilionFacade"
+      ]
+    },
+    {
+      "id": "gatehouse_body_details",
+      "kind": "building details",
+      "where": "upper dark panel, glazed door and notice on the white gatehouse body",
+      "seen_in": [
+        "CAM_FRONT/011",
+        "CAM_FRONT/012",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Building_GatehouseBodyDetails"
+      ]
+    },
+    {
+      "id": "forward_main_panel_facade",
+      "kind": "panel facade",
+      "where": "beige-gray framed panel grid, dark glazing and turquoise infill on the forward block",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/012"
+      ],
+      "built_as": [
+        "Building_ForwardMainFacade"
+      ]
+    },
+    {
+      "id": "tree_l10",
+      "kind": "tree",
+      "where": "measured large occluding crown near [-17.439, 34.509]",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Tree_L10"
+      ]
+    },
+    {
+      "id": "tree_l11",
+      "kind": "tree",
+      "where": "measured large occluding crown near [-14.259, 86.031]",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Tree_L11"
+      ]
+    },
+    {
+      "id": "tree_l13",
+      "kind": "tree",
+      "where": "measured large occluding crown near [-10.068, 28.606]",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Tree_L13"
+      ]
+    },
+    {
+      "id": "tree_l14",
+      "kind": "tree",
+      "where": "measured large occluding crown near [-8.933, 88.608]",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Tree_L14"
+      ]
+    },
+    {
+      "id": "tree_l19",
+      "kind": "tree",
+      "where": "measured large occluding crown near [-5.55, 17.576]",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Tree_L19"
+      ]
+    },
+    {
+      "id": "tree_l26",
+      "kind": "tree",
+      "where": "measured large occluding crown near [8.39, 35.855]",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Tree_L26"
+      ]
+    },
+    {
+      "id": "tree_l28",
+      "kind": "tree",
+      "where": "measured large occluding crown near [11.623, 43.296]",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/005",
+        "CAM_FRONT/008",
+        "CAM_FRONT/011",
+        "CAM_FRONT/014"
+      ],
+      "built_as": [
+        "Tree_L28"
+      ]
+    },
+    {
+      "id": "left_verge_grass",
+      "kind": "planted verge",
+      "where": "dense low planting between the left curb and the long pavilion wall",
+      "seen_in": [
+        "CAM_FRONT/000",
+        "CAM_FRONT/004",
+        "CAM_FRONT/008"
+      ],
+      "built_as": [
+        "LeftVerge_Grass"
+      ]
+    }
+  ]
+}

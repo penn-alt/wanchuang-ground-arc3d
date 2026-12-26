@@ -1,0 +1,14 @@
+{
+  "vehicles": "derived/agents/vehicle_specs_v004.json",
+  "street": "derived/static/street_specs_v002.json",
+  "rear_road": null,
+  "buildings": "derived/buildings/building_inventory_v002.json",
+  "tiles": "derived/materials/surface_tiles_v002.json",
+  "outline_jobs": [
+    "derived/cameras/outline_jobs_v001.json"
+  ],
+  "overrides": null,
+  "objects": "derived/objects_v001.json",
+  "notes": "First complete spec set from checkpoint A; block masses follow the measured facade fronts and leave the cross-street opening clear.",
+  "walls": "derived/buildings/walls_v001.json"
+}

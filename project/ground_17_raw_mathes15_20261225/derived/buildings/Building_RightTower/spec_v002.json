@@ -1,0 +1,53 @@
+{
+  "id": "Building_RightTower",
+  "kind": "building",
+  "front_start_xy": [
+    3.110992216385837,
+    35.55730202686344
+  ],
+  "front_tangent_xy": [
+    0.10990297222491348,
+    -0.9939423206082584
+  ],
+  "inward_xy": [
+    0.9939423206082584,
+    0.10990297222491348
+  ],
+  "width_m": 19.0,
+  "depth_m": 12.0,
+  "height_m": 21.5,
+  "base_z": -0.03381557947877799,
+  "floors": 6,
+  "bay_count": 12,
+  "style": "tower_grid",
+  "arched_windows": false,
+  "brick_color": [
+    0.56,
+    0.58,
+    0.59
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "Frames 6-11 and SAM masks building_00/building_04: multi-storey pale tower beside the ramp.",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "SAM mask projected spans and nearby LiDAR facade endpoints",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "occluded side walls assumed from the street-wall offset and neighbouring towers",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "frame roofline comparison and upper LiDAR percentile",
+      "confidence": "triangulated"
+    },
+    "facade": {
+      "source": "frame review against the single visible front",
+      "confidence": "image-review"
+    }
+  }
+}

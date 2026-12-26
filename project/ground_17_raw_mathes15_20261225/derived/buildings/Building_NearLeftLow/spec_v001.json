@@ -1,0 +1,53 @@
+{
+  "id": "Building_NearLeftLow",
+  "kind": "building",
+  "front_start_xy": [
+    -7.8368200220571165,
+    7.182217759291673
+  ],
+  "front_tangent_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "inward_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "width_m": 31.0,
+  "depth_m": 12.0,
+  "height_m": 7.2,
+  "base_z": 0.057651385991805845,
+  "floors": 2,
+  "bay_count": 16,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.5,
+    0.52,
+    0.53
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "Frames 0-8 and facade planes plane_03/plane_16: the long low pale wall and planted retaining strip on the left.",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "SAM mask projected spans and nearby LiDAR facade endpoints",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "occluded side walls assumed from the street-wall offset and neighbouring towers",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "frame roofline comparison and upper LiDAR percentile",
+      "confidence": "triangulated"
+    },
+    "facade": {
+      "source": "frame review against the single visible front",
+      "confidence": "image-review"
+    }
+  }
+}

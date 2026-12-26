@@ -1,0 +1,2146 @@
+{
+  "objects": [
+    {
+      "id": "Building_RightAtriumFacade",
+      "category": "buildings",
+      "kind": "composite",
+      "origin_xy": [
+        7.555449065358372,
+        14.01526629860365
+      ],
+      "base_z": 0.008546456982026801,
+      "heading_deg": 96.30972237556195,
+      "parts": [
+        {
+          "id": "panel_grid",
+          "shape": "box",
+          "size_m": [
+            2.9966666666666666,
+            0.16,
+            8.85
+          ],
+          "at_m": [
+            1.5333333333333332,
+            0.1,
+            0.0
+          ],
+          "color": [
+            0.58,
+            0.57,
+            0.53
+          ],
+          "roughness": 0.42,
+          "repeat": {
+            "along": 6,
+            "step_m": [
+              3.0666666666666664,
+              0.0,
+              0.0
+            ]
+          },
+          "texture": {
+            "variation": 0.12,
+            "bump": 0.06,
+            "scale_m": 1.4
+          }
+        },
+        {
+          "id": "lower_glazing",
+          "shape": "box",
+          "size_m": [
+            2.08,
+            0.08,
+            2.45
+          ],
+          "at_m": [
+            1.5333333333333332,
+            0.24,
+            1.95
+          ],
+          "color": [
+            0.055,
+            0.085,
+            0.09
+          ],
+          "roughness": 0.22,
+          "repeat": {
+            "along": 6,
+            "step_m": [
+              3.0666666666666664,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "upper_glazing",
+          "shape": "box",
+          "size_m": [
+            2.08,
+            0.08,
+            2.4
+          ],
+          "at_m": [
+            1.5333333333333332,
+            0.24,
+            5.4
+          ],
+          "color": [
+            0.055,
+            0.085,
+            0.09
+          ],
+          "roughness": 0.22,
+          "repeat": {
+            "along": 6,
+            "step_m": [
+              3.0666666666666664,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "panel_joints",
+          "shape": "box",
+          "size_m": [
+            0.045,
+            0.04,
+            8.85
+          ],
+          "at_m": [
+            0.0,
+            0.29,
+            0.0
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.55,
+          "repeat": {
+            "along": 7,
+            "step_m": [
+              3.0666666666666664,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "horizontal_joint_low",
+          "shape": "box",
+          "size_m": [
+            18.4,
+            0.04,
+            0.055
+          ],
+          "at_m": [
+            0.0,
+            0.29,
+            3.82
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.55
+        },
+        {
+          "id": "horizontal_joint_high",
+          "shape": "box",
+          "size_m": [
+            18.4,
+            0.04,
+            0.055
+          ],
+          "at_m": [
+            0.0,
+            0.29,
+            7.82
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.55
+        },
+        {
+          "id": "pink_near_upper",
+          "shape": "box",
+          "size_m": [
+            1.42,
+            0.055,
+            1.85
+          ],
+          "at_m": [
+            1.55,
+            0.31,
+            5.42
+          ],
+          "color": [
+            0.74,
+            0.2,
+            0.34
+          ],
+          "roughness": 0.45
+        },
+        {
+          "id": "pink_mid_lower",
+          "shape": "box",
+          "size_m": [
+            1.18,
+            0.055,
+            1.6
+          ],
+          "at_m": [
+            7.85,
+            0.31,
+            2.35
+          ],
+          "color": [
+            0.74,
+            0.2,
+            0.34
+          ],
+          "roughness": 0.45
+        },
+        {
+          "id": "pink_mid_upper",
+          "shape": "box",
+          "size_m": [
+            1.18,
+            0.055,
+            1.72
+          ],
+          "at_m": [
+            7.85,
+            0.31,
+            5.18
+          ],
+          "color": [
+            0.74,
+            0.2,
+            0.34
+          ],
+          "roughness": 0.45
+        },
+        {
+          "id": "teal_pane",
+          "shape": "box",
+          "size_m": [
+            1.48,
+            0.055,
+            2.15
+          ],
+          "at_m": [
+            4.8,
+            0.31,
+            5.55
+          ],
+          "color": [
+            0.08,
+            0.17,
+            0.16
+          ],
+          "roughness": 0.25
+        },
+        {
+          "id": "louver_back",
+          "shape": "box",
+          "size_m": [
+            1.32,
+            0.07,
+            1.62
+          ],
+          "at_m": [
+            10.733333333333333,
+            0.31,
+            5.45
+          ],
+          "color": [
+            0.39,
+            0.4,
+            0.37
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "louver_slats",
+          "shape": "box",
+          "size_m": [
+            1.3,
+            0.08,
+            0.055
+          ],
+          "at_m": [
+            10.733333333333333,
+            0.37,
+            5.48
+          ],
+          "color": [
+            0.19,
+            0.2,
+            0.18
+          ],
+          "roughness": 0.52,
+          "repeat": {
+            "along": 11,
+            "step_m": [
+              0.0,
+              0.0,
+              0.14
+            ]
+          }
+        },
+        {
+          "id": "notice_blue",
+          "shape": "box",
+          "size_m": [
+            0.72,
+            0.05,
+            0.38
+          ],
+          "at_m": [
+            6.95,
+            0.33,
+            1.45
+          ],
+          "color": [
+            0.05,
+            0.16,
+            0.42
+          ],
+          "roughness": 0.5
+        },
+        {
+          "id": "notice_yellow",
+          "shape": "box",
+          "size_m": [
+            0.56,
+            0.05,
+            0.38
+          ],
+          "at_m": [
+            7.78,
+            0.33,
+            1.45
+          ],
+          "color": [
+            0.73,
+            0.62,
+            0.08
+          ],
+          "roughness": 0.5
+        }
+      ],
+      "evidence": {
+        "shape": {
+          "source": "building_00 masks in frames 3-9 and projected depth points: smooth panel grid, broad lower/upper glazing, three pink infill panels, teal pane, louver and notice plates",
+          "confidence": "image-review"
+        },
+        "position": {
+          "source": "LiDAR facade plane at t=-9.05 m, s=10-31.5 m",
+          "confidence": "lidar"
+        },
+        "scale": {
+          "source": "panel height is about 3 m and bay pitch is 21.5/7 m from the frame 5 facade review",
+          "confidence": "triangulated"
+        }
+      }
+    },
+    {
+      "id": "RightBuilding_Terrace",
+      "category": "static",
+      "kind": "composite",
+      "origin_xy": [
+        3.4062000550970986,
+        9.230265499142295
+      ],
+      "base_z": -0.01148717850695121,
+      "heading_deg": 96.30972237556195,
+      "parts": [
+        {
+          "id": "terrace_step_00",
+          "shape": "extrude",
+          "footprint_m": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              3.0,
+              -4.75
+            ],
+            [
+              0.0,
+              -4.75
+            ]
+          ],
+          "height_m": 1.65,
+          "at_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.215,
+            0.22,
+            0.205
+          ],
+          "roughness": 0.88,
+          "texture": {
+            "variation": 0.54,
+            "bump": 0.48,
+            "scale_m": 0.85
+          }
+        },
+        {
+          "id": "terrace_cap_00",
+          "shape": "box",
+          "size_m": [
+            3.04,
+            0.18,
+            0.07
+          ],
+          "at_m": [
+            -0.02,
+            0.05,
+            1.595
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.72,
+          "texture": {
+            "variation": 0.35,
+            "bump": 0.2,
+            "scale_m": 0.7
+          }
+        },
+        {
+          "id": "terrace_step_01",
+          "shape": "extrude",
+          "footprint_m": [
+            [
+              3.0,
+              0.0
+            ],
+            [
+              7.0,
+              0.0
+            ],
+            [
+              7.0,
+              -4.75
+            ],
+            [
+              3.0,
+              -4.75
+            ]
+          ],
+          "height_m": 1.42,
+          "at_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.215,
+            0.22,
+            0.205
+          ],
+          "roughness": 0.88,
+          "texture": {
+            "variation": 0.54,
+            "bump": 0.48,
+            "scale_m": 0.85
+          }
+        },
+        {
+          "id": "terrace_cap_01",
+          "shape": "box",
+          "size_m": [
+            4.04,
+            0.18,
+            0.07
+          ],
+          "at_m": [
+            2.98,
+            0.05,
+            1.365
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.72,
+          "texture": {
+            "variation": 0.35,
+            "bump": 0.2,
+            "scale_m": 0.7
+          }
+        },
+        {
+          "id": "terrace_step_02",
+          "shape": "extrude",
+          "footprint_m": [
+            [
+              7.0,
+              0.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              11.0,
+              -4.75
+            ],
+            [
+              7.0,
+              -4.75
+            ]
+          ],
+          "height_m": 1.15,
+          "at_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.215,
+            0.22,
+            0.205
+          ],
+          "roughness": 0.88,
+          "texture": {
+            "variation": 0.54,
+            "bump": 0.48,
+            "scale_m": 0.85
+          }
+        },
+        {
+          "id": "terrace_cap_02",
+          "shape": "box",
+          "size_m": [
+            4.04,
+            0.18,
+            0.07
+          ],
+          "at_m": [
+            6.98,
+            0.05,
+            1.095
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.72,
+          "texture": {
+            "variation": 0.35,
+            "bump": 0.2,
+            "scale_m": 0.7
+          }
+        },
+        {
+          "id": "terrace_step_03",
+          "shape": "extrude",
+          "footprint_m": [
+            [
+              11.0,
+              0.0
+            ],
+            [
+              15.0,
+              0.0
+            ],
+            [
+              15.0,
+              -4.75
+            ],
+            [
+              11.0,
+              -4.75
+            ]
+          ],
+          "height_m": 0.86,
+          "at_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.215,
+            0.22,
+            0.205
+          ],
+          "roughness": 0.88,
+          "texture": {
+            "variation": 0.54,
+            "bump": 0.48,
+            "scale_m": 0.85
+          }
+        },
+        {
+          "id": "terrace_cap_03",
+          "shape": "box",
+          "size_m": [
+            4.04,
+            0.18,
+            0.07
+          ],
+          "at_m": [
+            10.98,
+            0.05,
+            0.8049999999999999
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.72,
+          "texture": {
+            "variation": 0.35,
+            "bump": 0.2,
+            "scale_m": 0.7
+          }
+        },
+        {
+          "id": "terrace_step_04",
+          "shape": "extrude",
+          "footprint_m": [
+            [
+              15.0,
+              0.0
+            ],
+            [
+              19.0,
+              0.0
+            ],
+            [
+              19.0,
+              -4.75
+            ],
+            [
+              15.0,
+              -4.75
+            ]
+          ],
+          "height_m": 0.54,
+          "at_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.215,
+            0.22,
+            0.205
+          ],
+          "roughness": 0.88,
+          "texture": {
+            "variation": 0.54,
+            "bump": 0.48,
+            "scale_m": 0.85
+          }
+        },
+        {
+          "id": "terrace_cap_04",
+          "shape": "box",
+          "size_m": [
+            4.04,
+            0.18,
+            0.07
+          ],
+          "at_m": [
+            14.98,
+            0.05,
+            0.48500000000000004
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.72,
+          "texture": {
+            "variation": 0.35,
+            "bump": 0.2,
+            "scale_m": 0.7
+          }
+        },
+        {
+          "id": "terrace_step_05",
+          "shape": "extrude",
+          "footprint_m": [
+            [
+              19.0,
+              0.0
+            ],
+            [
+              21.5,
+              0.0
+            ],
+            [
+              21.5,
+              -4.75
+            ],
+            [
+              19.0,
+              -4.75
+            ]
+          ],
+          "height_m": 0.22,
+          "at_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.215,
+            0.22,
+            0.205
+          ],
+          "roughness": 0.88,
+          "texture": {
+            "variation": 0.54,
+            "bump": 0.48,
+            "scale_m": 0.85
+          }
+        },
+        {
+          "id": "terrace_cap_05",
+          "shape": "box",
+          "size_m": [
+            2.54,
+            0.18,
+            0.07
+          ],
+          "at_m": [
+            18.98,
+            0.05,
+            0.165
+          ],
+          "color": [
+            0.29,
+            0.3,
+            0.28
+          ],
+          "roughness": 0.72,
+          "texture": {
+            "variation": 0.35,
+            "bump": 0.2,
+            "scale_m": 0.7
+          }
+        },
+        {
+          "id": "terrace_end_wall",
+          "shape": "extrude",
+          "footprint_m": [
+            [
+              -0.24,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -4.75
+            ],
+            [
+              -0.24,
+              -4.75
+            ]
+          ],
+          "height_m": 1.68,
+          "at_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.215,
+            0.22,
+            0.205
+          ],
+          "roughness": 0.9,
+          "texture": {
+            "variation": 0.54,
+            "bump": 0.48,
+            "scale_m": 0.85
+          }
+        },
+        {
+          "id": "rust_plate_near",
+          "shape": "box",
+          "size_m": [
+            4.2,
+            0.1,
+            0.64
+          ],
+          "at_m": [
+            3.05,
+            0.09,
+            0.47
+          ],
+          "color": [
+            0.245,
+            0.075,
+            0.032
+          ],
+          "roughness": 0.92,
+          "texture": {
+            "variation": 0.68,
+            "bump": 0.45,
+            "scale_m": 0.16
+          }
+        },
+        {
+          "id": "rust_ribs_near",
+          "shape": "box",
+          "size_m": [
+            0.045,
+            0.045,
+            0.59
+          ],
+          "at_m": [
+            3.18,
+            0.14,
+            0.495
+          ],
+          "color": [
+            0.12,
+            0.035,
+            0.018
+          ],
+          "roughness": 0.96,
+          "repeat": {
+            "along": 27,
+            "step_m": [
+              0.145,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "rust_plate_mid",
+          "shape": "box",
+          "size_m": [
+            2.35,
+            0.1,
+            0.54
+          ],
+          "at_m": [
+            9.1,
+            0.09,
+            0.46
+          ],
+          "color": [
+            0.195,
+            0.065,
+            0.032
+          ],
+          "roughness": 0.92,
+          "texture": {
+            "variation": 0.72,
+            "bump": 0.45,
+            "scale_m": 0.14
+          }
+        },
+        {
+          "id": "rust_ribs_mid",
+          "shape": "box",
+          "size_m": [
+            0.04,
+            0.045,
+            0.49
+          ],
+          "at_m": [
+            9.22,
+            0.14,
+            0.485
+          ],
+          "color": [
+            0.105,
+            0.035,
+            0.018
+          ],
+          "roughness": 0.96,
+          "repeat": {
+            "along": 15,
+            "step_m": [
+              0.145,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "evidence": {
+        "shape": {
+          "source": "fence_00 and static fused depth points: right retaining wall runs from s 8.8-30.3 at t about -4 m with top falling from about 1.65 m to road level",
+          "confidence": "lidar"
+        },
+        "position": {
+          "source": "mask-to-depth projection over frames 3-9 and right curb geometry",
+          "confidence": "triangulated"
+        },
+        "plates": {
+          "source": "frames 5-9 show two rust-brown corrugated wall plates on the driveway face",
+          "confidence": "image-review"
+        }
+      }
+    },
+    {
+      "id": "RightBuilding_Railing",
+      "category": "static",
+      "kind": "composite",
+      "origin_xy": [
+        3.2516135583946135,
+        9.26347716933897
+      ],
+      "base_z": -0.011365085938913947,
+      "heading_deg": 96.30972237556195,
+      "parts": [
+        {
+          "id": "road_top_rail",
+          "shape": "box",
+          "size_m": [
+            20.25,
+            0.085,
+            0.085
+          ],
+          "at_m": [
+            0.0,
+            0.015,
+            2.62
+          ],
+          "color": [
+            0.055,
+            0.05,
+            0.043
+          ],
+          "roughness": 0.55,
+          "rotation_deg": [
+            0.0,
+            3.7013841394129763,
+            0.0
+          ]
+        },
+        {
+          "id": "road_bottom_rail",
+          "shape": "box",
+          "size_m": [
+            20.25,
+            0.065,
+            0.065
+          ],
+          "at_m": [
+            0.0,
+            0.015,
+            1.76
+          ],
+          "color": [
+            0.055,
+            0.05,
+            0.043
+          ],
+          "roughness": 0.58,
+          "rotation_deg": [
+            0.0,
+            3.7013841394129763,
+            0.0
+          ]
+        },
+        {
+          "id": "road_bars",
+          "shape": "box",
+          "size_m": [
+            0.045,
+            0.045,
+            0.86
+          ],
+          "at_m": [
+            0.26,
+            0.02,
+            1.78
+          ],
+          "color": [
+            0.07,
+            0.06,
+            0.048
+          ],
+          "roughness": 0.62,
+          "repeat": {
+            "along": 64,
+            "step_m": [
+              0.315,
+              0.0,
+              -0.0204
+            ]
+          }
+        },
+        {
+          "id": "road_posts",
+          "shape": "box",
+          "size_m": [
+            0.13,
+            0.13,
+            1.08
+          ],
+          "at_m": [
+            0.04,
+            0.02,
+            1.67
+          ],
+          "color": [
+            0.055,
+            0.05,
+            0.043
+          ],
+          "roughness": 0.52,
+          "repeat": {
+            "along": 9,
+            "step_m": [
+              2.5,
+              0.0,
+              -0.162
+            ]
+          }
+        },
+        {
+          "id": "return_top_rail",
+          "shape": "box",
+          "size_m": [
+            0.085,
+            4.6,
+            0.085
+          ],
+          "at_m": [
+            0.0,
+            -2.3,
+            2.61
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.34
+        },
+        {
+          "id": "return_bottom_rail",
+          "shape": "box",
+          "size_m": [
+            0.065,
+            4.6,
+            0.065
+          ],
+          "at_m": [
+            0.0,
+            -2.3,
+            1.77
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.38
+        },
+        {
+          "id": "return_bars",
+          "shape": "box",
+          "size_m": [
+            0.055,
+            0.055,
+            0.82
+          ],
+          "at_m": [
+            0.0,
+            -0.25,
+            1.8
+          ],
+          "color": [
+            0.27,
+            0.28,
+            0.27
+          ],
+          "roughness": 0.42,
+          "repeat": {
+            "along": 18,
+            "step_m": [
+              0.0,
+              -0.25,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "return_posts",
+          "shape": "box",
+          "size_m": [
+            0.12,
+            0.12,
+            1.04
+          ],
+          "at_m": [
+            0.0,
+            -0.05,
+            1.66
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.34,
+          "repeat": {
+            "along": 4,
+            "step_m": [
+              0.0,
+              -1.48,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "return_end_panel",
+          "shape": "box",
+          "size_m": [
+            0.07,
+            0.88,
+            1.02
+          ],
+          "at_m": [
+            0.0,
+            -0.54,
+            1.6
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.38
+        },
+        {
+          "id": "chain_link_00",
+          "shape": "box",
+          "size_m": [
+            0.025,
+            1.019803902718557,
+            0.025
+          ],
+          "at_m": [
+            0.0,
+            -4.7,
+            3.02
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.34,
+          "rotation_deg": [
+            -11.309932474020224,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "chain_link_01",
+          "shape": "box",
+          "size_m": [
+            0.025,
+            1.067052013727541,
+            0.025
+          ],
+          "at_m": [
+            0.0,
+            -3.7,
+            2.82
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.34,
+          "rotation_deg": [
+            -10.25681984169639,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "chain_link_02",
+          "shape": "box",
+          "size_m": [
+            0.025,
+            1.0530432089900204,
+            0.025
+          ],
+          "at_m": [
+            0.0,
+            -2.65,
+            2.63
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.34,
+          "rotation_deg": [
+            -4.356975005846302,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "chain_link_03",
+          "shape": "box",
+          "size_m": [
+            0.025,
+            0.8521150157109075,
+            0.025
+          ],
+          "at_m": [
+            0.0,
+            -1.6,
+            2.55
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.34,
+          "rotation_deg": [
+            4.037710620977126,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "chain_link_04",
+          "shape": "box",
+          "size_m": [
+            0.025,
+            0.6609841147864297,
+            0.025
+          ],
+          "at_m": [
+            0.0,
+            -0.75,
+            2.61
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.3
+          ],
+          "roughness": 0.34,
+          "rotation_deg": [
+            10.459909092929136,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "evidence": {
+        "shape": {
+          "source": "fence_00 mask projected to depth points: top and bottom rails at t about -4.0 m, vertical bars between z about 1.1-2.1 m; return railing and drooping chain visible close in frames 3-7",
+          "confidence": "lidar"
+        },
+        "position": {
+          "source": "t=-4.25 m follows the measured railing plane; s=8.85 m start follows the return post",
+          "confidence": "triangulated"
+        },
+        "height": {
+          "source": "slopes with the retaining wall from terrace plus about 0.95 m to the far end",
+          "confidence": "triangulated"
+        }
+      }
+    },
+    {
+      "id": "Building_LeftPavilionFacade",
+      "category": "buildings",
+      "kind": "composite",
+      "origin_xy": [
+        -8.306819497533024,
+        12.160721600110959
+      ],
+      "base_z": 0.061497498796683,
+      "heading_deg": 96.30972237556195,
+      "parts": [
+        {
+          "id": "left_panel_grid",
+          "shape": "box",
+          "size_m": [
+            3.075,
+            0.16,
+            5.6
+          ],
+          "at_m": [
+            1.5625,
+            -0.09,
+            0.0
+          ],
+          "color": [
+            0.55,
+            0.56,
+            0.55
+          ],
+          "roughness": 0.46,
+          "repeat": {
+            "along": 8,
+            "step_m": [
+              3.125,
+              0.0,
+              0.0
+            ]
+          },
+          "texture": {
+            "variation": 0.1,
+            "bump": 0.05,
+            "scale_m": 1.6
+          }
+        },
+        {
+          "id": "left_panel_seams",
+          "shape": "box",
+          "size_m": [
+            0.035,
+            0.045,
+            5.52
+          ],
+          "at_m": [
+            0.0,
+            -0.18,
+            0.04
+          ],
+          "color": [
+            0.31,
+            0.32,
+            0.31
+          ],
+          "roughness": 0.58,
+          "repeat": {
+            "along": 9,
+            "step_m": [
+              3.125,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "left_dark_slot_0",
+          "shape": "box",
+          "size_m": [
+            0.42,
+            0.08,
+            1.48
+          ],
+          "at_m": [
+            1.7,
+            -0.19,
+            1.25
+          ],
+          "color": [
+            0.12,
+            0.14,
+            0.13
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "left_dark_slot_1",
+          "shape": "box",
+          "size_m": [
+            0.42,
+            0.08,
+            1.48
+          ],
+          "at_m": [
+            7.05,
+            -0.19,
+            1.25
+          ],
+          "color": [
+            0.12,
+            0.14,
+            0.13
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "left_dark_slot_2",
+          "shape": "box",
+          "size_m": [
+            0.42,
+            0.08,
+            1.48
+          ],
+          "at_m": [
+            15.3,
+            -0.19,
+            1.25
+          ],
+          "color": [
+            0.12,
+            0.14,
+            0.13
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "left_plinth",
+          "shape": "box",
+          "size_m": [
+            25.0,
+            0.12,
+            0.22
+          ],
+          "at_m": [
+            0.0,
+            -0.17,
+            0.0
+          ],
+          "color": [
+            0.23,
+            0.24,
+            0.23
+          ],
+          "roughness": 0.84
+        },
+        {
+          "id": "left_top_band",
+          "shape": "box",
+          "size_m": [
+            25.0,
+            0.38,
+            0.18
+          ],
+          "at_m": [
+            0.0,
+            -0.12,
+            5.38
+          ],
+          "color": [
+            0.37,
+            0.38,
+            0.36
+          ],
+          "roughness": 0.68
+        }
+      ],
+      "evidence": {
+        "shape": {
+          "source": "corrected building_03 world points and frames 0-8: long smooth off-white wall with vertical panel seams, narrow dark recesses and a continuous top band",
+          "confidence": "lidar"
+        },
+        "position": {
+          "source": "t about 7 m, s 13-38 m after ego translation was restored",
+          "confidence": "lidar"
+        }
+      }
+    },
+    {
+      "id": "Building_GatehouseBodyDetails",
+      "category": "buildings",
+      "kind": "composite",
+      "origin_xy": [
+        -10.132171950583395,
+        26.8490873506682
+      ],
+      "base_z": -0.03907582893094593,
+      "heading_deg": 96.30972237556195,
+      "parts": [
+        {
+          "id": "gate_body_panels",
+          "shape": "box",
+          "size_m": [
+            4.08,
+            0.16,
+            4.82
+          ],
+          "at_m": [
+            2.1,
+            -0.09,
+            0.0
+          ],
+          "color": [
+            0.6,
+            0.61,
+            0.6
+          ],
+          "roughness": 0.42,
+          "texture": {
+            "variation": 0.08,
+            "bump": 0.04,
+            "scale_m": 1.2
+          }
+        },
+        {
+          "id": "gate_body_upper_dark",
+          "shape": "box",
+          "size_m": [
+            0.72,
+            0.07,
+            0.78
+          ],
+          "at_m": [
+            1.35,
+            -0.2,
+            3.15
+          ],
+          "color": [
+            0.055,
+            0.065,
+            0.065
+          ],
+          "roughness": 0.48
+        },
+        {
+          "id": "gate_body_glazed_door",
+          "shape": "box",
+          "size_m": [
+            0.92,
+            0.08,
+            2.18
+          ],
+          "at_m": [
+            2.92,
+            -0.2,
+            0.25
+          ],
+          "color": [
+            0.1,
+            0.15,
+            0.16
+          ],
+          "roughness": 0.24
+        },
+        {
+          "id": "gate_body_blue_notice",
+          "shape": "box",
+          "size_m": [
+            0.48,
+            0.06,
+            0.58
+          ],
+          "at_m": [
+            3.45,
+            -0.25,
+            1.82
+          ],
+          "color": [
+            0.04,
+            0.14,
+            0.4
+          ],
+          "roughness": 0.5
+        },
+        {
+          "id": "gate_body_base_band",
+          "shape": "box",
+          "size_m": [
+            4.1,
+            0.12,
+            0.2
+          ],
+          "at_m": [
+            2.1,
+            -0.18,
+            0.0
+          ],
+          "color": [
+            0.28,
+            0.29,
+            0.28
+          ],
+          "roughness": 0.8
+        }
+      ],
+      "evidence": {
+        "shape": {
+          "source": "frames 10-14 show a tall white panel booth with an upper dark square, glazed door and blue notice plate",
+          "confidence": "image-review"
+        },
+        "position": {
+          "source": "corrected building_03 points at s about 28-32 m and the gate-side body",
+          "confidence": "triangulated"
+        }
+      }
+    },
+    {
+      "id": "LeftGatehouse_Canopy",
+      "category": "buildings",
+      "kind": "composite",
+      "origin_xy": [
+        -10.337353418703099,
+        29.34163636024459
+      ],
+      "base_z": -0.03406531462600125,
+      "heading_deg": 96.30972237556195,
+      "parts": [
+        {
+          "id": "canopy_white_roof",
+          "shape": "box",
+          "size_m": [
+            5.35,
+            5.3,
+            0.22
+          ],
+          "at_m": [
+            0.0,
+            -2.72,
+            4.82
+          ],
+          "color": [
+            0.63,
+            0.64,
+            0.63
+          ],
+          "roughness": 0.38,
+          "texture": {
+            "variation": 0.06,
+            "bump": 0.03,
+            "scale_m": 1.5
+          }
+        },
+        {
+          "id": "canopy_dark_soffit",
+          "shape": "box",
+          "size_m": [
+            5.1,
+            5.05,
+            0.075
+          ],
+          "at_m": [
+            0.0,
+            -2.68,
+            4.74
+          ],
+          "color": [
+            0.22,
+            0.23,
+            0.22
+          ],
+          "roughness": 0.66
+        },
+        {
+          "id": "canopy_column_road",
+          "shape": "box",
+          "size_m": [
+            0.26,
+            0.26,
+            4.74
+          ],
+          "at_m": [
+            2.25,
+            -4.92,
+            0.0
+          ],
+          "color": [
+            0.59,
+            0.6,
+            0.59
+          ],
+          "roughness": 0.44
+        },
+        {
+          "id": "canopy_column_inner",
+          "shape": "box",
+          "size_m": [
+            0.26,
+            0.26,
+            4.74
+          ],
+          "at_m": [
+            2.25,
+            -0.62,
+            0.0
+          ],
+          "color": [
+            0.59,
+            0.6,
+            0.59
+          ],
+          "roughness": 0.44
+        },
+        {
+          "id": "canopy_front_fascia",
+          "shape": "box",
+          "size_m": [
+            5.35,
+            0.1,
+            0.3
+          ],
+          "at_m": [
+            0.0,
+            -5.3,
+            4.78
+          ],
+          "color": [
+            0.58,
+            0.59,
+            0.58
+          ],
+          "roughness": 0.4
+        }
+      ],
+      "evidence": {
+        "shape": {
+          "source": "frames 10-14: broad white cantilevered canopy with dark soffit and road-side column over the gatehouse",
+          "confidence": "image-review"
+        },
+        "position": {
+          "source": "corrected building_03 gate-quarter points and canopy silhouette over the left gate edge",
+          "confidence": "triangulated"
+        }
+      }
+    },
+    {
+      "id": "Building_ForwardMainFacade",
+      "category": "buildings",
+      "kind": "composite",
+      "origin_xy": [
+        8.241581610570545,
+        43.750802650423516
+      ],
+      "base_z": 0.0010951862538160035,
+      "heading_deg": -173.69027762443807,
+      "parts": [
+        {
+          "id": "forward_panel_grid",
+          "shape": "box",
+          "size_m": [
+            2.12,
+            0.16,
+            15.35
+          ],
+          "at_m": [
+            1.1,
+            0.1,
+            0.0
+          ],
+          "color": [
+            0.58,
+            0.57,
+            0.53
+          ],
+          "roughness": 0.44,
+          "repeat": {
+            "along": 5,
+            "step_m": [
+              2.2,
+              0.0,
+              0.0
+            ]
+          },
+          "texture": {
+            "variation": 0.12,
+            "bump": 0.05,
+            "scale_m": 1.5
+          }
+        },
+        {
+          "id": "forward_vertical_frames",
+          "shape": "box",
+          "size_m": [
+            0.11,
+            0.1,
+            15.35
+          ],
+          "at_m": [
+            0.0,
+            0.22,
+            0.0
+          ],
+          "color": [
+            0.37,
+            0.37,
+            0.34
+          ],
+          "roughness": 0.58,
+          "repeat": {
+            "along": 6,
+            "step_m": [
+              2.2,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "forward_floor_1_frame",
+          "shape": "box",
+          "size_m": [
+            11.0,
+            0.11,
+            0.12
+          ],
+          "at_m": [
+            0.0,
+            0.22,
+            3.05
+          ],
+          "color": [
+            0.37,
+            0.37,
+            0.34
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "forward_floor_2_frame",
+          "shape": "box",
+          "size_m": [
+            11.0,
+            0.11,
+            0.12
+          ],
+          "at_m": [
+            0.0,
+            0.22,
+            6.1
+          ],
+          "color": [
+            0.37,
+            0.37,
+            0.34
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "forward_floor_3_frame",
+          "shape": "box",
+          "size_m": [
+            11.0,
+            0.11,
+            0.12
+          ],
+          "at_m": [
+            0.0,
+            0.22,
+            9.15
+          ],
+          "color": [
+            0.37,
+            0.37,
+            0.34
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "forward_floor_4_frame",
+          "shape": "box",
+          "size_m": [
+            11.0,
+            0.11,
+            0.12
+          ],
+          "at_m": [
+            0.0,
+            0.22,
+            12.2
+          ],
+          "color": [
+            0.37,
+            0.37,
+            0.34
+          ],
+          "roughness": 0.58
+        },
+        {
+          "id": "forward_glass_row_0",
+          "shape": "box",
+          "size_m": [
+            1.48,
+            0.075,
+            2.2
+          ],
+          "at_m": [
+            1.1,
+            0.27,
+            1.25
+          ],
+          "color": [
+            0.055,
+            0.085,
+            0.09
+          ],
+          "roughness": 0.24,
+          "repeat": {
+            "along": 5,
+            "step_m": [
+              2.2,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "forward_glass_row_1",
+          "shape": "box",
+          "size_m": [
+            1.48,
+            0.075,
+            2.2
+          ],
+          "at_m": [
+            1.1,
+            0.27,
+            4.35
+          ],
+          "color": [
+            0.055,
+            0.085,
+            0.09
+          ],
+          "roughness": 0.24,
+          "repeat": {
+            "along": 5,
+            "step_m": [
+              2.2,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "forward_glass_row_2",
+          "shape": "box",
+          "size_m": [
+            1.48,
+            0.075,
+            2.2
+          ],
+          "at_m": [
+            1.1,
+            0.27,
+            7.45
+          ],
+          "color": [
+            0.055,
+            0.085,
+            0.09
+          ],
+          "roughness": 0.24,
+          "repeat": {
+            "along": 5,
+            "step_m": [
+              2.2,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "forward_glass_row_3",
+          "shape": "box",
+          "size_m": [
+            1.48,
+            0.075,
+            2.2
+          ],
+          "at_m": [
+            1.1,
+            0.27,
+            10.55
+          ],
+          "color": [
+            0.055,
+            0.085,
+            0.09
+          ],
+          "roughness": 0.24,
+          "repeat": {
+            "along": 5,
+            "step_m": [
+              2.2,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "forward_solid_infill_0",
+          "shape": "box",
+          "size_m": [
+            1.52,
+            0.05,
+            2.24
+          ],
+          "at_m": [
+            3.3000000000000003,
+            0.32,
+            10.53
+          ],
+          "color": [
+            0.58,
+            0.57,
+            0.53
+          ],
+          "roughness": 0.48
+        },
+        {
+          "id": "forward_solid_infill_1",
+          "shape": "box",
+          "size_m": [
+            1.52,
+            0.05,
+            2.24
+          ],
+          "at_m": [
+            7.700000000000001,
+            0.32,
+            7.43
+          ],
+          "color": [
+            0.58,
+            0.57,
+            0.53
+          ],
+          "roughness": 0.48
+        },
+        {
+          "id": "forward_solid_infill_2",
+          "shape": "box",
+          "size_m": [
+            1.52,
+            0.05,
+            2.24
+          ],
+          "at_m": [
+            1.1,
+            0.32,
+            4.33
+          ],
+          "color": [
+            0.58,
+            0.57,
+            0.53
+          ],
+          "roughness": 0.48
+        },
+        {
+          "id": "forward_teal_0",
+          "shape": "box",
+          "size_m": [
+            1.2,
+            0.055,
+            1.22
+          ],
+          "at_m": [
+            6.204,
+            0.34,
+            7.7
+          ],
+          "color": [
+            0.075,
+            0.19,
+            0.18
+          ],
+          "roughness": 0.25
+        },
+        {
+          "id": "forward_teal_1",
+          "shape": "box",
+          "size_m": [
+            1.2,
+            0.055,
+            1.22
+          ],
+          "at_m": [
+            9.46,
+            0.34,
+            4.55
+          ],
+          "color": [
+            0.075,
+            0.19,
+            0.18
+          ],
+          "roughness": 0.25
+        },
+        {
+          "id": "forward_teal_2",
+          "shape": "box",
+          "size_m": [
+            1.2,
+            0.055,
+            1.22
+          ],
+          "at_m": [
+            0.77,
+            0.34,
+            10.7
+          ],
+          "color": [
+            0.075,
+            0.19,
+            0.18
+          ],
+          "roughness": 0.25
+        },
+        {
+          "id": "forward_roof_band",
+          "shape": "box",
+          "size_m": [
+            11.0,
+            0.38,
+            0.22
+          ],
+          "at_m": [
+            0.0,
+            0.04,
+            15.28
+          ],
+          "color": [
+            0.34,
+            0.35,
+            0.33
+          ],
+          "roughness": 0.66
+        }
+      ],
+      "evidence": {
+        "shape": {
+          "source": "corrected building_04/01/06 points and frames 0-12: beige-gray rectangular panel facade with broad dark glazing, turquoise infill panes and strong floor/vertical frames",
+          "confidence": "lidar"
+        },
+        "position": {
+          "source": "front plane s about 42.7 m, t -13 to -2 m",
+          "confidence": "lidar"
+        },
+        "scale": {
+          "source": "five-bay facade is 11 m wide; four glazing rows occupy the visible 15 m and a sixth storey continues above",
+          "confidence": "triangulated"
+        }
+      }
+    }
+  ]
+}

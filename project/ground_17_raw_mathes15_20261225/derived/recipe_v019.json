@@ -1,0 +1,19 @@
+{
+  "vehicles": "derived/agents/vehicle_specs_v005.json",
+  "street": "derived/static/street_specs_v010.json",
+  "rear_road": null,
+  "buildings": "derived/buildings/building_inventory_v006.json",
+  "tiles": "derived/materials/surface_tiles_v006.json",
+  "outline_jobs": [
+    "derived/cameras/outline_jobs_v002.json"
+  ],
+  "overrides": null,
+  "composites": "derived/composites/composites_v004.json",
+  "objects": "derived/objects_v007.json",
+  "walls": "derived/buildings/walls_v001.json",
+  "notes": "v019: best v012 lean scene and exposure, plus only the measured left ground-cover strip.",
+  "sun": "derived/light/sun_v001.json",
+  "sky": "derived/light/sky_v001.json",
+  "sky_hdri": "derived/light/sky_hdri_v002.json",
+  "exposure_offset": 0.8
+}

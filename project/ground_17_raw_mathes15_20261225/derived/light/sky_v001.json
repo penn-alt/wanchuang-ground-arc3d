@@ -1,0 +1,501 @@
+{
+  "producer": "toolkit.sky",
+  "bands": [
+    {
+      "deg": [
+        1,
+        8
+      ],
+      "blue_rgb": [
+        0.6983,
+        0.838,
+        1.0339
+      ],
+      "sky_rgb": [
+        1.4138,
+        1.2044,
+        1.2745
+      ],
+      "photos": 1
+    },
+    {
+      "deg": [
+        8,
+        20
+      ],
+      "blue_rgb": null,
+      "sky_rgb": [
+        2.404,
+        2.3796,
+        2.4156
+      ],
+      "photos": 0
+    },
+    {
+      "deg": [
+        20,
+        40
+      ],
+      "blue_rgb": null,
+      "sky_rgb": null,
+      "photos": 0
+    },
+    {
+      "deg": [
+        40,
+        90
+      ],
+      "blue_rgb": null,
+      "sky_rgb": null,
+      "photos": 0
+    }
+  ],
+  "cloud_cover": 0.996,
+  "cloud_rgb": [
+    2.3619,
+    2.3277,
+    2.3619
+  ],
+  "sky_over_road": 2.236,
+  "photos": 8,
+  "per_photo": [
+    {
+      "camera": "CAM_FRONT",
+      "frame": 0,
+      "sky_pixels": 1554,
+      "cloud_cover": 0.992,
+      "sky_over_road": 2.189,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            1.4228,
+            1.3372,
+            1.271
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            3.0145,
+            2.9876,
+            3.0145
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.4425,
+        2.4068,
+        2.4544
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 2,
+      "sky_pixels": 1730,
+      "cloud_cover": 0.997,
+      "sky_over_road": 2.928,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            1.4866,
+            1.3618,
+            1.3444
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            3.1036,
+            3.0477,
+            3.1601
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.9924,
+        2.9105,
+        2.9924
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 4,
+      "sky_pixels": 1502,
+      "cloud_cover": 0.997,
+      "sky_over_road": 1.793,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            1.421,
+            1.2527,
+            1.2824
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            2.4112,
+            2.4112,
+            2.4112
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.1602,
+        2.1602,
+        2.14
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 6,
+      "sky_pixels": 1437,
+      "cloud_cover": 0.998,
+      "sky_over_road": 2.125,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            1.4147,
+            1.1562,
+            1.278
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            2.3479,
+            2.3479,
+            2.3479
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.3269,
+        2.3269,
+        2.3269
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 8,
+      "sky_pixels": 2245,
+      "cloud_cover": 0.995,
+      "sky_over_road": 2.507,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            1.413,
+            1.3293,
+            1.2805
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            2.5861,
+            2.5139,
+            2.6104
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.5379,
+        2.5139,
+        2.5861
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 10,
+      "sky_pixels": 3862,
+      "cloud_cover": 0.993,
+      "sky_over_road": 2.327,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            1.2406,
+            1.1189,
+            1.0897
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            2.3969,
+            2.3285,
+            2.42
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.3969,
+        2.3285,
+        2.3969
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 12,
+      "sky_pixels": 3703,
+      "cloud_cover": 0.99,
+      "sky_over_road": 2.233,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": [
+            0.6983,
+            0.838,
+            1.0339
+          ],
+          "sky_rgb": [
+            1.163,
+            1.0759,
+            1.0478
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            2.3048,
+            2.239,
+            2.2828
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.2828,
+        2.2173,
+        2.239
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 14,
+      "sky_pixels": 5007,
+      "cloud_cover": 1.0,
+      "sky_over_road": 2.239,
+      "bands": [
+        {
+          "deg": [
+            1,
+            8
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            1.2581,
+            1.1359,
+            1.0632
+          ]
+        },
+        {
+          "deg": [
+            8,
+            20
+          ],
+          "blue_rgb": null,
+          "sky_rgb": [
+            2.3476,
+            2.2803,
+            2.2581
+          ]
+        },
+        {
+          "deg": [
+            20,
+            40
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        },
+        {
+          "deg": [
+            40,
+            90
+          ],
+          "blue_rgb": null,
+          "sky_rgb": null
+        }
+      ],
+      "cloud_rgb": [
+        2.2803,
+        2.2361,
+        2.2361
+      ]
+    }
+  ],
+  "colours": "linear RGB relative to the same photo's lit road luminance",
+  "evidence": "measured: sky pixels of the photos (above the horizon, outside every outdoor3D mask)"
+}

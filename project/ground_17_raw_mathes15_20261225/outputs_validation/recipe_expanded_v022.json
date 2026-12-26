@@ -1,0 +1,122 @@
+{
+ "producer": "toolkit.recipe",
+ "scene_name": "nuScenes_ground_17_raw_mathes15_independent",
+ "coordinates": "nuScenes global XYZ minus origin; metres; Z up",
+ "modules": [
+  {
+   "module": "apply_cameras_v001",
+   "kwargs": {}
+  },
+  {
+   "module": "apply_static_v010",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v011.json"
+   }
+  },
+  {
+   "module": "cone_types_v001",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v011.json"
+   }
+  },
+  {
+   "module": "vegetation_v001",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v011.json"
+   }
+  },
+  {
+   "module": "buildings_apply_v010",
+   "kwargs": {
+    "inventory_path": "derived/buildings/building_inventory_v008.json"
+   }
+  },
+  {
+   "module": "composites_v002",
+   "kwargs": {
+    "composites_path": "derived/composites/composites_v006.json",
+    "smooth_shading": true,
+    "vegetation": true,
+    "organic": true
+   }
+  },
+  {
+   "module": "building_walls_v001",
+   "kwargs": {
+    "inventory_path": "derived/buildings/building_inventory_v008.json",
+    "composites_path": "derived/composites/composites_v006.json"
+   }
+  },
+  {
+   "module": "agents_apply_v023",
+   "kwargs": {
+    "spec_path": "derived/agents/vehicle_specs_v005.json"
+   }
+  },
+  {
+   "module": "continue_motion_v001",
+   "kwargs": {
+    "spec_path": "derived/agents/vehicle_specs_v005.json",
+    "street_path": "derived/static/street_specs_v011.json"
+   }
+  },
+  {
+   "module": "apply_mesh_integrity_v001",
+   "kwargs": {}
+  },
+  {
+   "module": "apply_surface_tiles_v006",
+   "kwargs": {
+    "manifest": "derived/materials/surface_tiles_v009.json"
+   }
+  },
+  {
+   "module": "apply_road_variation_v001",
+   "kwargs": {
+    "manifest": "derived/materials/surface_tiles_v009.json"
+   }
+  },
+  {
+   "module": "ground_labels_v001",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v011.json"
+   }
+  },
+  {
+   "module": "scene_boxes_v001",
+   "kwargs": {}
+  },
+  {
+   "module": "configure_render_v007",
+   "kwargs": {
+    "building_inventory": "derived/buildings/building_inventory_v008.json",
+    "sun": "derived/light/sun_v001.json",
+    "sky": "derived/light/sky_v001.json",
+    "exposure_offset": 0.8,
+    "sky_hdri": "derived/light/sky_hdri_v002.json"
+   }
+  },
+  {
+   "module": "finalize_geometry_v001",
+   "kwargs": {}
+  }
+ ],
+ "export_module": "export_scene_v004",
+ "evidence": {
+  "camera": "derived/cameras/camera_specs_v001.json",
+  "world": "derived/geometry/world_v001.json",
+  "buildings": "derived/buildings/building_inventory_v008.json",
+  "agents": "derived/agents/vehicle_specs_v005.json",
+  "static": "derived/static/street_specs_v011.json",
+  "composites": "derived/composites/composites_v006.json",
+  "sun": "derived/light/sun_v001.json",
+  "sky": "derived/light/sky_v001.json",
+  "sky_hdri": "derived/light/sky_hdri_v002.json"
+ },
+ "audit": {
+  "outline_jobs": [
+   "derived/cameras/outline_jobs_v002.json"
+  ]
+ },
+ "source_recipe": "derived/recipe_v022.json"
+}

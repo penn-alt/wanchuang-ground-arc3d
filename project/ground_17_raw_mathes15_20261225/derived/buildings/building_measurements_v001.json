@@ -1,0 +1,54 @@
+{
+  "buildings": [
+    {
+      "id": "Building_NearLeftLow",
+      "footprint_center_xy": [
+        -15.503970015192825,
+        21.9289058953702
+      ],
+      "width_m": 31.0,
+      "depth_m": 12.0,
+      "height_m": 7.2
+    },
+    {
+      "id": "Building_RightTower",
+      "footprint_center_xy": [
+        9.843966945609782,
+        29.259123615955108
+      ],
+      "width_m": 24.0,
+      "depth_m": 12.0,
+      "height_m": 21.5
+    },
+    {
+      "id": "Building_FarLeftTower",
+      "footprint_center_xy": [
+        -23.433838512430725,
+        61.798909477217464
+      ],
+      "width_m": 22.0,
+      "depth_m": 12.0,
+      "height_m": 27.0
+    },
+    {
+      "id": "Building_FarRightTower",
+      "footprint_center_xy": [
+        10.087850742979795,
+        72.54815826323478
+      ],
+      "width_m": 26.0,
+      "depth_m": 12.0,
+      "height_m": 24.0
+    },
+    {
+      "id": "Building_Gatehouse",
+      "footprint_center_xy": [
+        4.664080539286736,
+        48.80826111144554
+      ],
+      "width_m": 4.0,
+      "depth_m": 4.0,
+      "height_m": 3.2
+    }
+  ]
+}

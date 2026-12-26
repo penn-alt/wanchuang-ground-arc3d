@@ -1,0 +1,312 @@
+{
+  "producer": "toolkit.ingest",
+  "origin_global": [
+    1.0201375484466553,
+    -9.637520790100098,
+    0.0
+  ],
+  "method": "flat ground cells shared by the keyframe sweeps; one height and tilt per keyframe and one height per cell, least squares with Huber weights; first keyframe fixed, tilts pulled towards the poses own",
+  "parameters": {
+    "_note": "Feature rigid_world: each keyframe's height and tilt fitted to the ground cells the sweeps share (toolkit/rigid_world.py)",
+    "cell_m": 0.5,
+    "range_min_m": 3.0,
+    "range_max_m": 40.0,
+    "flat_band_m": 0.06,
+    "surface_keep_m": 0.2,
+    "fit_tilt": true,
+    "tilt_sigma_deg": 0.5,
+    "sigma_obs_m": 0.03,
+    "huber_m": 0.05,
+    "reject_m": 0.5,
+    "iterations": 6,
+    "min_cells": 200,
+    "flag_after_m": 0.05
+  },
+  "summary": {
+    "keyframes": 15,
+    "max_abs_offset_before_m": 0.0072,
+    "median_abs_offset_before_m": 0.0016,
+    "max_abs_offset_after_m": 0.0027,
+    "median_abs_offset_after_m": 0.0005,
+    "dz_range_m": [
+      -0.0066,
+      0.0143
+    ],
+    "max_tilt_deg": 0.199,
+    "observations": 8337,
+    "rejected": 6
+  },
+  "flags": [],
+  "keyframes": [
+    {
+      "sample_token": "52cafcecacd15afba8ac1237c77a5fd3",
+      "timestamp_us": 101960256,
+      "ego_local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dz_m": 0.0,
+      "gx": 0.003265,
+      "gy": 0.001167,
+      "c_m": 0.0,
+      "tilt_deg": 0.199,
+      "ground_cells": 533,
+      "shared_cells_used": 500,
+      "offset_before_m": -0.0041,
+      "offset_after_m": -0.0013
+    },
+    {
+      "sample_token": "36f033a9d98b58fbac88799ba6b1c157",
+      "timestamp_us": 102959911,
+      "ego_local": [
+        -0.3378,
+        1.1965,
+        0.0
+      ],
+      "dz_m": 0.0004,
+      "gx": 0.001784,
+      "gy": 0.000596,
+      "c_m": 0.0003,
+      "tilt_deg": 0.108,
+      "ground_cells": 670,
+      "shared_cells_used": 630,
+      "offset_before_m": 0.0009,
+      "offset_after_m": -0.0003
+    },
+    {
+      "sample_token": "36b5f9185719596b90bd09c90bb6904a",
+      "timestamp_us": 103962078,
+      "ego_local": [
+        -0.5611,
+        2.4548,
+        0.0
+      ],
+      "dz_m": 0.0031,
+      "gx": -0.00045,
+      "gy": 0.000878,
+      "c_m": 0.0006,
+      "tilt_deg": 0.057,
+      "ground_cells": 507,
+      "shared_cells_used": 493,
+      "offset_before_m": -0.0072,
+      "offset_after_m": 0.0003
+    },
+    {
+      "sample_token": "7a493b64c603516e83c95676235754b5",
+      "timestamp_us": 104959233,
+      "ego_local": [
+        -0.6462,
+        3.7579,
+        0.0
+      ],
+      "dz_m": 0.009,
+      "gx": 0.002146,
+      "gy": -0.000131,
+      "c_m": 0.0109,
+      "tilt_deg": 0.123,
+      "ground_cells": 538,
+      "shared_cells_used": 521,
+      "offset_before_m": 0.0004,
+      "offset_after_m": -0.0005
+    },
+    {
+      "sample_token": "41cf041c84cc518381af24120c940fe7",
+      "timestamp_us": 105958889,
+      "ego_local": [
+        -0.7069,
+        5.0284,
+        0.0
+      ],
+      "dz_m": 0.0049,
+      "gx": 0.001751,
+      "gy": 0.000397,
+      "c_m": 0.0041,
+      "tilt_deg": 0.103,
+      "ground_cells": 488,
+      "shared_cells_used": 476,
+      "offset_before_m": -0.0006,
+      "offset_after_m": 0.0007
+    },
+    {
+      "sample_token": "3df4d79744b35ed598ecc3606452e51d",
+      "timestamp_us": 106958544,
+      "ego_local": [
+        -0.675,
+        6.3006,
+        0.0
+      ],
+      "dz_m": 0.0143,
+      "gx": 0.000167,
+      "gy": -0.000759,
+      "c_m": 0.0192,
+      "tilt_deg": 0.045,
+      "ground_cells": 468,
+      "shared_cells_used": 452,
+      "offset_before_m": 0.0027,
+      "offset_after_m": 0.0002
+    },
+    {
+      "sample_token": "43008b2a0921540ca9a6fc5cdb7f551d",
+      "timestamp_us": 107958211,
+      "ego_local": [
+        -0.5768,
+        7.4843,
+        0.0
+      ],
+      "dz_m": 0.0051,
+      "gx": -0.000258,
+      "gy": 0.000228,
+      "c_m": 0.0032,
+      "tilt_deg": 0.02,
+      "ground_cells": 496,
+      "shared_cells_used": 469,
+      "offset_before_m": -0.0004,
+      "offset_after_m": -0.0
+    },
+    {
+      "sample_token": "93c97b7b85db5122b85789326a120a74",
+      "timestamp_us": 108958644,
+      "ego_local": [
+        -0.7403,
+        8.4819,
+        0.0
+      ],
+      "dz_m": -0.0066,
+      "gx": 0.001734,
+      "gy": 0.001174,
+      "c_m": -0.0153,
+      "tilt_deg": 0.12,
+      "ground_cells": 565,
+      "shared_cells_used": 558,
+      "offset_before_m": 0.0017,
+      "offset_after_m": -0.0008
+    },
+    {
+      "sample_token": "3e949ba98ad4549ca08aa3f4caf1de38",
+      "timestamp_us": 109960978,
+      "ego_local": [
+        -1.0201,
+        9.6375,
+        0.0
+      ],
+      "dz_m": 0.0071,
+      "gx": -0.000594,
+      "gy": -0.000616,
+      "c_m": 0.0125,
+      "tilt_deg": 0.049,
+      "ground_cells": 500,
+      "shared_cells_used": 493,
+      "offset_before_m": 0.0055,
+      "offset_after_m": -0.0012
+    },
+    {
+      "sample_token": "7c80e5a6c41e55dcb140cf0069659d19",
+      "timestamp_us": 110961300,
+      "ego_local": [
+        -1.2885,
+        10.9214,
+        0.0
+      ],
+      "dz_m": 0.0082,
+      "gx": -0.000793,
+      "gy": -0.000427,
+      "c_m": 0.0118,
+      "tilt_deg": 0.052,
+      "ground_cells": 643,
+      "shared_cells_used": 624,
+      "offset_before_m": 0.0031,
+      "offset_after_m": 0.0001
+    },
+    {
+      "sample_token": "f6d20bc5d42e5cbd9aa3271d66fe1fc8",
+      "timestamp_us": 111961100,
+      "ego_local": [
+        -1.4714,
+        12.1899,
+        0.0
+      ],
+      "dz_m": 0.0074,
+      "gx": -0.000792,
+      "gy": -0.000174,
+      "c_m": 0.0084,
+      "tilt_deg": 0.046,
+      "ground_cells": 696,
+      "shared_cells_used": 659,
+      "offset_before_m": 0.0006,
+      "offset_after_m": 0.0002
+    },
+    {
+      "sample_token": "9a61b9250c0852039135dec240065d64",
+      "timestamp_us": 112960678,
+      "ego_local": [
+        -1.5665,
+        13.4378,
+        0.0
+      ],
+      "dz_m": 0.0127,
+      "gx": -0.001511,
+      "gy": -0.001017,
+      "c_m": 0.0239,
+      "tilt_deg": 0.104,
+      "ground_cells": 758,
+      "shared_cells_used": 693,
+      "offset_before_m": 0.0034,
+      "offset_after_m": -0.0002
+    },
+    {
+      "sample_token": "e13be6a0af505995b1ad5a46ace5b0e2",
+      "timestamp_us": 113960456,
+      "ego_local": [
+        -1.6887,
+        14.6642,
+        0.0
+      ],
+      "dz_m": 0.0112,
+      "gx": -0.002039,
+      "gy": -0.000573,
+      "c_m": 0.0162,
+      "tilt_deg": 0.121,
+      "ground_cells": 658,
+      "shared_cells_used": 620,
+      "offset_before_m": -0.0014,
+      "offset_after_m": 0.0016
+    },
+    {
+      "sample_token": "1b4426e7d11a53d28c74586867f8542f",
+      "timestamp_us": 114959778,
+      "ego_local": [
+        -1.9088,
+        15.8616,
+        0.0
+      ],
+      "dz_m": 0.0082,
+      "gx": -0.001497,
+      "gy": -0.00038,
+      "c_m": 0.0114,
+      "tilt_deg": 0.088,
+      "ground_cells": 593,
+      "shared_cells_used": 570,
+      "offset_before_m": 0.0011,
+      "offset_after_m": 0.0027
+    },
+    {
+      "sample_token": "64ddc300d75257549af562ca5ec557ee",
+      "timestamp_us": 115959800,
+      "ego_local": [
+        -2.126,
+        17.0662,
+        0.0
+      ],
+      "dz_m": 0.0047,
+      "gx": -0.002914,
+      "gy": -0.000364,
+      "c_m": 0.0047,
+      "tilt_deg": 0.168,
+      "ground_cells": 618,
+      "shared_cells_used": 573,
+      "offset_before_m": -0.0016,
+      "offset_after_m": 0.0021
+    }
+  ]
+}

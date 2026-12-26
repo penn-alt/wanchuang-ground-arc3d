@@ -1,0 +1,8 @@
+{
+  "blender": "/data/tools/blender-5.2.1-linux-x64/blender",
+  "sam3d_repo": "/data/tools/sam-3d-objects",
+  "sam3d_checkpoints": "/data/tools/sam-3d-objects/checkpoints/hf",
+  "hf_home": "/data/cache/huggingface",
+  "torch_home": "/data/cache/torch",
+  "codex": "/data/tools/codex/0.164.0-alpha.11.1/codex"
+}

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_run.py", line 23, in <module>
+    runpy.run_path(entry, run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_build_entry.py", line 25, in <module>
+    blend = reproduce_scene.build(run_dir, recipe=recipe, version=version, export_glb=True)
+  File "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_modules/reproduce_scene.py", line 29, in build
+    mod=importlib.import_module(entry['module']);result=getattr(mod,entry.get('function','apply'))(p,**entry.get('kwargs',{}))
+                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/blender_modules/apply_cameras_v001.py", line 25, in apply
+    assert abs(fx-fy)<1e-6, 'Per-camera pixel aspect required for unequal focal axes'
+           ^^^^^^^^^^^^^^^
+AssertionError: Per-camera pixel aspect required for unequal focal axes

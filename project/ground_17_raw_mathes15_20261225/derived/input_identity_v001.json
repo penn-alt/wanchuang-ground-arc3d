@@ -1,0 +1,196 @@
+{
+  "data_link": "data",
+  "resolved_target": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/datasets/ground_17_raw_mathes15",
+  "source_untouched": true,
+  "metadata": [
+    {
+      "path": "v1.0-trainval/attribute.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "v1.0-trainval/calibrated_sensor.json",
+      "bytes": 8971,
+      "sha256": "cfb73527e25f379deeb39ae498001fcbccd937a22010f2eca9d7ef978e1f951f"
+    },
+    {
+      "path": "v1.0-trainval/category.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "v1.0-trainval/ego_pose.json",
+      "bytes": 3664,
+      "sha256": "ce18e0fae947c2e159783f51ec4e1475bb36f5ca091f71a66271318edca3c736"
+    },
+    {
+      "path": "v1.0-trainval/instance.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "v1.0-trainval/log.json",
+      "bytes": 174,
+      "sha256": "a36115454f9a0423df1307e5fcefdb91b3207250c71b4f7956d0630fa8a17c34"
+    },
+    {
+      "path": "v1.0-trainval/map.json",
+      "bytes": 189,
+      "sha256": "146c435c909a9ced7b2d040b76701f5f5b5a4104af127cd2d2c2104c84cfc28d"
+    },
+    {
+      "path": "v1.0-trainval/sample.json",
+      "bytes": 5429,
+      "sha256": "28d7d6e21b64223cce37a9fe7065ef12d472ce06294e57aa1b476329a384ca05"
+    },
+    {
+      "path": "v1.0-trainval/sample_annotation.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "v1.0-trainval/sample_data.json",
+      "bytes": 14770,
+      "sha256": "c7339f3f31c577ae8c36b0b45bb834bbb5e19cf530b49db2d1972e984d8b8b7e"
+    },
+    {
+      "path": "v1.0-trainval/scene.json",
+      "bytes": 402,
+      "sha256": "2747b5146d24310e7a6f6d74d2149bd0ffcb1f893c0eccb1896b0c6a92af359e"
+    },
+    {
+      "path": "v1.0-trainval/sensor.json",
+      "bytes": 224,
+      "sha256": "e18e838e5655bc07d5b3ab7033f7ce0e0622776bf427d79d875d724b115ab366"
+    },
+    {
+      "path": "v1.0-trainval/visibility.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "source_observations": [
+    {
+      "path": "samples/CAM_FRONT/000000.png",
+      "bytes": 1148097
+    },
+    {
+      "path": "samples/CAM_FRONT/000001.png",
+      "bytes": 1191702
+    },
+    {
+      "path": "samples/CAM_FRONT/000002.png",
+      "bytes": 1119340
+    },
+    {
+      "path": "samples/CAM_FRONT/000003.png",
+      "bytes": 1183138
+    },
+    {
+      "path": "samples/CAM_FRONT/000004.png",
+      "bytes": 1155407
+    },
+    {
+      "path": "samples/CAM_FRONT/000005.png",
+      "bytes": 1124437
+    },
+    {
+      "path": "samples/CAM_FRONT/000006.png",
+      "bytes": 1100567
+    },
+    {
+      "path": "samples/CAM_FRONT/000007.png",
+      "bytes": 1093978
+    },
+    {
+      "path": "samples/CAM_FRONT/000008.png",
+      "bytes": 1136002
+    },
+    {
+      "path": "samples/CAM_FRONT/000009.png",
+      "bytes": 1106943
+    },
+    {
+      "path": "samples/CAM_FRONT/000010.png",
+      "bytes": 1120806
+    },
+    {
+      "path": "samples/CAM_FRONT/000011.png",
+      "bytes": 1068965
+    },
+    {
+      "path": "samples/CAM_FRONT/000012.png",
+      "bytes": 1054051
+    },
+    {
+      "path": "samples/CAM_FRONT/000013.png",
+      "bytes": 1020745
+    },
+    {
+      "path": "samples/CAM_FRONT/000014.png",
+      "bytes": 1034617
+    },
+    {
+      "path": "samples/LIDAR_TOP/000000.bin",
+      "bytes": 722580
+    },
+    {
+      "path": "samples/LIDAR_TOP/000001.bin",
+      "bytes": 723260
+    },
+    {
+      "path": "samples/LIDAR_TOP/000002.bin",
+      "bytes": 722160
+    },
+    {
+      "path": "samples/LIDAR_TOP/000003.bin",
+      "bytes": 723980
+    },
+    {
+      "path": "samples/LIDAR_TOP/000004.bin",
+      "bytes": 724260
+    },
+    {
+      "path": "samples/LIDAR_TOP/000005.bin",
+      "bytes": 726620
+    },
+    {
+      "path": "samples/LIDAR_TOP/000006.bin",
+      "bytes": 728740
+    },
+    {
+      "path": "samples/LIDAR_TOP/000007.bin",
+      "bytes": 731340
+    },
+    {
+      "path": "samples/LIDAR_TOP/000008.bin",
+      "bytes": 732620
+    },
+    {
+      "path": "samples/LIDAR_TOP/000009.bin",
+      "bytes": 733460
+    },
+    {
+      "path": "samples/LIDAR_TOP/000010.bin",
+      "bytes": 733720
+    },
+    {
+      "path": "samples/LIDAR_TOP/000011.bin",
+      "bytes": 732860
+    },
+    {
+      "path": "samples/LIDAR_TOP/000012.bin",
+      "bytes": 734720
+    },
+    {
+      "path": "samples/LIDAR_TOP/000013.bin",
+      "bytes": 734560
+    },
+    {
+      "path": "samples/LIDAR_TOP/000014.bin",
+      "bytes": 735120
+    }
+  ],
+  "source_file_inventory_sha256": "61b46369d821883cabfe3a28df502e55d06f9ed1195550a7d387de4d609550fc",
+  "scope": "Metadata hash plus file names and byte sizes; no assertion of reconstruction fidelity."
+}

@@ -1,0 +1,22 @@
+{
+  "producer": "toolkit.photo_check",
+  "item": "Building_RightTower",
+  "kind": "building",
+  "verdict": "confirmed",
+  "reason": "Frame 1 and frame 4 place the magenta front on the right retaining wall with the yellow roof line on the pale multi-storey facade.",
+  "frames": [
+    {
+      "camera": "CAM_FRONT",
+      "index": 1
+    },
+    {
+      "camera": "CAM_FRONT",
+      "index": 4
+    }
+  ],
+  "walls": "derived/buildings/walls_v001.json",
+  "walls_sha256": "e926fe8a2fd5a95968e73c68cd6951c72beac82c3dc5132442ee7f5ee6debf35",
+  "recorded": "2026-12-25T08:35:02+00:00",
+  "inventory": "derived/buildings/building_inventory_v002.json",
+  "footprint_key": "a0ce329b28629e22"
+}

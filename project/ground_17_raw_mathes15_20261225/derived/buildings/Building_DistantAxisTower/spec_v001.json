@@ -1,0 +1,53 @@
+{
+  "id": "Building_DistantAxisTower",
+  "kind": "building",
+  "front_start_xy": [
+    -4.204778792446964,
+    88.07139056076376
+  ],
+  "front_tangent_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "inward_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "width_m": 10.5,
+  "depth_m": 8.0,
+  "height_m": 27.0,
+  "base_z": 0.8569498252707739,
+  "floors": 8,
+  "bay_count": 4,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.58,
+    0.59,
+    0.58
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "corrected building_01 depth points in frames 7-8 and 11-14 cluster at s about 88 m, t about 0 m",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "small distant mask angular span with triangulated range",
+      "confidence": "assumed"
+    },
+    "depth": {
+      "source": "not visible; 8 m is a distant tower assumption",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "visible narrow tower reaches about 9 m above trees; an eight-storey tower is assumed behind the occluder",
+      "confidence": "assumed"
+    },
+    "facade": {
+      "source": "pale distant slab with repeated windows",
+      "confidence": "image-review"
+    }
+  }
+}

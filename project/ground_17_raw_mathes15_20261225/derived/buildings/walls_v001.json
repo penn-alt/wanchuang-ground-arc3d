@@ -1,0 +1,129 @@
+{
+  "producer": "toolkit.walls",
+  "planes": "derived/buildings/facade_planes_v001.json",
+  "drive_m": [
+    -15.0,
+    32.0
+  ],
+  "sides": {
+    "left": {
+      "street_wall_m": 48,
+      "not_seen_m": 24
+    },
+    "right": {
+      "street_wall_m": 48,
+      "not_seen_m": 25
+    }
+  },
+  "openings": [],
+  "fronts": [
+    {
+      "id": "F1",
+      "segment": "plane_02a",
+      "side": "left",
+      "s_range": [
+        9.3,
+        27.8
+      ],
+      "start_xy": [
+        -6.57,
+        8.52
+      ],
+      "end_xy": [
+        -3.67,
+        27.58
+      ],
+      "tangent_xy": [
+        0.1505,
+        0.9886
+      ],
+      "inward_xy": [
+        -0.9886,
+        0.1505
+      ],
+      "width_m": 19.28,
+      "distance_m": 2.8,
+      "depth_m": null,
+      "depth_from": [],
+      "height_seen_m": 6.0,
+      "point_count": 1508,
+      "wall_support": 0.89,
+      "behind": null,
+      "in_front_of": null,
+      "openings_beside": []
+    },
+    {
+      "id": "F2",
+      "segment": "plane_01a",
+      "side": "right",
+      "s_range": [
+        13.1,
+        31.3
+      ],
+      "start_xy": [
+        6.99,
+        14.2
+      ],
+      "end_xy": [
+        5.68,
+        32.63
+      ],
+      "tangent_xy": [
+        -0.0709,
+        0.9975
+      ],
+      "inward_xy": [
+        0.9975,
+        0.0709
+      ],
+      "width_m": 18.48,
+      "distance_m": 9.4,
+      "depth_m": null,
+      "depth_from": [],
+      "height_seen_m": 7.8,
+      "point_count": 4673,
+      "wall_support": 0.44,
+      "behind": null,
+      "in_front_of": null,
+      "openings_beside": []
+    },
+    {
+      "id": "F3",
+      "segment": "plane_11a",
+      "side": "left",
+      "s_range": [
+        13.5,
+        43.6
+      ],
+      "start_xy": [
+        -1.51,
+        13.43
+      ],
+      "end_xy": [
+        -11.6,
+        42.18
+      ],
+      "tangent_xy": [
+        -0.331,
+        0.9436
+      ],
+      "inward_xy": [
+        -0.9436,
+        -0.331
+      ],
+      "width_m": 30.47,
+      "distance_m": 2.6,
+      "depth_m": null,
+      "depth_from": [],
+      "height_seen_m": 6.2,
+      "point_count": 1056,
+      "wall_support": 1.0,
+      "behind": null,
+      "in_front_of": null,
+      "openings_beside": []
+    }
+  ],
+  "through_walls": [],
+  "plan_view": "walls_v001_plan.png",
+  "note": "openings: no minimum width; the photos decide what each one is (astra photo-check). fronts: depth null where no side wall is seen; height_seen_m is a lower bound."
+}

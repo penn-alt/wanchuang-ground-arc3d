@@ -1,0 +1,128 @@
+{
+  "Building_NearLeftLow": {
+    "file": "derived/materials/Building_NearLeftLow_brick_v001.png",
+    "tile_size_m": [
+      1.92,
+      1.2
+    ],
+    "base_color_linear": [
+      0.5,
+      0.52,
+      0.53
+    ],
+    "building_spec": "derived/buildings/Building_NearLeftLow/spec_v001.json",
+    "evidence": "brick_color of the building spec; generated pattern",
+    "confidence": 0.5,
+    "producer": "toolkit.textures"
+  },
+  "Building_RightTower": {
+    "file": "derived/materials/Building_RightTower_brick_v001.png",
+    "tile_size_m": [
+      1.92,
+      1.2
+    ],
+    "base_color_linear": [
+      0.56,
+      0.58,
+      0.59
+    ],
+    "building_spec": "derived/buildings/Building_RightTower/spec_v001.json",
+    "evidence": "brick_color of the building spec; generated pattern",
+    "confidence": 0.5,
+    "producer": "toolkit.textures"
+  },
+  "Building_FarLeftTower": {
+    "file": "derived/materials/Building_FarLeftTower_brick_v001.png",
+    "tile_size_m": [
+      1.92,
+      1.2
+    ],
+    "base_color_linear": [
+      0.54,
+      0.56,
+      0.58
+    ],
+    "building_spec": "derived/buildings/Building_FarLeftTower/spec_v001.json",
+    "evidence": "brick_color of the building spec; generated pattern",
+    "confidence": 0.5,
+    "producer": "toolkit.textures"
+  },
+  "Building_FarRightTower": {
+    "file": "derived/materials/Building_FarRightTower_brick_v001.png",
+    "tile_size_m": [
+      1.92,
+      1.2
+    ],
+    "base_color_linear": [
+      0.58,
+      0.6,
+      0.61
+    ],
+    "building_spec": "derived/buildings/Building_FarRightTower/spec_v001.json",
+    "evidence": "brick_color of the building spec; generated pattern",
+    "confidence": 0.5,
+    "producer": "toolkit.textures"
+  },
+  "Building_Gatehouse": {
+    "file": "derived/materials/Building_Gatehouse_brick_v001.png",
+    "tile_size_m": [
+      1.92,
+      1.2
+    ],
+    "base_color_linear": [
+      0.62,
+      0.64,
+      0.63
+    ],
+    "building_spec": "derived/buildings/Building_Gatehouse/spec_v001.json",
+    "evidence": "brick_color of the building spec; generated pattern",
+    "confidence": 0.5,
+    "producer": "toolkit.textures"
+  },
+  "asphalt": {
+    "file": "/root/autodl-tmp/mzf/wanchuang/ARC3D/toolkit/defaults/asphalt_v001.png",
+    "tile_size_m": [
+      4,
+      4
+    ],
+    "evidence": "toolkit default aggregate texture (assumed)",
+    "confidence": 0.4,
+    "producer": "toolkit.textures",
+    "variation": {
+      "file": "derived/materials/asphalt_variation_v001.png",
+      "bounds_xy": [
+        -26.382,
+        1.666,
+        3.938,
+        48.809
+      ],
+      "encoding_scale": 2.0,
+      "evidence": "measured: the lit road in the photos (low-pass; no photo pixels)",
+      "photos": 8,
+      "road_points": 76016,
+      "cells_seen": 1230,
+      "cell_m": 0.5,
+      "blur_sigma_m": 1.0,
+      "range_m": 30.0,
+      "road_chroma": [
+        1.0666,
+        0.9855,
+        0.9473
+      ],
+      "tile_chroma": [
+        0.9523,
+        1.0106,
+        1.0355
+      ],
+      "chroma_shift": [
+        1.12,
+        0.9752,
+        0.9148
+      ],
+      "luminance_variation_p5_p95": [
+        0.734,
+        1.109
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "Building_NearLeftLow",
+  "kind": "building",
+  "front_start_xy": [
+    -8.386334883181684,
+    12.151929362332965
+  ],
+  "front_tangent_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "inward_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "width_m": 11.0,
+  "depth_m": 9.0,
+  "height_m": 5.35,
+  "base_z": 0.062192916786203686,
+  "floors": 1,
+  "bay_count": 8,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.55,
+    0.56,
+    0.55
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "corrected building_03 points place the wall at t 6.8-7.5 m; wall fronts F1/F3 span s about 9-44 m",
+      "confidence": "lidar"
+    },
+    "width": {
+      "source": "Frames 0-8 show the trees hiding the pavilion's continuation; the visible uninterrupted wall ends by s about 24 m, before the separate gatehouse and canopy.",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "trees and planting hide the rear wall; 9 m is a measured street front plus assumed depth",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "Upper parapet and corrected LiDAR points bound the wall at about 5.35 m.",
+      "confidence": "triangulated"
+    },
+    "facade": {
+      "source": "smooth off-white bays, narrow dark recesses and horizontal top band; completed by Building_LeftPavilionFacade",
+      "confidence": "image-review"
+    }
+  },
+  "side_colors": {
+    "front": [
+      0.55,
+      0.56,
+      0.55
+    ],
+    "start": [
+      0.52,
+      0.53,
+      0.52
+    ],
+    "end": [
+      0.54,
+      0.55,
+      0.54
+    ],
+    "back": [
+      0.5,
+      0.51,
+      0.5
+    ]
+  },
+  "part_of": "LeftCampusComplex"
+}

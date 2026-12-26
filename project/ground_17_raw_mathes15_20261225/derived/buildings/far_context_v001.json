@@ -1,0 +1,426 @@
+{
+  "producer": "toolkit.far_context",
+  "blend": "outputs/ground_17_raw_mathes15_v011.blend",
+  "gains": null,
+  "method": "    python -m toolkit.skyline --run RUN_DIR --blend outputs/<scene>_v004.blend --out derived/buildings/far_context_v001.json                               [--frames 0 10 20 30 39] [--check-frames 5 15 25 34] [--cameras CAM_FRONT ...]",
+  "summary": {
+    "views": 6,
+    "blocks": 0,
+    "near_misses": 16,
+    "by_kind": {},
+    "cutouts": 0,
+    "dropped_assumed_on_sky": 0,
+    "dropped_on_path": 0,
+    "by_distance_source": {},
+    "check_views": 5,
+    "check_covered_share": 0.0,
+    "check_on_sky_share": 0.0,
+    "textured_fronts": 0,
+    "faces_from_photos": 0,
+    "skyline_refused": 1,
+    "skyline_check_s": 0.0
+  },
+  "blocks": [],
+  "near": [
+    {
+      "view": "CAM_FRONT/000",
+      "distance_m": 18.0,
+      "distance_source": "lidar",
+      "box_px": [
+        360,
+        104,
+        416,
+        192
+      ],
+      "cells": 34
+    },
+    {
+      "view": "CAM_FRONT/000",
+      "distance_m": 37.9,
+      "distance_source": "lidar",
+      "box_px": [
+        568,
+        144,
+        656,
+        224
+      ],
+      "cells": 39
+    },
+    {
+      "view": "CAM_FRONT/000",
+      "distance_m": 39.7,
+      "distance_source": "lidar",
+      "box_px": [
+        480,
+        208,
+        544,
+        304
+      ],
+      "cells": 55
+    },
+    {
+      "view": "CAM_FRONT/003",
+      "distance_m": 10.4,
+      "distance_source": "lidar",
+      "box_px": [
+        16,
+        16,
+        72,
+        104
+      ],
+      "cells": 39
+    },
+    {
+      "view": "CAM_FRONT/003",
+      "distance_m": 14.3,
+      "distance_source": "lidar",
+      "box_px": [
+        160,
+        112,
+        200,
+        184
+      ],
+      "cells": 32
+    },
+    {
+      "view": "CAM_FRONT/003",
+      "distance_m": 35.7,
+      "distance_source": "lidar",
+      "box_px": [
+        304,
+        216,
+        376,
+        328
+      ],
+      "cells": 72
+    },
+    {
+      "view": "CAM_FRONT/006",
+      "distance_m": 31.4,
+      "distance_source": "lidar",
+      "box_px": [
+        0,
+        184,
+        72,
+        320
+      ],
+      "cells": 90
+    },
+    {
+      "view": "CAM_FRONT/009",
+      "distance_m": 20.0,
+      "distance_source": "lidar",
+      "box_px": [
+        8,
+        8,
+        392,
+        184
+      ],
+      "cells": 260,
+      "instance": "building_03"
+    },
+    {
+      "view": "CAM_FRONT/009",
+      "distance_m": 33.0,
+      "distance_source": "lidar",
+      "box_px": [
+        600,
+        24,
+        1008,
+        296
+      ],
+      "cells": 45,
+      "instance": "building_04"
+    },
+    {
+      "view": "CAM_FRONT/009",
+      "distance_m": 33.0,
+      "distance_source": "lidar",
+      "box_px": [
+        600,
+        24,
+        1008,
+        296
+      ],
+      "cells": 46,
+      "instance": "wall_03"
+    },
+    {
+      "view": "CAM_FRONT/009",
+      "distance_m": 7.6,
+      "distance_source": "lidar",
+      "box_px": [
+        32,
+        0,
+        112,
+        104
+      ],
+      "cells": 60
+    },
+    {
+      "view": "CAM_FRONT/012",
+      "distance_m": 17.0,
+      "distance_source": "lidar",
+      "box_px": [
+        208,
+        0,
+        696,
+        160
+      ],
+      "cells": 348,
+      "instance": "building_03"
+    },
+    {
+      "view": "CAM_FRONT/014",
+      "distance_m": 12.9,
+      "distance_source": "lidar",
+      "box_px": [
+        320,
+        0,
+        664,
+        32
+      ],
+      "cells": 116
+    },
+    {
+      "view": "CAM_FRONT/014",
+      "distance_m": 20.6,
+      "distance_source": "lidar",
+      "box_px": [
+        624,
+        96,
+        832,
+        144
+      ],
+      "cells": 89
+    },
+    {
+      "view": "CAM_FRONT/014",
+      "distance_m": 26.2,
+      "distance_source": "lidar",
+      "box_px": [
+        1104,
+        136,
+        1136,
+        280
+      ],
+      "cells": 66
+    },
+    {
+      "view": "CAM_FRONT/014",
+      "distance_m": 23.1,
+      "distance_source": "lidar",
+      "box_px": [
+        1048,
+        104,
+        1120,
+        192
+      ],
+      "cells": 43
+    }
+  ],
+  "dropped": [],
+  "views": [
+    {
+      "camera": "CAM_FRONT",
+      "frame": 0,
+      "candidate_cells": 2746,
+      "far_cells": 201,
+      "covered_by_earlier_blocks": 0,
+      "near_building_cells": 17,
+      "near_adjacent_cells": 0,
+      "regions": 3,
+      "blocks": 0,
+      "triangulated_points": 4,
+      "skyline_refused": 0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 3,
+      "candidate_cells": 2984,
+      "far_cells": 295,
+      "covered_by_earlier_blocks": 0,
+      "near_building_cells": 15,
+      "near_adjacent_cells": 0,
+      "regions": 3,
+      "blocks": 0,
+      "triangulated_points": 5,
+      "skyline_refused": 0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 6,
+      "candidate_cells": 3575,
+      "far_cells": 196,
+      "covered_by_earlier_blocks": 0,
+      "near_building_cells": 29,
+      "near_adjacent_cells": 0,
+      "regions": 1,
+      "blocks": 0,
+      "triangulated_points": 5,
+      "skyline_refused": 0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 9,
+      "candidate_cells": 3166,
+      "far_cells": 609,
+      "covered_by_earlier_blocks": 0,
+      "near_building_cells": 421,
+      "near_adjacent_cells": 0,
+      "regions": 1,
+      "blocks": 0,
+      "triangulated_points": 0,
+      "skyline_refused": 0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 12,
+      "candidate_cells": 3539,
+      "far_cells": 535,
+      "covered_by_earlier_blocks": 0,
+      "near_building_cells": 409,
+      "near_adjacent_cells": 0,
+      "regions": 1,
+      "blocks": 1,
+      "triangulated_points": 4,
+      "skyline_refused": 1
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 14,
+      "candidate_cells": 3702,
+      "far_cells": 485,
+      "covered_by_earlier_blocks": 76,
+      "near_building_cells": 0,
+      "near_adjacent_cells": 0,
+      "regions": 3,
+      "blocks": 0,
+      "triangulated_points": 0,
+      "skyline_refused": 0
+    }
+  ],
+  "check": [
+    {
+      "camera": "CAM_FRONT",
+      "frame": 1,
+      "far_cells": 25,
+      "covered_cells": 0,
+      "covered_share": 0.0,
+      "block_cells": 0,
+      "block_cells_on_sky": 0,
+      "on_sky_share": 0.0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 4,
+      "far_cells": 43,
+      "covered_cells": 0,
+      "covered_share": 0.0,
+      "block_cells": 0,
+      "block_cells_on_sky": 0,
+      "on_sky_share": 0.0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 7,
+      "far_cells": 34,
+      "covered_cells": 0,
+      "covered_share": 0.0,
+      "block_cells": 0,
+      "block_cells_on_sky": 0,
+      "on_sky_share": 0.0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 10,
+      "far_cells": 21,
+      "covered_cells": 0,
+      "covered_share": 0.0,
+      "block_cells": 0,
+      "block_cells_on_sky": 0,
+      "on_sky_share": 0.0
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 13,
+      "far_cells": 46,
+      "covered_cells": 0,
+      "covered_share": 0.0,
+      "block_cells": 0,
+      "block_cells_on_sky": 0,
+      "on_sky_share": 0.0
+    }
+  ],
+  "sheet": "far_context_v001.jpg",
+  "textures": {
+    "fronts": 0,
+    "by_front_kind": {
+      "windows": 0,
+      "window bands": 0,
+      "vertical strips": 0,
+      "plain": 0,
+      "unmeasured": 0
+    },
+    "faces_from_photos": 0,
+    "faces": 0
+  },
+  "skyline": {
+    "rules": {
+      "min_drive_m": 150.0,
+      "ahead_deg": 30.0,
+      "road_max": 0.1,
+      "sky_max": 0.5,
+      "every": 2
+    },
+    "refused": [
+      {
+        "id": "far_01",
+        "view": "CAM_FRONT/012",
+        "kind": "block",
+        "distance_m": 71.1,
+        "min_drive_m": 68.7,
+        "reasons": [
+          "mid-range: 68.7 m from the drive (the skyline starts at 150 m)",
+          "ahead on the drive's path (within 30 degrees of its heading at the end)"
+        ]
+      }
+    ],
+    "seconds": 0.0
+  },
+  "flags": [
+    {
+      "id": "CAM_FRONT/009",
+      "flag": "near_building",
+      "level": "info",
+      "value": 20.0,
+      "limit": 60.0,
+      "message": "CAM_FRONT/009: building building_03 20 m away is not built (build it)"
+    },
+    {
+      "id": "CAM_FRONT/009",
+      "flag": "near_building",
+      "level": "info",
+      "value": 33.0,
+      "limit": 60.0,
+      "message": "CAM_FRONT/009: building building_04 33 m away is not built (build it)"
+    },
+    {
+      "id": "CAM_FRONT/009",
+      "flag": "near_building",
+      "level": "info",
+      "value": 33.0,
+      "limit": 60.0,
+      "message": "CAM_FRONT/009: building wall_03 33 m away is not built (build it)"
+    },
+    {
+      "id": "CAM_FRONT/012",
+      "flag": "near_building",
+      "level": "info",
+      "value": 17.0,
+      "limit": 60.0,
+      "message": "CAM_FRONT/012: building building_03 17 m away is not built (build it)"
+    }
+  ],
+  "review_sheet": null
+}

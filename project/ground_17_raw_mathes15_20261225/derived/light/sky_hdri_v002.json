@@ -1,0 +1,208 @@
+{
+  "producer": "toolkit.sky_hdri",
+  "hdri": "derived/light/sky_hdri_v002.hdr",
+  "preview": "derived/light/sky_hdri_v002_preview.png",
+  "width": 1024,
+  "height": 512,
+  "layout": "equirectangular as Blender's environment texture: u = 1/2 - atan2(y, x) / 2 pi, v = elevation / pi + 1/2, top row the zenith; local frame, Z up",
+  "units": "linear RGB relative to the same photo's lit road luminance (median over the drive)",
+  "photos": 15,
+  "photos_without_road": 0,
+  "samples": 17481,
+  "samples_per_seen_cell": 14.0,
+  "coverage": {
+    "kept": 0.0023,
+    "repeated_pattern": 0.9977,
+    "kept_rows_elevation_deg": [
+      15.6,
+      5.8
+    ],
+    "pattern": null
+  },
+  "agreement": {
+    "blocks_seen": 122,
+    "blocks_kept": 90,
+    "dropped_few_photos": 32,
+    "dropped_disagreeing": 0,
+    "samples_kept": 0.969
+  },
+  "rules": {
+    "erode_px": 2,
+    "block_cells": 4,
+    "min_block_photos": 3,
+    "max_spread_stops": 0.4,
+    "feather_cells": 16,
+    "edge_cells": 4,
+    "level_sigma_cells": 24,
+    "min_patch_cells": 32
+  },
+  "median_sky_over_road": 2.376,
+  "per_photo": [
+    {
+      "camera": "CAM_FRONT",
+      "frame": 0,
+      "used": true,
+      "sky_pixels": 351,
+      "lit_road": 0.3288,
+      "elevation_deg": [
+        6.8,
+        13.3
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 1,
+      "used": true,
+      "sky_pixels": 460,
+      "lit_road": 0.3222,
+      "elevation_deg": [
+        6.0,
+        14.6
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 2,
+      "used": true,
+      "sky_pixels": 521,
+      "lit_road": 0.3108,
+      "elevation_deg": [
+        6.1,
+        15.2
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 3,
+      "used": true,
+      "sky_pixels": 205,
+      "lit_road": 0.3648,
+      "elevation_deg": [
+        6.0,
+        9.9
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 4,
+      "used": true,
+      "sky_pixels": 373,
+      "lit_road": 0.411,
+      "elevation_deg": [
+        5.9,
+        10.7
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 5,
+      "used": true,
+      "sky_pixels": 193,
+      "lit_road": 0.4374,
+      "elevation_deg": [
+        5.8,
+        9.0
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 6,
+      "used": true,
+      "sky_pixels": 373,
+      "lit_road": 0.4221,
+      "elevation_deg": [
+        5.8,
+        10.4
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 7,
+      "used": true,
+      "sky_pixels": 813,
+      "lit_road": 0.3854,
+      "elevation_deg": [
+        6.9,
+        13.3
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 8,
+      "used": true,
+      "sky_pixels": 1046,
+      "lit_road": 0.3433,
+      "elevation_deg": [
+        6.1,
+        14.5
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 9,
+      "used": true,
+      "sky_pixels": 1558,
+      "lit_road": 0.3414,
+      "elevation_deg": [
+        6.0,
+        15.7
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 10,
+      "used": true,
+      "sky_pixels": 2092,
+      "lit_road": 0.35,
+      "elevation_deg": [
+        6.1,
+        15.8
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 11,
+      "used": true,
+      "sky_pixels": 2445,
+      "lit_road": 0.3702,
+      "elevation_deg": [
+        6.1,
+        15.6
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 12,
+      "used": true,
+      "sky_pixels": 2426,
+      "lit_road": 0.3639,
+      "elevation_deg": [
+        6.0,
+        15.7
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 13,
+      "used": true,
+      "sky_pixels": 2372,
+      "lit_road": 0.3682,
+      "elevation_deg": [
+        6.1,
+        15.7
+      ]
+    },
+    {
+      "camera": "CAM_FRONT",
+      "frame": 14,
+      "used": true,
+      "sky_pixels": 2253,
+      "lit_road": 0.3539,
+      "elevation_deg": [
+        6.1,
+        15.5
+      ]
+    }
+  ],
+  "evidence": "measured: SAM3 sky masks of the keyframe photos, outdoor3D object masks left out"
+}

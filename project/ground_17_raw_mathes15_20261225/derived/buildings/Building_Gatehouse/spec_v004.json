@@ -1,0 +1,76 @@
+{
+  "id": "Building_Gatehouse",
+  "kind": "building",
+  "front_start_xy": [
+    -10.774118722812728,
+    28.28724740491263
+  ],
+  "front_tangent_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "inward_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "width_m": 2.3,
+  "depth_m": 3.95,
+  "height_m": 5.0,
+  "base_z": -0.035054948868495764,
+  "floors": 1,
+  "bay_count": 2,
+  "style": "plain",
+  "arched_windows": false,
+  "brick_color": [
+    0.64,
+    0.65,
+    0.64
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "15-frame SAM entrance/pillar masks projected to ego-corrected depth: front wall at s=29.3 m, entrance at t=8.8 m; body corner stable over frames 11,13,14",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "pillar/column world points span t about 7.6-9.9 m across three views",
+      "confidence": "lidar"
+    },
+    "depth": {
+      "source": "road-side body wall in pillar masks runs s about 29.3-33.2 m",
+      "confidence": "lidar"
+    },
+    "height": {
+      "source": "vertical body/corner points reach 4.7 m beneath the stable z=5.17 m canopy plane",
+      "confidence": "lidar"
+    },
+    "facade": {
+      "source": "entrance, pillar and column masks plus source frames 11-15: white panel kiosk, dark upper panel, glazed door and blue notice, completed by composites_v006",
+      "confidence": "image-review"
+    }
+  },
+  "side_colors": {
+    "front": [
+      0.64,
+      0.65,
+      0.64
+    ],
+    "start": [
+      0.63,
+      0.64,
+      0.63
+    ],
+    "end": [
+      0.62,
+      0.63,
+      0.62
+    ],
+    "back": [
+      0.6,
+      0.61,
+      0.6
+    ]
+  },
+  "part_of": "LeftCampusComplex"
+}

@@ -1,0 +1,75 @@
+{
+  "coordinate_correction": "Every frame's ego_path_local translation was added back to its pseudo-LiDAR scan before mask projection.",
+  "buildings": [
+    {
+      "id": "Building_RightTower",
+      "path": "derived/buildings/Building_RightTower/spec_v004.json",
+      "width_m": 18.4,
+      "depth_m": 11.0,
+      "height_m": 17.5,
+      "floors": 4,
+      "bays": 6,
+      "part_of": null
+    },
+    {
+      "id": "Building_NearLeftLow",
+      "path": "derived/buildings/Building_NearLeftLow/spec_v003.json",
+      "width_m": 25.0,
+      "depth_m": 9.0,
+      "height_m": 5.6,
+      "floors": 1,
+      "bays": 8,
+      "part_of": "LeftCampusComplex"
+    },
+    {
+      "id": "Building_Gatehouse",
+      "path": "derived/buildings/Building_Gatehouse/spec_v003.json",
+      "width_m": 4.2,
+      "depth_m": 4.5,
+      "height_m": 5.0,
+      "floors": 1,
+      "bays": 2,
+      "part_of": "LeftCampusComplex"
+    },
+    {
+      "id": "Building_ForwardMain",
+      "path": "derived/buildings/Building_ForwardMain/spec_v001.json",
+      "width_m": 11.0,
+      "depth_m": 11.0,
+      "height_m": 20.0,
+      "floors": 6,
+      "bays": 5,
+      "part_of": null
+    },
+    {
+      "id": "Building_DistantAxisTower",
+      "path": "derived/buildings/Building_DistantAxisTower/spec_v001.json",
+      "width_m": 10.5,
+      "depth_m": 8.0,
+      "height_m": 27.0,
+      "floors": 8,
+      "bays": 4,
+      "part_of": null
+    },
+    {
+      "id": "Building_DistantLeftTower",
+      "path": "derived/buildings/Building_DistantLeftTower/spec_v001.json",
+      "width_m": 9.0,
+      "depth_m": 8.0,
+      "height_m": 24.0,
+      "floors": 7,
+      "bays": 4,
+      "part_of": null
+    },
+    {
+      "id": "Building_DistantPinkTower",
+      "path": "derived/buildings/Building_DistantPinkTower/spec_v001.json",
+      "width_m": 10.0,
+      "depth_m": 9.0,
+      "height_m": 30.0,
+      "floors": 8,
+      "bays": 4,
+      "part_of": null
+    }
+  ]
+}

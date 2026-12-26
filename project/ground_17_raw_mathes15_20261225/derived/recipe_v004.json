@@ -1,0 +1,15 @@
+{
+  "vehicles": "derived/agents/vehicle_specs_v005.json",
+  "street": "derived/static/street_specs_v004.json",
+  "rear_road": null,
+  "buildings": "derived/buildings/building_inventory_v004.json",
+  "tiles": "derived/materials/surface_tiles_v004.json",
+  "outline_jobs": [
+    "derived/cameras/outline_jobs_v002.json"
+  ],
+  "overrides": null,
+  "composites": "derived/composites/composites_v002.json",
+  "objects": "derived/objects_v003.json",
+  "walls": "derived/buildings/walls_v001.json",
+  "notes": "Building-focused iteration: no vehicles; all distinct left, forward, gatehouse, right foreground and distant buildings rebuilt with ego-corrected world measurements and composite facades."
+}

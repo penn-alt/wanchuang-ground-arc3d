@@ -1,0 +1,108 @@
+{
+ "producer": "toolkit.recipe",
+ "scene_name": "nuScenes_ground_17_raw_mathes15_independent",
+ "coordinates": "nuScenes global XYZ minus origin; metres; Z up",
+ "modules": [
+  {
+   "module": "apply_cameras_v001",
+   "kwargs": {}
+  },
+  {
+   "module": "apply_static_v010",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v002.json"
+   }
+  },
+  {
+   "module": "cone_types_v001",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v002.json"
+   }
+  },
+  {
+   "module": "vegetation_v001",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v002.json"
+   }
+  },
+  {
+   "module": "buildings_apply_v010",
+   "kwargs": {
+    "inventory_path": "derived/buildings/building_inventory_v002.json"
+   }
+  },
+  {
+   "module": "building_walls_v001",
+   "kwargs": {
+    "inventory_path": "derived/buildings/building_inventory_v002.json",
+    "composites_path": null
+   }
+  },
+  {
+   "module": "agents_apply_v023",
+   "kwargs": {
+    "spec_path": "derived/agents/vehicle_specs_v004.json"
+   }
+  },
+  {
+   "module": "continue_motion_v001",
+   "kwargs": {
+    "spec_path": "derived/agents/vehicle_specs_v004.json",
+    "street_path": "derived/static/street_specs_v002.json"
+   }
+  },
+  {
+   "module": "apply_mesh_integrity_v001",
+   "kwargs": {}
+  },
+  {
+   "module": "apply_surface_tiles_v006",
+   "kwargs": {
+    "manifest": "derived/materials/surface_tiles_v002.json"
+   }
+  },
+  {
+   "module": "apply_road_variation_v001",
+   "kwargs": {
+    "manifest": "derived/materials/surface_tiles_v002.json"
+   }
+  },
+  {
+   "module": "ground_labels_v001",
+   "kwargs": {
+    "spec_path": "derived/static/street_specs_v002.json"
+   }
+  },
+  {
+   "module": "scene_boxes_v001",
+   "kwargs": {}
+  },
+  {
+   "module": "configure_render_v006",
+   "kwargs": {
+    "building_inventory": "derived/buildings/building_inventory_v002.json",
+    "sun": null,
+    "sky": null,
+    "exposure_offset": 0.0
+   }
+  },
+  {
+   "module": "finalize_geometry_v001",
+   "kwargs": {}
+  }
+ ],
+ "export_module": "export_scene_v004",
+ "evidence": {
+  "camera": "derived/cameras/camera_specs_v001.json",
+  "world": "derived/geometry/world_v001.json",
+  "buildings": "derived/buildings/building_inventory_v002.json",
+  "agents": "derived/agents/vehicle_specs_v004.json",
+  "static": "derived/static/street_specs_v002.json"
+ },
+ "audit": {
+  "outline_jobs": [
+   "derived/cameras/outline_jobs_v001.json"
+  ]
+ },
+ "source_recipe": "derived/recipe_v002.json"
+}

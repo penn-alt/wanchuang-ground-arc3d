@@ -1,0 +1,20 @@
+{
+  "producer": "toolkit.setup",
+  "project": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/projects/wanchuang_ground/ground_17_raw_mathes15_20261225",
+  "project_name": "wanchuang_ground",
+  "scene_id": "ground_17_raw_mathes15",
+  "workspace_link": "/root/autodl-tmp/hyp/wanchuang_ground/checkpoint_b_input/runtime/workspaces/wanchuang_ground/wanchuang_ground/ground_17_raw_mathes15_20261225",
+  "data_target": "/root/autodl-tmp/mzf/wanchuang/checkpoint_a_input/datasets/ground_17_raw_mathes15",
+  "folders": [
+    "data",
+    "scripts",
+    "derived",
+    "logs",
+    "outputs",
+    "checkpoints",
+    "runtime",
+    "cache"
+  ],
+  "created": "2026-12-25T08:26:04.063959+00:00",
+  "note": "Toolkit commands refuse a project without this file. Written by astra setup; do not edit or copy."
+}

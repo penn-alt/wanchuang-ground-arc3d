@@ -1,0 +1,23 @@
+{
+  "schema": "vehicle-specs-v001",
+  "world_origin_global": [
+    1.0201375484466553,
+    -9.637520790100098,
+    0.0
+  ],
+  "support_model": "No vehicles in the building-focused scene.",
+  "vehicles": [],
+  "excluded": [
+    {
+      "instance_token": "unannotated_car_00",
+      "reason": "Vehicle intentionally removed for the building-focused reconstruction iteration."
+    },
+    {
+      "instance_token": "unannotated_car_02",
+      "reason": "Vehicle intentionally removed for the building-focused reconstruction iteration."
+    }
+  ],
+  "limitations": [
+    "Both observed cars are intentionally omitted. The ARC3D agents module accepts an empty list, while astra specs check normally requires at least one vehicle; this is recorded as a target-scope bypass for this iteration."
+  ]
+}

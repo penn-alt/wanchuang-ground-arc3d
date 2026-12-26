@@ -1,0 +1,22 @@
+{
+  "producer": "toolkit.photo_check",
+  "item": "Building_RightTower",
+  "kind": "building",
+  "verdict": "confirmed",
+  "reason": "The corrected front spans the measured s 13.1-31.5 m facade and follows the plane aligned with the right foreground panel building; the terrace return starts before the building on the near side.",
+  "frames": [
+    {
+      "camera": "CAM_FRONT",
+      "index": 5
+    },
+    {
+      "camera": "CAM_FRONT",
+      "index": 0
+    }
+  ],
+  "walls": "derived/buildings/walls_v001.json",
+  "walls_sha256": "e926fe8a2fd5a95968e73c68cd6951c72beac82c3dc5132442ee7f5ee6debf35",
+  "recorded": "2026-12-25T09:25:49+00:00",
+  "inventory": "derived/buildings/building_inventory_v004.json",
+  "footprint_key": "35c93c998ae9c310"
+}

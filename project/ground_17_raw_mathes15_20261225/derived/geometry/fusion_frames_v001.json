@@ -1,0 +1,167 @@
+[
+  {
+    "sample_token": "52cafcecacd15afba8ac1237c77a5fd3",
+    "timestamp": 101960256,
+    "raw_points": 36129,
+    "retained_static_points": 36129,
+    "ego_local": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sample_token": "36f033a9d98b58fbac88799ba6b1c157",
+    "timestamp": 102959911,
+    "raw_points": 36163,
+    "retained_static_points": 36163,
+    "ego_local": [
+      -0.33781961516533443,
+      1.196482625477091,
+      0.0004104334513293896
+    ]
+  },
+  {
+    "sample_token": "36b5f9185719596b90bd09c90bb6904a",
+    "timestamp": 103962078,
+    "raw_points": 36108,
+    "retained_static_points": 36108,
+    "ego_local": [
+      -0.561138952411175,
+      2.4548434177399803,
+      0.003007865049360732
+    ]
+  },
+  {
+    "sample_token": "7a493b64c603516e83c95676235754b5",
+    "timestamp": 104959233,
+    "raw_points": 36199,
+    "retained_static_points": 36199,
+    "ego_local": [
+      -0.6461638316622071,
+      3.757917281103411,
+      0.009021045253428357
+    ]
+  },
+  {
+    "sample_token": "41cf041c84cc518381af24120c940fe7",
+    "timestamp": 105958889,
+    "raw_points": 36213,
+    "retained_static_points": 36213,
+    "ego_local": [
+      -0.706899710952789,
+      5.028384058119636,
+      0.004858487077195162
+    ]
+  },
+  {
+    "sample_token": "3df4d79744b35ed598ecc3606452e51d",
+    "timestamp": 106958544,
+    "raw_points": 36331,
+    "retained_static_points": 36331,
+    "ego_local": [
+      -0.6750395085049679,
+      6.3006415864399665,
+      0.014305081437971733
+    ]
+  },
+  {
+    "sample_token": "43008b2a0921540ca9a6fc5cdb7f551d",
+    "timestamp": 107958211,
+    "raw_points": 36437,
+    "retained_static_points": 36437,
+    "ego_local": [
+      -0.5768184056746355,
+      7.484297540883134,
+      0.005055238987985411
+    ]
+  },
+  {
+    "sample_token": "93c97b7b85db5122b85789326a120a74",
+    "timestamp": 108958644,
+    "raw_points": 36567,
+    "retained_static_points": 36567,
+    "ego_local": [
+      -0.7403026027324985,
+      8.481895004271985,
+      -0.006625939978122842
+    ]
+  },
+  {
+    "sample_token": "3e949ba98ad4549ca08aa3f4caf1de38",
+    "timestamp": 109960978,
+    "raw_points": 36631,
+    "retained_static_points": 36631,
+    "ego_local": [
+      -1.0201391316788633,
+      9.63751914822966,
+      0.007169250848907775
+    ]
+  },
+  {
+    "sample_token": "7c80e5a6c41e55dcb140cf0069659d19",
+    "timestamp": 110961300,
+    "raw_points": 36673,
+    "retained_static_points": 36673,
+    "ego_local": [
+      -1.28854845313529,
+      10.921423849816431,
+      0.008158370939464669
+    ]
+  },
+  {
+    "sample_token": "f6d20bc5d42e5cbd9aa3271d66fe1fc8",
+    "timestamp": 111961100,
+    "raw_points": 36686,
+    "retained_static_points": 36686,
+    "ego_local": [
+      -1.4713724165891666,
+      12.189897692502813,
+      0.00744428475544313
+    ]
+  },
+  {
+    "sample_token": "9a61b9250c0852039135dec240065d64",
+    "timestamp": 112960678,
+    "raw_points": 36643,
+    "retained_static_points": 36643,
+    "ego_local": [
+      -1.566489292381736,
+      13.43777248881831,
+      0.012600750699660589
+    ]
+  },
+  {
+    "sample_token": "e13be6a0af505995b1ad5a46ace5b0e2",
+    "timestamp": 113960456,
+    "raw_points": 36736,
+    "retained_static_points": 36736,
+    "ego_local": [
+      -1.6886818901766876,
+      14.664206991313005,
+      0.01124063176804791
+    ]
+  },
+  {
+    "sample_token": "1b4426e7d11a53d28c74586867f8542f",
+    "timestamp": 114959778,
+    "raw_points": 36728,
+    "retained_static_points": 36728,
+    "ego_local": [
+      -1.908778775185148,
+      15.861576908542194,
+      0.008230042601206132
+    ]
+  },
+  {
+    "sample_token": "64ddc300d75257549af562ca5ec557ee",
+    "timestamp": 115959800,
+    "raw_points": 36756,
+    "retained_static_points": 36756,
+    "ego_local": [
+      -2.1259824284809836,
+      17.066162583123557,
+      0.004683029616336612
+    ]
+  }
+]

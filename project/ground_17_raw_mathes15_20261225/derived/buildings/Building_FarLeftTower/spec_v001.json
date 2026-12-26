@@ -1,0 +1,53 @@
+{
+  "id": "Building_FarLeftTower",
+  "kind": "building",
+  "front_start_xy": [
+    -16.26125189430713,
+    51.5249617838761
+  ],
+  "front_tangent_xy": [
+    -0.10990297222491348,
+    0.9939423206082584
+  ],
+  "inward_xy": [
+    -0.9939423206082584,
+    -0.10990297222491348
+  ],
+  "width_m": 22.0,
+  "depth_m": 12.0,
+  "height_m": 27.0,
+  "base_z": 0.1201330307611578,
+  "floors": 7,
+  "bay_count": 10,
+  "style": "tower_grid",
+  "arched_windows": false,
+  "brick_color": [
+    0.54,
+    0.56,
+    0.58
+  ],
+  "signs": [],
+  "roof_observations": [],
+  "evidence": {
+    "position": {
+      "source": "Frames 0-8 and SAM masks building_01/building_02/building_05/building_06: distant pale towers beyond the left tree row.",
+      "confidence": "triangulated"
+    },
+    "width": {
+      "source": "SAM mask projected spans and nearby LiDAR facade endpoints",
+      "confidence": "triangulated"
+    },
+    "depth": {
+      "source": "occluded side walls assumed from the street-wall offset and neighbouring towers",
+      "confidence": "assumed"
+    },
+    "height": {
+      "source": "frame roofline comparison and upper LiDAR percentile",
+      "confidence": "triangulated"
+    },
+    "facade": {
+      "source": "frame review against the single visible front",
+      "confidence": "image-review"
+    }
+  }
+}
